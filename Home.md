@@ -1,7 +1,17 @@
-Welcome to the socrates-fr.github.io wiki!
+SoCratesFR is in few days ! Let's self-organize it :) !
 
-Let's self-organize :) !
+* [Twitter](http://twitter.com/socrates_fr)
+* Hastag : [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
+* Slack channel : 
 
-* Sessions incubation
-* Side activities (sport, games...)
-* ...
+# Conference
+
+* [[Contacts]] : for any problems during your stay, please contact the organisers
+* [[Sessions incubation]] : come up with cool ideas for the conference
+* [[Side activities]] : propose anything for evening, morning...like sport, games...
+* [[Who am I]] : introduce yourself
+
+# Travel
+
+* [[Arrivals]] : share a taxi or car on your way to the venue
+* [[Departures]] : share a taxi or car on your way back from the conference.
