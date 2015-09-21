@@ -1,5 +1,7 @@
 Got an idea or want to contribute to someone else's? Put it on this page, and put your session at the top of the following list, separated by horizontal bars (use `---` in Markdown).
 
+NB : there will be a marketplace on friday and saturday, but you can share in advance here :)
+
 ## Session Ideas
 
 ### EXAMPLE 
