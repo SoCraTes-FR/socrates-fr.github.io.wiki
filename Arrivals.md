@@ -9,6 +9,6 @@
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday
+Craftsman from Lyon [@clem_bouillier](https://twitter.com/clem_bouillier) | 2 cars | thursday in the afternoon | see [Google Doc](https://docs.google.com/spreadsheets/d/1-rrn_DEsvNshW0e3ep_XqK1M4anNuxetRf3qZK3WbGY/edit?usp=sharing)
 Romeu Moura [@malk_zameth](https://twitter.com/malk_zameth) | train/taxi | 11h03
 Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | train/taxi | 11h03
-Craftsman from Lyon [@clem_bouillier](https://twitter.com/clem_bouillier) | 2 cars | thursday in the afternoon | see [Google Doc](https://docs.google.com/spreadsheets/d/1-rrn_DEsvNshW0e3ep_XqK1M4anNuxetRf3qZK3WbGY/edit?usp=sharing)
