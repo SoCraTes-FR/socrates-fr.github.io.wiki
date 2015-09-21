@@ -30,3 +30,13 @@ We could try to take an awful functionnal code (Trivia for ex, or any other sugg
 We have an interesting discussion with Sandro Mancuso and others at MUG Lyon around how much coupled or decoupled we should afford in our applications...Discussion started from CQRS, Event Sourcing, DDD, IDD (from Sandro), Event Driven Architecture considerations...huge subject, but I would like to discuss around concrete examples of good/bad coupling/decoupling.
 
 **Interested*** No one ? :|
+
+---
+
+### Common mistakes around DDD
+
+*Hosted by [Clément Bouillier](https://twitter.com/clem_bouillier)*
+
+Daniel Whittaker has posted about 10 DDD mistakes : http://danielwhittaker.me/2015/07/05/are-you-making-these-10-ddd-mistakes/. I would like to discuss about it with you.
+
+**Interested*** No one ? :|
