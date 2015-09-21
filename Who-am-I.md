@@ -1,4 +1,31 @@
 Who are you ? Tell us ! What do you like, what do you expect...anything about you :)
 
-* [Clément Bouillier](http://www.twitter.com/clem_bouillier) : software craftsman from Lyon (FR), like CQRS, 
-EventSourcing, DDD, functional programming and many more things...but does not like frameworks !
+* [Arnaud Lemaire](http://www.twitter.com/lilobase)
+* [Boris Gonnot	](http://www.twitter.com/gonnot)
+* [Bruno Boucard](http://www.twitter.com/brunoboucard)
+* [Charles Bouttaz](http://www.twitter.com/CharlesBouttaz)
+* [Christoph Neuroth](http://www.twitter.com/c089)
+* [Clément Bouillier](http://www.twitter.com/clem_bouillier) : software craftsman from Lyon (FR), like CQRS, EventSourcing, DDD, functional programming and many more things...but does not like frameworks !
+* [Cyrille MARTRAIRE](http://www.twitter.com/Cyriux)
+* [Emilien Pecoul](http://www.twitter.com/@ouarzy)
+* [Farid Chetouani]
+* [Fernandez Ludovic](http://www.twitter.com/ludnadez)
+* [Franck Ernewein](http://www.twitter.com/franckernewein)
+* [Franziska Sauerwein](http://www.twitter.com/Singsalad)
+* [Houssam FAKIH](http://www.twitter.com/houssamfakih)
+* [Jacques Couvreur](http://www.twitter.com/jacquescouvreur)
+* [Jean Bisutti](http://www.twitter.com/jean_bisuttk)
+* [Jean Helou](http://www.twitter.com/jeanhelou)
+* [Jean-François Saguin](http://www.twitter.com/jfsaguin)
+* [Jérôme Avoustin](http://www.twitter.com/JeromeAvoustin)
+* [johan martinsson](http://www.twitter.com/johan_alps)
+* [Kad DEMBELE](http://www.twitter.com/demkada)
+* [Ludovic Pradel](http://www.twitter.com/ludopradel)
+* [Ly-Jia Goldstein](http://www.twitter.com/Ly_Jia)
+* [Matthieu baechler](http://www.twitter.com/m_baechler)
+* [Mickael Metesreau](http://www.twitter.com/MiKaDo_O)
+* [Patrick Giry	](http://www.twitter.com/PatrickGiry)
+* [Raphael Ackermann](http://www.twitter.com/acraphae)
+* [Rémy Sanlaville](http://www.twitter.com/sanlaville)
+* [Romeu MOURA](http://www.twitter.com/malk_zameth)
+* [Stephane Rolland](http://www.twitter.com/stphrolland)
