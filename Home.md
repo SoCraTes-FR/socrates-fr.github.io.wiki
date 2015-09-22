@@ -2,7 +2,7 @@ SoCratesFR is in few days ! Let's self-organize it :) !
 
 * [Twitter](http://twitter.com/socrates_fr)
 * Hastag : [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
-* Slack channel : 
+* [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
 
 # Conference
 
