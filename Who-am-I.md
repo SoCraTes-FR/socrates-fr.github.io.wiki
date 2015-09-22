@@ -5,7 +5,7 @@ Who are you ? Tell us ! What do you like, what do you expect...anything about yo
 * [Bruno Boucard](http://www.twitter.com/brunoboucard)
 * [Charles Bouttaz](http://www.twitter.com/CharlesBouttaz)
 * [Christoph Neuroth](http://www.twitter.com/c089)
-* [Clément Bouillier](http://www.twitter.com/clem_bouillier) : software craftsman from Lyon (FR), like CQRS, EventSourcing, DDD, functional programming and many more things...but does not like frameworks !
+* [Clément Bouillier](http://www.twitter.com/clem_bouillier) : software craftsman from Lyon (FR), like CQRS, EventSourcing, DDD, functional programming and many more things...but does not like frameworks and CRUD!
 * [Cyrille MARTRAIRE](http://www.twitter.com/Cyriux)
 * [Emilien Pecoul](http://www.twitter.com/@ouarzy)
 * Farid Chetouani
