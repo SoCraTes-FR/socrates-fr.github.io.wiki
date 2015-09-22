@@ -2,7 +2,7 @@
 
 [Clément](https://twitter.com/clem_bouillier)
 
-I will bring some games
+I will bring some games : Bonanza (bean bargain ?!), Seven Wonders, Tokyo Train...
 
 ---
 
