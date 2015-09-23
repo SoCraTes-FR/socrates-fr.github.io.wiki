@@ -21,7 +21,9 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 We could try to take an awful functionnal code (Trivia for ex, or any other suggestion) and try to refactor it towards better functional design practices.
 
+
 **Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy)
+
 ---
 
 ### How much coupled ? By example !
@@ -55,3 +57,23 @@ Events are both technical and domain concepts. This is why organizing domain dis
 
 **Interested*** No ones :|
 
+---
+
+### CQRS/ES by example
+
+*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)
+
+Now let's code! By example, from scratch or from a running software, let's build a piece of CQRS/ES system
+
+**Interested*** No ones :|
+
+---
+
+### Can we teach software craftsmanship
+*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)
+
+Software Craftsmanship is principle. And you can't teach principle right?
+
+**Interested*** No ones :|
+
+---
