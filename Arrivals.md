@@ -11,6 +11,6 @@ Name              | Traveling by | Time of arrival     | Comments
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday
 Craftsmen from Lyon [@clem_bouillier](https://twitter.com/clem_bouillier) | 2 cars | thursday in the afternoon | see [Google Doc], we are 6 for now(https://docs.google.com/spreadsheets/d/1-rrn_DEsvNshW0e3ep_XqK1M4anNuxetRf3qZK3WbGY/edit?usp=sharing)
 Romeu Moura [@malk_zameth](https://twitter.com/malk_zameth) | train/taxi | 11h03 at Orange
-Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | train/taxi | 11h03 at Orange | I'll try to have a bike like @Ly-Jia 
+Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | train/taxi | 11h03 at Orange |
 Boris Gonnot [@gonnot](https://twitter.com/gonnot) | train/taxi | 15h00 at Orange | looking forward sharing a Taxi
 Ly-Jia Goldstein [@Ly_Jia](https://twitter.com/ly_jia) | train/bike | 15h00 at Orange | rented bike at Orange. 39€ for 3 days + 10€ for 2 additional pods. Booking by sending an email to info@provence-rent-bike.com
