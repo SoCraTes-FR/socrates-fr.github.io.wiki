@@ -5,4 +5,4 @@ Clément Bouillier [@clem_bouillier](https://twitter.com/clem_bouillier) | ? | s
 Ly-Jia Goldstein [@Ly_Jia](https://twitter.com/ly_jia) | bike/train  | 17:58 saturday from Orange | rented bike at Orange. 39€ for 3 days + 10€ for 2 additional pods. Booking by sending an email to info@provence-rent-bike.com
 Boris Gonnot [@gonnot](https://twitter.com/gonnot) | taxi/train  | 17:58 saturday from Orange | looking forward sharing a taxi
 Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | taxi/train  | 17:58 saturday from Orange | looking forward sharing a taxi
-Jean Bisutti [@jeanbisutti](https://twitter.com/jeanbisutti)| taxi/train  | 17:58 saturday from Orange | looking forward sharing a taxi
+Jean Bisutti [@jeanbisutti](https://twitter.com/jean_bisutti)| taxi/train  | 17:58 saturday from Orange | looking forward sharing a taxi
