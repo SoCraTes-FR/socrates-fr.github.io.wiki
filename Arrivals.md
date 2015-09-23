@@ -15,4 +15,4 @@ Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | train/taxi | 1
 Boris Gonnot [@gonnot](https://twitter.com/gonnot) | train/taxi | 15h00 at Orange | looking forward sharing a Taxi
 Ly-Jia Goldstein [@Ly_Jia](https://twitter.com/ly_jia) | train/bike | 15h00 at Orange | rented bike at Orange. 39€ for 3 days + 10€ for 2 additional pods. Booking by sending an email to info@provence-rent-bike.com
 Raphael Ackermann [@acraphae](https://twitter.com/acraphae) | Train | 16:35 at Orange| By train from Avignon.
-Jean Bisutti [@jeanbisutti](https://twitter.com/jeanbisutti) | train/taxi | 15h00 at Orange|
+Jean Bisutti [@jeanbisutti](https://twitter.com/jean_bisutti) | train/taxi | 15h00 at Orange|
