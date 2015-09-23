@@ -51,7 +51,7 @@ Daniel Whittaker has posted about 10 DDD mistakes : http://danielwhittaker.me/20
 
 ### Event Storming: A possible design for event driven architecture
 
-*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)
+*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)*
 
 Events are both technical and domain concepts. This is why organizing domain discussion around events make so much sense and help to have a DDD implementation. It helps developpers to grab the domain picture, and use it in their code. I propose a workshop to discuss this approach and run a little example if required.
 
@@ -61,7 +61,7 @@ Events are both technical and domain concepts. This is why organizing domain dis
 
 ### CQRS/ES by example
 
-*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)
+*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)*
 
 Now let's code! By example, from scratch or from a running software, let's build a piece of CQRS/ES system
 
@@ -70,7 +70,7 @@ Now let's code! By example, from scratch or from a running software, let's build
 ---
 
 ### Can we teach software craftsmanship
-*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)
+*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)*
 
 Software Craftsmanship is principle. And you can't teach principle right?
 
