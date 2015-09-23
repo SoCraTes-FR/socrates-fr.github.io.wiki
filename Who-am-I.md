@@ -14,7 +14,7 @@ Who are you ? Tell us ! What do you like, what do you expect...anything about yo
 * [Franziska Sauerwein](http://www.twitter.com/Singsalad)
 * [Houssam FAKIH](http://www.twitter.com/houssamfakih) : I'm looking forward discussing with all of you about the importance of quantifying the skills a good developer should have and how we can train to improve theses skills. Another topic I'm interested in these days is: devops and how as a developer I could acquire devops skills. 
 * [Jacques Couvreur](http://www.twitter.com/jacquescouvreur)
-* [Jean Bisutti](http://www.twitter.com/jean_bisuttk)
+* [Jean Bisutti](http://www.twitter.com/jean_bisutti)
 * [Jean Helou](http://www.twitter.com/jeanhelou)
 * [Jean-François Saguin](http://www.twitter.com/jfsaguin)
 * [Jérôme Avoustin](http://www.twitter.com/JeromeAvoustin)
