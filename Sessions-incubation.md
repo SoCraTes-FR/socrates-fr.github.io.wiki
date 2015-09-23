@@ -74,7 +74,7 @@ Now let's code! By example, from scratch or from a running software, let's build
 
 Software Craftsmanship is principle. And you can't teach principle right? Let's discuss it :)
 
-**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler), [Houssam Fakih](https://twitter.com/houssamfakih), [Jean Bisutti] (https://twitter.com/jean_bisutti)
+**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler), [Houssam Fakih](https://twitter.com/houssamfakih), [Jean Bisutti] (https://twitter.com/jean_bisutti), [Clément Bouillier](https://twitter.com/clem_bouillier)
 
 ---
 
