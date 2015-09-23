@@ -22,7 +22,7 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 We could try to take an awful functionnal code (Trivia for ex, or any other suggestion) and try to refactor it towards better functional design practices.
 
 
-**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy)
+**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy), [Matthieu Baechler](https://twitter.com/m_baechler)
 
 ---
 
@@ -55,7 +55,7 @@ Daniel Whittaker has posted about 10 DDD mistakes : http://danielwhittaker.me/20
 
 Events are both technical and domain concepts. This is why organizing domain discussion around events make so much sense and help to have a DDD implementation. It helps developpers to grab the domain picture, and use it in their code. I propose a workshop to discuss this approach and run a little example if required.
 
-**Interested*** No ones :|
+**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler) :|
 
 ---
 
@@ -65,7 +65,7 @@ Events are both technical and domain concepts. This is why organizing domain dis
 
 Now let's code! By example, from scratch or from a running software, let's build a piece of CQRS/ES system
 
-**Interested*** No ones :|
+**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler) :|
 
 ---
 
@@ -74,6 +74,13 @@ Now let's code! By example, from scratch or from a running software, let's build
 
 Software Craftsmanship is principle. And you can't teach principle right? Let's discuss it :)
 
-**Interested*** No ones :|
+**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler) :|
 
 ---
+
+### How much should we test
+*Hosted by [Matthieu Baechler](https://twitter.com/m_baechler)*
+
+We agree testing is an important part of programming. But what kind of tests ? How much of each kind ? Is there any rule to define execution time or investment limit ?
+
+**Interested*** No ones :|
