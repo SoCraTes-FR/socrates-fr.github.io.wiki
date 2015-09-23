@@ -72,7 +72,7 @@ Now let's code! By example, from scratch or from a running software, let's build
 ### Can we teach software craftsmanship
 *Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)*
 
-Software Craftsmanship is principle. And you can't teach principle right?
+Software Craftsmanship is principle. And you can't teach principle right? Let's discuss it :)
 
 **Interested*** No ones :|
 
