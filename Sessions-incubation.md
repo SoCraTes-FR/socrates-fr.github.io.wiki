@@ -21,8 +21,7 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 We could try to take an awful functionnal code (Trivia for ex, or any other suggestion) and try to refactor it towards better functional design practices.
 
-**Interested*** No one ? :|
-
+**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy)
 ---
 
 ### How much coupled ? By example !
@@ -31,7 +30,10 @@ We could try to take an awful functionnal code (Trivia for ex, or any other sugg
 
 We have an interesting discussion with Sandro Mancuso and others at MUG Lyon around how much coupled or decoupled we should afford in our applications...Discussion started from CQRS, Event Sourcing, DDD, IDD (from Sandro), Event Driven Architecture considerations...huge subject, but I would like to discuss around concrete examples of good/bad coupling/decoupling.
 
-**Interested*** No one ? :|
+[Emilien Pecoul](https://twitter.com/Ouarzy) added: I would suggest to go further than coupling or not, but try to find out pros and cons of both event driven vs more classical one like IDD. Also I think discuss a lot about the convergence of both: Behaviour become the center of your design.
+
+
+**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy)
 
 ---
 
@@ -41,4 +43,15 @@ We have an interesting discussion with Sandro Mancuso and others at MUG Lyon aro
 
 Daniel Whittaker has posted about 10 DDD mistakes : http://danielwhittaker.me/2015/07/05/are-you-making-these-10-ddd-mistakes/. I would like to discuss about it with you.
 
-**Interested*** No one ? :|
+**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy)
+
+---
+
+### Event Storming: A possible design for event driven architecture
+
+*Hosted by [Emilien Pecoul](https://twitter.com/Ouarzy)
+
+Events are both technical and domain concepts. This is why organizing domain discussion around events make so much sense and help to have a DDD implementation. It helps developpers to grab the domain picture, and use it in their code. I propose a workshop to discuss this approach and run a little example if required.
+
+**Interested*** No ones :|
+
