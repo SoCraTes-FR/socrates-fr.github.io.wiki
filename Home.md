@@ -8,6 +8,7 @@ SoCratesFR is in few days ! Let's self-organize it :) !
 
 * [[Contacts]] : for any problems during your stay, please contact the organisers
 * [[Sessions incubation]] : come up with cool ideas for the conference
+* [[Lightening talks]] : if you have a subject to present in 5 minutes
 * [[Side activities]] : propose anything for evening, morning...like sport, games...
 * [[Who am I]] : introduce yourself
 
