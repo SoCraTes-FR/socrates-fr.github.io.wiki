@@ -11,8 +11,8 @@ I will bring some games : Bonanza (bean bargain ?!), Seven Wonders, Tokyo Train.
 [Clément](https://twitter.com/clem_bouillier)
 
 I propose to have a run on friday and/or saturday morning. Take your shoes and suit ! :)
-Name              | twitter | Comment
-------------------|--------------|---------------------|-----------------------
+Name              | twitter      | Comment
+------------------|--------------|---------------------
 |Emilien|[@ouarzy](https://twitter.com/Ouarzy) | I'm in!|
 |Jean|[@jeanhelou](https://twitter.com/jeanhelou) | 100% of sports accidents occur when doing sports, I'll pass :p|
 
