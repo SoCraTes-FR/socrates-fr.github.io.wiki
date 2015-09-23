@@ -18,8 +18,6 @@ Who are you ? Tell us ! What do you like, what do you expect...anything about yo
 * [Jean Helou](http://www.twitter.com/jeanhelou)
 * [Jean-François Saguin](http://www.twitter.com/jfsaguin)
 * [Jérôme Avoustin](http://www.twitter.com/JeromeAvoustin)
-* [johan martinsson](http://www.twitter.com/johan_alps)
-* [Kad DEMBELE](http://www.twitter.com/demkada)
 * [Ludovic Pradel](http://www.twitter.com/ludopradel)
 * [Ly-Jia Goldstein](http://www.twitter.com/Ly_Jia)
 * [Matthieu baechler](http://www.twitter.com/m_baechler)
