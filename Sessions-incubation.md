@@ -35,7 +35,7 @@ We have an interesting discussion with Sandro Mancuso and others at MUG Lyon aro
 [Emilien Pecoul](https://twitter.com/Ouarzy) added: I would suggest to go further than coupling or not, but try to find out pros and cons of both event driven vs more classical one like IDD. Also I think discuss a lot about the convergence of both: Behaviour become the center of your design.
 
 
-**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy)
+**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy), [jean Bisutti] (https://twitter.com/jean_bisutti)
 
 ---
 
@@ -45,7 +45,7 @@ We have an interesting discussion with Sandro Mancuso and others at MUG Lyon aro
 
 Daniel Whittaker has posted about 10 DDD mistakes : http://danielwhittaker.me/2015/07/05/are-you-making-these-10-ddd-mistakes/. I would like to discuss about it with you.
 
-**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy), [Houssam Fakih](https://twitter.com/houssamfakih)
+**Interested*** [Emilien Pecoul](https://twitter.com/Ouarzy), [Houssam Fakih](https://twitter.com/houssamfakih), [jean Bisutti] (https://twitter.com/jean_bisutti)
 
 ---
 
@@ -65,7 +65,7 @@ Events are both technical and domain concepts. This is why organizing domain dis
 
 Now let's code! By example, from scratch or from a running software, let's build a piece of CQRS/ES system
 
-**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler) :|
+**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler), [jean Bisutti] (https://twitter.com/jean_bisutti)
 
 ---
 
@@ -74,7 +74,7 @@ Now let's code! By example, from scratch or from a running software, let's build
 
 Software Craftsmanship is principle. And you can't teach principle right? Let's discuss it :)
 
-**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler), [Houssam Fakih](https://twitter.com/houssamfakih)
+**Interested*** [Matthieu Baechler](https://twitter.com/m_baechler), [Houssam Fakih](https://twitter.com/houssamfakih), [jean Bisutti] (https://twitter.com/jean_bisutti)
 
 ---
 
@@ -83,4 +83,4 @@ Software Craftsmanship is principle. And you can't teach principle right? Let's 
 
 We agree testing is an important part of programming. But what kind of tests ? How much of each kind ? Is there any rule to define execution time or investment limit ?
 
-**Interested*** [Houssam Fakih](https://twitter.com/houssamfakih)
+**Interested*** [Houssam Fakih](https://twitter.com/houssamfakih), [jean Bisutti] (https://twitter.com/jean_bisutti)
