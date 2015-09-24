@@ -4,6 +4,8 @@
 
 I will bring some games : Bonanza (bean bargain ?!), Seven Wonders, Tokyo Train...
 
+[Ludo](https://twitter.com/ludopradel) : splendor, jungle speed...
+
 ---
 
 ## Running in the morning
@@ -18,6 +20,7 @@ Name              | twitter      | Comment
 ------------------|--------------|---------------------
 |Emilien|[@ouarzy](https://twitter.com/Ouarzy) | I'm in!|
 |Jean|[@jeanhelou](https://twitter.com/jeanhelou) | 100% of sports accidents occur when doing sports, I'll pass :p|
+|Ludo|[@ludopradel](https://twitter.com/ludopradel) | I'm in!|
 
 ---
 # Video streaming/recording on the cheap 
