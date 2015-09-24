@@ -17,3 +17,4 @@ Ly-Jia Goldstein [@Ly_Jia](https://twitter.com/ly_jia) | train/bike | 15h00 at O
 Raphael Ackermann [@acraphae](https://twitter.com/acraphae) | Train | 16:35 at Orange| By train from Avignon.
 Jean Bisutti [@jeanbisutti](https://twitter.com/jean_bisutti) | train/taxi | 15h00 at Orange|
 Jean-François Saguin [@jfsaguin](https://twitter.com/jfsaguin) | train/taxi | 15h00 at Orange | looking forward sharing a Taxi
+Ludo Pradel [@ludopradel](https://twitter.com/ludopradel) | car | Around 6:30pm | 
