@@ -1,5 +1,6 @@
 SoCratesFR is in few days ! Let's self-organize it :) !
 
+* [The Agenda](http://lanyrd.com/2015/socrates-fr/)
 * [Twitter](http://twitter.com/socrates_fr)
 * Hastag : [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
 * [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
