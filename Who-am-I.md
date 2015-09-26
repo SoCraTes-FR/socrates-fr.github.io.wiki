@@ -10,7 +10,7 @@ Who are you ? Tell us ! What do you like, what do you expect...anything about yo
 * [Emilien Pecoul](http://www.twitter.com/@ouarzy)
 * Farid Chetouani
 * [Fernandez Ludovic](http://www.twitter.com/ludnadez)
-* [Franck Ernewein](http://www.twitter.com/franckernewein)
+* [Franck Ernewein](http://www.twitter.com/franckernewein) Javascripter, vim user, and Coincidence Driven Developpement evangelist
 * [Franziska Sauerwein](http://www.twitter.com/Singsalad)
 * [Houssam FAKIH](http://www.twitter.com/houssamfakih) : I'm looking forward discussing with all of you about the importance of quantifying the skills a good developer should have and how we can train to improve theses skills. Another topic I'm interested in these days is: devops and how as a developer I could acquire devops skills. 
 * [Jacques Couvreur](http://www.twitter.com/jacquescouvreur)
