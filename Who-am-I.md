@@ -17,7 +17,7 @@ Who are you ? Tell us ! What do you like, what do you expect...anything about yo
 * [Jean Bisutti](http://www.twitter.com/jean_bisutti)
 * [Jean Helou](http://www.twitter.com/jeanhelou)
 * [Jean-François Saguin](http://www.twitter.com/jfsaguin)
-* [Jérôme Avoustin](http://www.twitter.com/JeromeAvoustin)
+* [Jérôme Avoustin](http://www.twitter.com/JeromeAvoustin) : Happy developer @ [Tweetping](http://www.twitter.com/TweetpingGlobal). Found of JS, hate Scala (but still like Jean :) )
 * [Ludovic Pradel](http://www.twitter.com/ludopradel)
 * [Ly-Jia Goldstein](http://www.twitter.com/Ly_Jia)
 * [Matthieu baechler](http://www.twitter.com/m_baechler)
