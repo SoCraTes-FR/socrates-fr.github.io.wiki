@@ -27,3 +27,4 @@ Who are you ? Tell us ! What do you like, what do you expect...anything about yo
 * [Rémy Sanlaville](http://www.twitter.com/sanlaville)
 * [Romeu Moura](http://www.twitter.com/malk_zameth)
 * [Stephane Rolland](http://www.twitter.com/stphrolland)
+* [Mickael Metesreau](https://twitter.com/MiKaDo_O)
