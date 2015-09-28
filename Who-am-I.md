@@ -8,7 +8,7 @@ Who are you ? Tell us ! What do you like, what do you expect...anything about yo
 * [Clément Bouillier](http://www.twitter.com/clem_bouillier) : software craftsman from Lyon (FR), like CQRS, EventSourcing, DDD, functional programming and many more things...but do not like frameworks and CRUD!
 * [Cyrille Martraire](http://www.twitter.com/Cyriux)
 * [Emilien Pecoul](http://www.twitter.com/@ouarzy)
-* Farid Chetouani
+* [Farid Chetouani] (https://twitter.com/fchetou)
 * [Fernandez Ludovic](http://www.twitter.com/ludnadez)
 * [Franck Ernewein](http://www.twitter.com/franckernewein) Javascripter, vim user, and Coincidence Driven Developpement evangelist
 * [Franziska Sauerwein](http://www.twitter.com/Singsalad)
