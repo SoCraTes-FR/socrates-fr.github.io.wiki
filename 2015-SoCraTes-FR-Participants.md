@@ -1,5 +1,3 @@
-Who are you ? Tell us ! What do you like, what do you expect...anything about you :)
-
 * [Arnaud Lemaire](http://www.twitter.com/lilobase)
 * [Boris Gonnot	](http://www.twitter.com/gonnot)
 * [Bruno Boucard](http://www.twitter.com/brunoboucard)
