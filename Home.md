@@ -19,7 +19,7 @@ SoCratesFR is in few days ! Let's self-organize it :) !
 
 ## 2015
 * [The Agenda on Lanyrd (What? When? Where?)](http://lanyrd.com/2015/socrates-fr/)
-* [[Who am I]] : 2015 Participants
+* [[2015 SoCraTes FR Participants]]
 * [[Sessions incubation]] 2015 Participants
 * [[Lightning talks]] 2015 Participants
 * [[Side activities]] 2015 Participants
