@@ -7,9 +7,9 @@ SoCratesFR is in few days ! Let's self-organize it :) !
 # Conference
 
 * [[Contacts]] : for any problems during your stay or if you need help
-* [[Sessions incubation]] : come up with cool ideas for the conference
-* [[Lightning talks]] : if you have a subject to present in 5 minutes
-* [[Side activities]] : propose anything for evening, morning...like sport, games...
+* [[Sessions Incubation 2016]] : come up with cool ideas for the conference
+* [[Lightning talks 2016]] : if you have a subject to present in 5 minutes
+* [[Side activities 2016]] : propose anything for evening, morning...like sport, games...
 * [[Who am I]] : introduce yourself
 
 # Travel
