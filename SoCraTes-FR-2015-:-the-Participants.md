@@ -1,4 +1,5 @@
 * [Arnaud Lemaire](http://www.twitter.com/lilobase)
+* [Antoine Sauvinet](https://twitter.com/oinant)
 * [Boris Gonnot	](http://www.twitter.com/gonnot)
 * [Bruno Boucard](http://www.twitter.com/brunoboucard)
 * [Charles Bouttaz](http://www.twitter.com/CharlesBouttaz)
@@ -25,5 +26,4 @@
 * [Rémy Sanlaville](http://www.twitter.com/sanlaville)
 * [Romeu Moura](http://www.twitter.com/malk_zameth)
 * [Stephane Rolland](http://www.twitter.com/stphrolland)
-* [Mickael Metesreau](https://twitter.com/MiKaDo_O)
-* [Antoine Sauvinet](https://twitter.com/oinant)
+
