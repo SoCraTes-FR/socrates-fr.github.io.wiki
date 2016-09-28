@@ -26,3 +26,4 @@
 * [Romeu Moura](http://www.twitter.com/malk_zameth)
 * [Stephane Rolland](http://www.twitter.com/stphrolland)
 * [Mickael Metesreau](https://twitter.com/MiKaDo_O)
+* [Antoine Sauvinet](https://twitter.com/oinant)
