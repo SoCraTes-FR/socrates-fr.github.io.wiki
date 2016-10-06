@@ -1,1 +1,3 @@
 Add your name here, your twitter and introduce yourself :)
+
+* [Amélie Cornélis](https://twitter.com/AmelieCornelis): Dev at the [European Bioinformatics Institute](http://www.ebi.ac.uk/) near Cambridge, UK. Mostly Java backend development, some JavaScript and Typescript. Recently started on Federated Identities. Co-organiser of the [Cambridge Software Craftsmanship Community](https://www.meetup.com/Cambridge-Software-Craftsmanship/). 
