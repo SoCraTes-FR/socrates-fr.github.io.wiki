@@ -14,7 +14,7 @@ SoCratesFR is in few days ! Let's self-organize it :) !
 * [[Who am I ?]] : introduce yourself
 
 # Travel
-
+* [[Information]]
 * [[Arrivals]] : share a taxi or car on your way to the venue
 * [[Departures]] : share a taxi or car on your way back from the conference.
 
