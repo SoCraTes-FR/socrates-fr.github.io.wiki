@@ -6,4 +6,4 @@ Mickael Metesreau [@MiKaDo_O](https://twitter.com/MiKaDo_O) | TGV/taxi | 17:56 T
 Jean Bisutti [@jean_bisutti](https://twitter.com/jean_bisutti) | TGV/taxi | 17:56 Sunday from Orange
 Xavier Bloumine [@bloumix](https://twitter.com/bloumix) | TGV/taxi | 17:56 Sunday from Orange
 Amélie Cornélis [@AmelieCornelis](https://twitter.com/AmelieCornelis) | TER/taxi | 14:37 Sunday from Orange
-Amélie Cornélis [@EnamsuoBarry](https://twitter.com/EnamsuoBarry) | TGV/taxi | 17:56 Sunday from Orange
+Ousmane Barry [@EnamsuoBarry](https://twitter.com/EnamsuoBarry) | TGV/taxi | 17:56 Sunday from Orange
