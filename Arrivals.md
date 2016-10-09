@@ -11,9 +11,9 @@ Name              | Traveling by | Time of arrival     | Comments
 Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | TGV Paris-Orange/taxi | 11:00 Thursday | Arrival Time at Orange then Taxi
 Boris Gonnot [@gonnot](https://twitter.com/gonnot) | TGV Paris-Orange/taxi | 11:00 Thursday | Arrival Time at Orange then Taxi
 Mickael Metesreau [@MiKaDo_O](https://twitter.com/MiKaDo_O) | TGV Paris-Orange/taxi | 11:00 Thursday | Arrival Time at Orange then Taxi
+Khaled Souf [@khaledsouf](https://twitter.com/khaledsouf) | TGV Paris-Orange/taxi | 11:00 Thursday | Arrival Time at Orange then Taxi
 Jean Bisutti [@jean_bisutti](https://twitter.com/jean_bisutti) | TGV Paris-Orange/taxi | 12:54 Thursday | Arrival Time at Orange then Taxi
 Xavier Bloumine [@bloumix](https://twitter.com/bloumix) | TGV Paris-Orange/taxi | 12:54 Thursday | Arrival Time at Orange then Taxi
 Amélie Cornélis [@AmelieCornelis](https://twitter.com/AmelieCornelis) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 Ousmane Barry [@EnamsuoBarry](https://twitter.com/EnamsuoBarry) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 Jean-François Saguin [@jfsaguin](https://twitter.com/jfsaguin) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
-Khaled Souf [@khaledsouf](https://twitter.com/khaledsouf) | TGV Paris-Orange/taxi | 11:00 Thursday | Arrival Time at Orange then Taxi
