@@ -19,7 +19,7 @@ Add your name here, your twitter and introduce yourself :)
 *	Franck Ernewein
 *	Franziska Sauerwein
 *	Guillaume Techene
-*	Houssam Fakih
+* [Houssam Fakih](http://www.twitter.com/houssamfakih)
 *	Jean Bisutti
 *	Jean-François Saguin
 *	Jérôme Avoustin
