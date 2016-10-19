@@ -1,0 +1,12 @@
+# Sunday Workshops
+Copy this template to add your own workshop proposal:
+
+```
+### Title
+
+Short intro text: what is this about
+
+Host: Your name
+Min. participants:
+Max. participants:
+```
