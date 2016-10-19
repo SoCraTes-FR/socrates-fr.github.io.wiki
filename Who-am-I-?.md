@@ -45,7 +45,7 @@ Add your name here, your twitter and introduce yourself :)
 *	Stephan Gernand
 *	[Thierry de Pauw](http://thinkinglabs.io/): Agile Technical Coach and Software Engineer. I try to help teams to adopt the technical practices that will enable them to deliver higher quality products at a higher speed and at lower costs. Basically, everything that helps them to be prepared for Continuous Delivery.
 Mostly Java backend development, some HTML5/JavaScript front-end, some experience with Python. Interested in lot's of programming languages: Haskell, Clojure, Ruby, Python, ...
-*	Tobias Goeschel
+*	[Tobias Goeschel](http://twitter.com/w3ltraumpirat): Slowly, but surely, aging Developer, Agile and SW Craftsmanship coach and consultant. I have come to like working with people more than working with computers. Consequently, I tend not to invest too much in a particular tech any more, but currently, I am wildly and madly in love with Scala and FP. Happily co-organizing SoCraTes Germany.
 *	Wilfrid Falaise
 *	Xavier Boulmine
 *	Xavier Detant
