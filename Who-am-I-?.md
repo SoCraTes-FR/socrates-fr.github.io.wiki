@@ -43,7 +43,8 @@ Add your name here, your twitter and introduce yourself :)
 *	Romeu Moura
 *	Ruddy Palvair
 *	Stephan Gernand
-*	[Thierry de Pauw](http://thinkinglabs.io/): Agile Technical Coach and Software Engineer. I try to help teams to adopt the technical practices that will enable them to deliver higher quality products and at a higher speed and at lower costs. Mostly Java backend development, some HTML5/JavaScript front-end, some experience with Python. Interested in lot's of programming languages: Haskell, Clojure, Ruby, Python, ...
+*	[Thierry de Pauw](http://thinkinglabs.io/): Agile Technical Coach and Software Engineer. I try to help teams to adopt the technical practices that will enable them to deliver higher quality products at a higher speed and at lower costs. Basically, everything that helps them to be prepared for Continuous Delivery.
+Mostly Java backend development, some HTML5/JavaScript front-end, some experience with Python. Interested in lot's of programming languages: Haskell, Clojure, Ruby, Python, ...
 *	Tobias Goeschel
 *	Wilfrid Falaise
 *	Xavier Boulmine
