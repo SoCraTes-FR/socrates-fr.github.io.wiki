@@ -20,3 +20,4 @@ Jean-François Saguin [@jfsaguin](https://twitter.com/jfsaguin) | TGV Paris-Oran
 Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | TGV Bruxelles-Orange/taxi | 14:34 Thursday | Arrival Time at Orange then Taxi
 [Franzi](https://twitter.com/singsalad) | Plane -> MRS/rental car | 5-6pm Thursday | Two seats in the car
 [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane -> Lyon/Avis Rental | 9am Thursday(Lyon), Noonish(Conf) | 2-3 seats in the car 
+Jérôme Avoustin [@jeromeavoustin](https://twitter.com/jeromeavoustin) | Car from Montpellier | 8:00pm Thursday | Stopover at my accommodation before going to the venue.
