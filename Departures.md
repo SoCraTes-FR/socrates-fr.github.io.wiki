@@ -10,3 +10,4 @@ Ousmane Barry [@EnamsuoBarry](https://twitter.com/EnamsuoBarry) | TGV/taxi | 17:
 Khaled Souf [@khaledsouf](https://twitter.com/khaledsouf) | TGV/taxi | 17:56 Sunday from Orange
 Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | TGV/taxi | 08:11 Monday from Orange
 [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Avis Rental -> Plane/Lyon | 4pm(Conf) -> 6pm(Lyon)
+Jérôme Avoustin [@jeromeavoustin](https://twitter.com/jeromeavoustin) | Car | Anytime Sunday afternoon, before 6pm | 2 seats left
