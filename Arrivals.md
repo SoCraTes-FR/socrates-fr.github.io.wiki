@@ -19,4 +19,4 @@ Ousmane Barry [@EnamsuoBarry](https://twitter.com/EnamsuoBarry) | TGV Paris-Oran
 Jean-François Saguin [@jfsaguin](https://twitter.com/jfsaguin) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | TGV Bruxelles-Orange/taxi | 14:34 Thursday | Arrival Time at Orange then Taxi
 [Franzi](https://twitter.com/singsalad) | Plane -> MRS/rental car | 5-6pm Thursday | Two seats in the car
-[Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane -> Avis Rental | 9am Thursday | 2-3 seats in the car 
+[Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane -> Lyon/Avis Rental | 9am Thursday(Lyon), Noonish(Conf) | 2-3 seats in the car 
