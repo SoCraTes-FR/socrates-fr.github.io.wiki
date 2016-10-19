@@ -18,3 +18,4 @@ Amélie Cornélis [@AmelieCornelis](https://twitter.com/AmelieCornelis) | TGV Pa
 Ousmane Barry [@EnamsuoBarry](https://twitter.com/EnamsuoBarry) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 Jean-François Saguin [@jfsaguin](https://twitter.com/jfsaguin) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | TGV Bruxelles-Orange/taxi | 14:34 Thursday | Arrival Time at Orange then Taxi
+[Franzi](https://twitter.com/singsalad) | Plane -> MRS/rental car | 5-6pm Thursday | Two seats in the car
