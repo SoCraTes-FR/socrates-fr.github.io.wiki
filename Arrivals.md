@@ -21,3 +21,4 @@ Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | TGV Bruxelles-Orange/tax
 [Franzi](https://twitter.com/singsalad) | Plane -> MRS/rental car | 5-6pm Thursday | Two seats in the car
 [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane -> Lyon/Avis Rental | 9am Thursday(Lyon), Noonish(Conf) | 2-3 seats in the car 
 Jérôme Avoustin [@jeromeavoustin](https://twitter.com/jeromeavoustin) | Car from Montpellier | 8:00pm Thursday | Stopover at my accommodation before going to the venue. 2 seats left.
+[alebaffa](@alebaffa), [Christian Ceelen](@cceleen), [Przemyslaw Koziel](@randspy) | Car from Sophia Antipolis | 4PM Thursday | 1 seat. Can stop in Orange train station.
