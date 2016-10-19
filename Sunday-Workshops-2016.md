@@ -1,4 +1,4 @@
-# Sunday Workshops
+# Sunday Workshops 2016
 Copy this template to add your own workshop proposal:
 
 ```
