@@ -24,3 +24,4 @@ Jérôme Avoustin [@jeromeavoustin](https://twitter.com/jeromeavoustin) | Car fr
 [alebaffa](@alebaffa), [Christian Ceelen](@cceleen), [Przemyslaw Koziel](@randspy) | Car from Sophia Antipolis | 4PM Thursday | 1 seat. Can stop in Orange train station.
 Nelson da Costa [@baruica](https://twitter.com/baruica) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 Cédric Rup [@CedricRup](https://twitter.com/CedricRup) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
+Guillaume Téchené [@GTechene](https://twitter.com/GTechene) | TGV Paris-Orange/Taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
