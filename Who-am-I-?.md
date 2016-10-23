@@ -33,7 +33,7 @@ Add your name here, your twitter and introduce yourself :)
 *	Martin Dürrmeier
 *	Michelle Avomo
 *	Mickael Metesreau
-*	Mikaël Letang
+*	[Mikaël Letang](http://twitter.com/mikael_letang)
 *	Nelson Da Costa
 *	Nicolas Gouzy
 *	Ousmane Barry
