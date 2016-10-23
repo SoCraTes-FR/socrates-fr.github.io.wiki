@@ -14,3 +14,4 @@ Jérôme Avoustin [@jeromeavoustin](https://twitter.com/jeromeavoustin) | Car | 
 Nelson da Costa [@baruica](https://twitter.com/baruica) | TGV/taxi | 17:56 Sunday from Orange
 Cédric Rup [@CedricRup](https://twitter.com/CedricRup) | TGV/taxi | 17:56 Sunday from Orange
 Guillaume Téchené [@GTechene](https://twitter.com/GTechene) | TGV/taxi | 15:03 Sunday from Orange 
+Mikaël Létang [@mikael_letang](https://twitter.com/mikael_letang) | TGV/taxi | 17:56 Sunday from Orange
