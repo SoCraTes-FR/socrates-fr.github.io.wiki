@@ -49,3 +49,4 @@ Mostly Java backend development, some HTML5/JavaScript front-end, some experienc
 *	Wilfrid Falaise
 *	Xavier Boulmine
 *	Xavier Detant
+*	David Panza
