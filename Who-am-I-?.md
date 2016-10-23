@@ -20,7 +20,7 @@ Add your name here, your twitter and introduce yourself :)
 *	Franziska Sauerwein
 *	[Guillaume Téchené](https://twitter.com/GTechene): I am a developer for [Nexeo](http://nexeo.fr) currently working in a large corporate investment bank. My background is mostly back-end oriented with managed languages such as C# or Java. I love katas, TDD and mob programming. And gaming too (currently playing a ton of Overwatch).
 * [Houssam Fakih](http://www.twitter.com/houssamfakih)
-*	Jean Bisutti
+*	[Jean Bisutti] (https://twitter.com/jean_bisutti)
 *	Jean-François Saguin
 *	Jérôme Avoustin
 *	Johan Martinsson
