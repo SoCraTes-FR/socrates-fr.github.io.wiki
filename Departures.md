@@ -1,7 +1,7 @@
 Name              | Traveling by | Time of departure | Comments
 ------------------|--------------|---------------------|-----------------------
-Boris Gonnot [@gonnot](https://twitter.com/gonnot) | TGV/taxi | 17:58 Thursday from Orange
-Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | TGV/taxi | 17:58 Thursday from Orange
+Boris Gonnot [@gonnot](https://twitter.com/gonnot) | TGV/taxi | 17:56 Sunday from Orange
+Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | TGV/taxi | 17:56 Sunday from Orange
 Mickael Metesreau [@MiKaDo_O](https://twitter.com/MiKaDo_O) | TGV/taxi | 17:56 Sunday from Orange
 Jean Bisutti [@jean_bisutti](https://twitter.com/jean_bisutti) | TGV/taxi | 17:56 Sunday from Orange
 Xavier Bloumine [@bloumix](https://twitter.com/bloumix) | TGV/taxi | 17:56 Sunday from Orange
