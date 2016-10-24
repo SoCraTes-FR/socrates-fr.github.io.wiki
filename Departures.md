@@ -17,3 +17,4 @@ Guillaume Téchené [@GTechene](https://twitter.com/GTechene) | TGV/taxi | 15:03
 Mikaël Létang [@mikael_letang](https://twitter.com/mikael_letang) | TGV/taxi | 17:56 Sunday from Orange
 David Panza [@PanzaDavid](https://twitter.com/PanzaDavid) | TGV/taxi | 13:00 Sunday from Orange
 Arnaud LEMAIRE [@lilobase](https://twitter.com/lilobase) | TGV (Orange-Paris)/taxi | 17:56 Sunday from Orange
+Ségolène Galabert | TGV (Orange-Paris)/taxi | 17:56 Sunday from Orange
