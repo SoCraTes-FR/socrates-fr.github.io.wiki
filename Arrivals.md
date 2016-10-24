@@ -26,3 +26,4 @@ Nelson da Costa [@baruica](https://twitter.com/baruica) | TGV Paris-Orange/taxi 
 Cédric Rup [@CedricRup](https://twitter.com/CedricRup) | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 Guillaume Téchené [@GTechene](https://twitter.com/GTechene) | TGV Paris-Orange/Taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 David Panza [@PanzaDavid](https://twitter.com/PanzaDavid) | TGV Paris-Orange/Taxi | 17:22 Thursday | Arrival Time at Orange then Taxi
+Arnaud LEMAIRE [@lilobase](https://twitter.com/lilobase) | TGV Paris-Orange/Taxi | 18:34 Thursday | Arrival Time at Orange then Taxi
