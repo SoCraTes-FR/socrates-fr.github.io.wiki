@@ -6,6 +6,7 @@ Add your name here, your twitter and introduce yourself :)
 *	Anthyme CAILLARD
 *	Antoine Sauvinet
 *	Arnaud Lemaire
+*	Benoît Chiquet
 *	Benoît Maurice
 *	Boris Gonnot
 *	Bruno Margueritat
