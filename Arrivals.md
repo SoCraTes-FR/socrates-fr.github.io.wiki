@@ -16,7 +16,7 @@ Taxi | Departure Time from Orange| Passenger 1  | Passenger 2|Passenger 3|Passen
 Taxi#1| 11h |Houssam|Mickael|Boris|Khaled|
 Taxi#1| 11h |Anthyme||||
 Taxi#2| 15h01 |Ousmane|Cyrille|Nelson|Cédric Rup|
-Taxi#3| 15h01 |Ségolène G|Thomas P|Patrick G||
+Taxi#3| 15h01 |Ségolène G|Thomas P|Patrick G|Bruno M|
 
 
 #Arrival Time
