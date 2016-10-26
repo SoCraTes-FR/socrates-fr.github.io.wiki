@@ -41,7 +41,7 @@ Add your name here, your twitter and introduce yourself :)
 *	Patrick Giry
 *	Przemyslaw Koziel
 *	Rémy Sanlaville
-*	Romeu Moura
+*	[Romeu Moura](https://twitter.com/malk_zameth)
 *	Ruddy Palvair
 *	Ségolène Galabert: Senior Agile Software Developer.
 *	Stephan Gernand
