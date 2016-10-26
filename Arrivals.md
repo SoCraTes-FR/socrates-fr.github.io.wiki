@@ -6,12 +6,11 @@
 
 > Tel : +33 (0)4 75 97 21 10
 
-#Taxi Booking Departure from Orange
-Taxi #1 
+#Taxi Booking Departure from Orange 
 
-Departure Time from Orange| Passenger 1  | Passenger 2|Passenger 3|Passenger 4|
-------------------|--------------|------------|-----------|-----------|
-11h |||||
+Taxi | Departure Time from Orange| Passenger 1  | Passenger 2|Passenger 3|Passenger 4|
+------|------------------|--------------|------------|-----------|-----------|
+Taxi#1| 11h |Houssam|Mickael|Boris||
 
 
 #Arrival Time
