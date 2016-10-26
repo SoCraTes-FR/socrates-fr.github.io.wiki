@@ -45,3 +45,4 @@ Cyrille Martraire [@cyriux](https://twitter.com/cyriux) | TGV Paris-Orange/Taxi 
 Ségolène Galabert | TGV Paris-Orange/taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
 David Panza [@PanzaDavid](https://twitter.com/PanzaDavid) | TGV Paris-Orange/Taxi | 17:22 Thursday | Arrival Time at Orange then Taxi
 Arnaud LEMAIRE [@lilobase](https://twitter.com/lilobase) | TGV Paris-Orange/Taxi | 18:34 Thursday | Arrival Time at Orange then Taxi
+Thomas PLOYON | TGV Paris-Orange/Taxi | 15:01 Thursday | Arrival Time at Orange then Taxi
