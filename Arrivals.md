@@ -54,3 +54,4 @@ Arnaud LEMAIRE [@lilobase](https://twitter.com/lilobase) | TGV Paris-Orange/Taxi
 Patrick GIRY [@PatrickGIRY](https://twitter.com/PatrickGIRY) | TGV Paris-Orange/Taxi (Coach 008 - Seat 021)| 15:01 Thursday | Arrival Time at Orange then Taxi
 Marouane BEN AMARA [@BenAmaraMarou](https://twitter.com/BenAmaraMarou) | TGV Lyon-Orange/Taxi | 17:22 Thursday | Arrival Time at Orange then Taxi
 Romeu MOURA [@malk_zameth](https://twitter.com/malk_zameth) | TGV Lyon-Orange/Taxi | 21:00 Thursday | Arrival Time at Orange then Taxi
+Benoit CHIQUET | TGV Lyon-Orange/Taxi | 21:00 Thursday | Arrival Time at Orange then Taxi
