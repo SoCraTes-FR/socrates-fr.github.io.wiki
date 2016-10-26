@@ -52,3 +52,4 @@ Mostly Java backend development, some HTML5/JavaScript front-end, some experienc
 *	Xavier Boulmine
 *	Xavier Detant
 *	David Panza
+*       Thomas PLOYON
