@@ -19,7 +19,7 @@ Taxi#2| 12h54 |Jean|Xavier|||
 Taxi#3| 14h34 |Thierry||||
 Taxi#4| 15h01 |Ousmane|Cyrille|Nelson|Cédric Rup|
 Taxi#5| 15h01 |Ségolène G|Thomas P|Patrick G|Bruno M|
-Taxi#6| 15h01 |Amélie C|Guillaume T|Christian Dräger||
+Taxi#6| 15h01 |Amélie C|Guillaume T|Christian Dräger|JF Saguin|
 Taxi#7| 17h22 |Marouane|David P|||
 Taxi#8| 18h34 | Arnaud LEMAIRE (Paris -> Lyon -> Orange)
 Taxi#9| 21h00 |Romeu M|Benoit C|||
