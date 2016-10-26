@@ -59,3 +59,6 @@ Marouane BEN AMARA [@BenAmaraMarou](https://twitter.com/BenAmaraMarou) | TGV Lyo
 Romeu MOURA [@malk_zameth](https://twitter.com/malk_zameth) | TGV Lyon-Orange/Taxi | 21:00 Thursday | Arrival Time at Orange then Taxi
 Benoit CHIQUET | TGV Lyon-Orange/Taxi | 21:00 Thursday | Arrival Time at Orange then Taxi
 Christian Dräger [Christian](https://twitter.com/collins_sor) | TGV Lyon-Orange/Taxi | 14:34 Thursday | Arrival Time at Orange then Taxi
+Michelle AVOMO EBOLO | TGV Paris-Orange/Taxi (Coach 007 - Seat 071)| 15:01 Thursday | Arrival Time at Orange then Taxi
+Antoine SAUVINET | TGV Paris-Orange/Taxi (Coach 007 - Seat 072)| 15:01 Thursday | Arrival Time at Orange then Taxi
+Xavier DETANT [@XDetant](https://twitter.com/XDetant) | TGV Paris-Orange/Taxi (Coach 007 - Seat 073)| 15:01 Thursday | Arrival Time at Orange then Taxi
