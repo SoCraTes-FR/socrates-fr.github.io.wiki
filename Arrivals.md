@@ -55,5 +55,4 @@ Patrick GIRY [@PatrickGIRY](https://twitter.com/PatrickGIRY) | TGV Paris-Orange/
 Marouane BEN AMARA [@BenAmaraMarou](https://twitter.com/BenAmaraMarou) | TGV Lyon-Orange/Taxi | 17:22 Thursday | Arrival Time at Orange then Taxi
 Romeu MOURA [@malk_zameth](https://twitter.com/malk_zameth) | TGV Lyon-Orange/Taxi | 21:00 Thursday | Arrival Time at Orange then Taxi
 Benoit CHIQUET | TGV Lyon-Orange/Taxi | 21:00 Thursday | Arrival Time at Orange then Taxi
-
 Christian Dräger [Christian](https://twitter.com/collins_sor) | TGV Lyon-Orange/Taxi | 14:34 Thursday | Arrival Time at Orange then Taxi
