@@ -13,8 +13,7 @@ The journey costs around 35€ per taxi to share between passengers.
 
 Taxi | Departure Time from Orange| Passenger 1  | Passenger 2|Passenger 3|Passenger 4|
 ------|------------------|--------------|------------|-----------|-----------|
-Taxi#1| 11h |Houssam|Mickael|Boris|Khaled|
-Taxi#1| 11h |Anthyme||||
+Taxi#1| 11h |Houssam|Mickael|Boris|Anthyme|
 Taxi#2| 12h54 |Jean|Xavier|||
 Taxi#3| 14h34 |Thierry||||
 Taxi#4| 15h01 |Ousmane|Cyrille|Nelson|Cédric Rup|
