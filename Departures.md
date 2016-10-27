@@ -20,3 +20,4 @@ David Panza [@PanzaDavid](https://twitter.com/PanzaDavid) | TGV/taxi | 13:00 Sun
 Arnaud LEMAIRE [@lilobase](https://twitter.com/lilobase) | TGV (Orange-Paris)/taxi | 17:56 Sunday from Orange
 Ségolène Galabert | TGV (Orange-Paris)/taxi | 17:56 Sunday from Orange
 Bruno MARGUERITAT [@bmargueritat](https://twitter.com/bmargueritat) | TGV/taxi | 17:56 Sunday from Orange
+JF Saguin [@jfsaguin](https://twitter.com/jfsaguin) | TER -> Lyon (looking for car sharing) | Sunday afternoon
