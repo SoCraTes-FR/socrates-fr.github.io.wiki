@@ -15,11 +15,10 @@ Taxi | Departure Time from Orange| Passenger 1  | Passenger 2|Passenger 3|Passen
 ------|------------------|--------------|------------|-----------|-----------|
 Taxi#1| 11h |Houssam|Mickael|Boris|Anthyme|
 Taxi#2| 12h54 |Jean|Xavier|Khaled||
-Taxi#3| 14h34 |Thierry||||
-Taxi#4| 15h01 |Ousmane|Cyrille|Nelson|Cédric Rup|
-Taxi#5| 15h01 |Ségolène G|Thomas P|Patrick G|Bruno M|
-Taxi#6| 15h01 |Amélie C|Guillaume T|Christian Dräger|JF Saguin|
-Taxi#6| 15h01 |Xavier D|Michelle A|Antoine S||
+Taxi#3| 15h01 |Ousmane|Cyrille|Nelson|Cédric Rup|
+Taxi#4| 15h01 |Ségolène G|Thomas P|Patrick G|Bruno M|
+Taxi#5| 15h01 |Amélie C|Guillaume T|Christian Dräger|JF Saguin|
+Taxi#6| 15h01 |Xavier D|Michelle A|Antoine S|Thierry|
 Taxi#7| 17h22 |Marouane|David P|||
 Taxi#8| 18h34 | Arnaud LEMAIRE (Paris -> Lyon -> Orange)
 Taxi#9| 21h00 |Romeu M|Benoit C|||
