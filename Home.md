@@ -1,5 +1,4 @@
 SoCratesFR is in happening now.
- 
 Check out the planning of yesterday and share your result sessions
 ---
 * join #socrates_fr channel on [slack](http://slack.softwarecraftsmanship.org/) 
