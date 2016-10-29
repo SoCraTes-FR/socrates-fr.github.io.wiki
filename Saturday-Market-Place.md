@@ -2,9 +2,9 @@
 
 # Feature Branching is Evil
 
-The slide deck of the session can be found [here](https://speakerdeck.com/tdpauw/socrates-fr-2016-feature-branching-is-evil).
+The slide deck used during the session can be found [here](https://speakerdeck.com/tdpauw/socrates-fr-2016-feature-branching-is-evil).
 
-There are 3 slides at the end with additional resources on the subject (one book and lots of blog posts).
+There are 3 slides at the end with additional resources on the subject.
 
 ##Notes
 
