@@ -1,3 +1,6 @@
+![The schedule for today](images/saturday.jpg)
+
+---
 SoCratesFR is in few days ! Let's self-organize it :) !
 * join #socrates_fr channel on [slack](http://slack.softwarecraftsmanship.org/) 
 * [[Friday Market Place]] 
