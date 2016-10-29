@@ -1,4 +1,4 @@
-![The schedule for today](saturday.jpg)
+![The schedule for today](images/saturday.jpg)
 
 ---
 SoCratesFR is in few days ! Let's self-organize it :) !
