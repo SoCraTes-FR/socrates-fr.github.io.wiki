@@ -45,7 +45,9 @@ Trunk Based Development requires communication, discipline and software craftsma
 
 In the end most of the problems regarding the use of long lived feature branches can be traced back too trying to implement too big features at once. Reducing the size of the features will remove lots of the impediments. And having decoupled code base.
 
+# Take a Shortcut II
 
+Notes consolidated with [yesterday's session](https://github.com/SoCraTes-FR/socrates-fr.github.io/wiki/Friday-Market-Place#take-a-shortcut).
 
 
 
