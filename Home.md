@@ -17,7 +17,6 @@
 
 ## Travel
 
-* [[Information]]
 * [[Arrivals]] : share a taxi or car on your way to the venue
 * [[Departures]] : share a taxi or car on your way back from the conference.
 
