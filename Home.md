@@ -30,9 +30,9 @@ Check out the planning of [Today](https://github.com/SoCraTes-FR/socrates-fr.git
 ## 2015
 
 * [The Agenda on Lanyrd (What? When? Where?)](http://lanyrd.com/2015/socrates-fr/)
-* [[2015/The Participants]]
-* [[2015/Sessions incubation]]
-* [[2015/Lightning talks]]
-* [[2015/Side Activities]]
+* [[The Participants|2015/The-Participants.md]]
+* [[Sessions incubation|2015/Sessions-incubation.md]]
+* [[Lightning talks|2015/Lightning-talks.md]]
+* [[Side Activities|2015/Side-Activities.md]]
 
 
