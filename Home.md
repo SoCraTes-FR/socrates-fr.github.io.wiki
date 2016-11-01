@@ -1,6 +1,5 @@
 * [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
-* [Twitter](http://twitter.com/socrates_fr)
-* Hastag : [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
+* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hastag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
 * [The Agenda on Lanyrd (Who? What? When? Where?)](http://lanyrd.com/2016/socratesfr/)
 
 
