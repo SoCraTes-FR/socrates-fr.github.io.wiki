@@ -1,8 +1,3 @@
-**Conference**
-
-* [[Contacts]]
-* [[Who am I ?]]
-
 **Activities**
 
 * [[Sessions incubation]]
@@ -11,6 +6,11 @@
 * [[Sunday Workshops]]
 * [[Lightning talks]]
 * [[Side activities]]
+
+**Peoples**
+
+* [[Contacts]]
+* [[Who am I ?]]
 
 **Travel**
 

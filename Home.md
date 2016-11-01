@@ -3,15 +3,19 @@
 * [The Agenda on Lanyrd (Who? What? When? Where?)](http://lanyrd.com/2016/socratesfr/)
 
 
-## Conference
+## Activities
 
-* [[Contacts]]: for any problems during your stay or if you need help
 * [[Sessions incubation]]: come up with cool ideas for the conference
 * [[Friday Market Place]]
 * [[Saturday Market Place]]
 * [[Sunday Workshops]]
 * [[Lightning talks]]: if you have a subject to present in 5 minutes
 * [[Side activities]]: propose anything for evening, morning... like sport, games...
+
+
+## Peoples
+
+* [[Contacts]]: for any problems during your stay or if you need help
 * [[Who am I ?]]: introduce yourself
 
 
