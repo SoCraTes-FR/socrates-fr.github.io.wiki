@@ -25,13 +25,13 @@
 
 * [[Sessions incubation|2016 Sessions incubation]]
 * [[Sunday Workshops|2016 Sunday Workshops]]
-* [[Friday Market Place|2016 Friday Market]]
-* [[Saturday Market Place|2016 Saturday Market]]
+* [[Friday Market Place|2016 Friday Market Place]]
+* [[Saturday Market Place|2016 Saturday Market Place]]
 * [[Lightning talks|2016 Lightning talks]]
 * [[Side Activities|2016 Side Activities]]
-* [[Who am I ?|2016 Who am]]
-* [[Arrivals|2016 Arrivals]]]]
-* [[Departures|2016 Departures]]]]
+* [[Who am I ?|2016 Who am I ?]]
+* [[Arrivals|2016 Arrivals]]
+* [[Departures|2016 Departures]]
 
 
 ## 2015
