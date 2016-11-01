@@ -20,7 +20,7 @@ The journey costs around 35€ per taxi to share between passengers.
 
 ## Arrival Time
 
-| Name                                                            | Traveling by          | Time of arrival | Comments                         |
-|-----------------------------------------------------------------|-----------------------|-----------------|----------------------------------|
-| Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
-| ...                                                             |                       |                 |                                  |
+| Name                                              | Traveling by          | Time of arrival | Comments                         |
+|---------------------------------------------------|-----------------------|-----------------|----------------------------------|
+| [Houssam Fakih](https://twitter.com/houssamfakih) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
+| ...                                               |                       |                 |                                  |
