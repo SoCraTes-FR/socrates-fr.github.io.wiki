@@ -38,9 +38,4 @@
   * [[Arrivals|2016 Arrivals]]
   * [[Departures|2016 Departures]]
 
-* 2015
-  * [The Agenda on Lanyrd (What? When? Where?)](http://lanyrd.com/2015/socrates-fr/)
-  * [[The Participants|2015 The Participants]]
-  * [[Sessions incubation|2015 Sessions incubation]]
-  * [[Lightning talks|2015 Lightning talks]]
-  * [[Side Activities|2015 Side Activities]]
+* 2015 : [[2015 Home]]
