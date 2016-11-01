@@ -1,4 +1,4 @@
-![Saturday's Schedule](2016/images/saturday.jpg)
+![Saturday's Schedule](images/2016-saturday.jpg)
 
 ## Feature Branching is Evil
 
