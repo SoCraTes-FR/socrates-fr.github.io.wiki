@@ -27,20 +27,5 @@
 
 ## The past
 
-### 2016
-
-* [[Sessions incubation|2016 Sessions incubation]]
-* [[Sunday Workshops|2016 Sunday Workshops]]
-* [[Friday Market Place|2016 Friday Market Place]]
-* [[Saturday Market Place|2016 Saturday Market Place]]
-* [[Lightning talks|2016 Lightning talks]]
-* [[Side Activities|2016 Side Activities]]
-* [[Who am I ?|2016 Who am I ?]]
-* [[Arrivals|2016 Arrivals]]
-* [[Departures|2016 Departures]]
-
-[![Trailer 2016](https://img.youtube.com/vi/da0g3u3y6ls/0.jpg)](https://www.youtube.com/watch?v=da0g3u3y6ls)
-
-### 2015
-
-* [[Home|2015 Home]]
+* [[2016|2016 Home]]
+* [[2015|2015 Home]]
