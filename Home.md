@@ -32,7 +32,7 @@ Check out the planning of [Today](https://github.com/SoCraTes-FR/socrates-fr.git
 * [[Friday Market Place|2016/Friday-Market-Place.md]]
 * [[Saturday Market Place|2016/Saturday-Market-Place.md]]
 * [[Lightning talks|2016/Lightning-talks.md]] : if you have a subject to present in 5 minutes
-* [[Side activities|2016/Side-activities.md]] : propose anything for evening, morning...like sport, games...
+* [[Side Activities|2016/Side-Activities.md]] : propose anything for evening, morning...like sport, games...
 * [[Who am I ?|2016/Who-am-I-?.md]] : introduce yourself
 * [[Arrivals|2016/Arrivals.md]] : share a taxi or car on your way to the venue
 * [[Departures|2016/Departures.md]] : share a taxi or car on your way back from the conference.
