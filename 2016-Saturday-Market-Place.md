@@ -56,7 +56,7 @@ In the end most of the problems regarding the use of long lived feature branches
 
 ## Take a Shortcut II
 
-Notes consolidated with [yesterday's session](https://github.com/SoCraTes-FR/socrates-fr.github.io/wiki/Friday-Market-Place#take-a-shortcut).
+Notes consolidated with [yesterday's session](https://github.com/SoCraTes-FR/socrates-fr.github.io/wiki/2016-Friday-Market-Place#take-a-shortcut).
 
 
 
