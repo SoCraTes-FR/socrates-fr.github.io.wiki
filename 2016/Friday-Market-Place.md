@@ -1,6 +1,7 @@
 ![Friday Schedule](images/friday.jpg)
 
 # Take a Shortcut
+
 aka Know Your Tools! (IDE/Editor)
 
 The instructions can be found at https://github.com/am-cornelis/know-ur-ide. They are IDE agnostic (though skewed towards OO languages).
