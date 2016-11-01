@@ -1,4 +1,4 @@
-![Friday Schedule](images/friday.jpg)
+![Friday Schedule](2016/images/friday.jpg)
 
 # Take a Shortcut
 
