@@ -5,7 +5,7 @@
 
 ## Activities
 
-* [[Planning]]
+* [[Schedule]]
 * [[Sessions incubation]]: come up with cool ideas for the conference
 * [[Friday Market Place]]
 * [[Saturday Market Place]]
