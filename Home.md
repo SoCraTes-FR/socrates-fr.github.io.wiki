@@ -7,7 +7,7 @@
 * [[Who am I ?]]: introduce yourself
 
 ## Travel
-* [[Planning]]
+* [[Schedule]]
 * [[Arrivals]] : share a taxi or car on your way to the venue
 * [[Departures]] : share a taxi or car on your way back from the conference.
 
