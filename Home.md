@@ -1,11 +1,18 @@
 * [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
 * Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hastag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
-* [The Agenda on Lanyrd (Who? What? When? Where?)](http://lanyrd.com/2016/socratesfr/)
 
+## People
+
+* [[Contacts]]: for any problems during your stay or if you need help
+* [[Who am I ?]]: introduce yourself
+
+## Travel
+* [[Planning]]
+* [[Arrivals]] : share a taxi or car on your way to the venue
+* [[Departures]] : share a taxi or car on your way back from the conference.
 
 ## Activities
 
-* [[Planning]]
 * [[Sessions incubation]]: come up with cool ideas for the conference
 * [[Friday Market Place]]
 * [[Saturday Market Place]]
@@ -14,16 +21,9 @@
 * [[Side activities]]: propose anything for evening, morning... like sport, games...
 
 
-## Peoples
 
-* [[Contacts]]: for any problems during your stay or if you need help
-* [[Who am I ?]]: introduce yourself
-
-
-## Travel
-
-* [[Arrivals]] : share a taxi or car on your way to the venue
-* [[Departures]] : share a taxi or car on your way back from the conference.
+## Others
+* [The Agenda on Lanyrd (Who? What? When? Where?)](http://lanyrd.com/2016/socratesfr/)
 
 
 ## The past
