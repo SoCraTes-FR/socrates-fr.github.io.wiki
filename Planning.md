@@ -1,6 +1,6 @@
 ## Thursday October 26th
 
-| time  | Activity                      |
+| Time  | Activity                      |
 |-------|-------------------------------|
 | 16:00 | check-in                      |
 | 18:00 | Opening Circle & Market Place |
@@ -9,7 +9,7 @@
 
 ## Friday October 27th & Saturday October 28th
 
-| time  | Activity    |
+| Time  | Activity    |
 |-------|-------------|
 | 07:00 | Breakfast   |
 | 09:00 | Marketplace |
@@ -20,7 +20,7 @@
 
 ## Sunday October 29th
 
-| time  | Activity              |
+| Time  | Activity              |
 |-------|-----------------------|
 | 07:00 | Breakfast             |
 | 09:00 | Workshops             |
