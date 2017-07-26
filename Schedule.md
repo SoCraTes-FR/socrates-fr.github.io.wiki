@@ -5,7 +5,6 @@
 | 16:00 | check-in                      |
 | 18:00 | Opening Circle & Market Place |
 | 19:30 | Dinner                        |
-| 22:00 |                               |
 
 ## Friday October 27th & Saturday October 28th
 
