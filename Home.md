@@ -8,8 +8,8 @@
 
 ## Travel
 * [[Schedule: Times & Dates]]
-* [[Arrivals]] : share a taxi or car on your way to the venue
-* [[Departures]] : share a taxi or car on your way back from the conference.
+* [[Arrivals]]: share a taxi or car on your way to the venue
+* [[Departures]]: share a taxi or car on your way back from the conference.
 
 ## Activities
 
