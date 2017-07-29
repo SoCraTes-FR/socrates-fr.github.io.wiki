@@ -1,7 +1,7 @@
-* Our facilitator : [Adrian Bolboaca](http://twitter.com/adibolb)
+! Facilitator
+* [Adrian Bolboaca](http://twitter.com/adibolb)
 
-Add your name here, your twitter and introduce yourself :)
-
+! Attendees
 * [Arnaud Lemaire](http://twitter.com/lilobase)
 * [Fabrice Nourisson](http://twitter.com/duckmole)
 * [Charles-Marie Ambrosetti](http://twitter.com/deathkatana)
@@ -53,3 +53,4 @@ Add your name here, your twitter and introduce yourself :)
 * [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Gaetano Contaldi](http://twitter.com/)
 * [Laurent Archimede](http://twitter.com/@laarchy)
+Add your name here, your twitter and introduce yourself :)
