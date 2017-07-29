@@ -53,6 +53,6 @@
 * [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Gaetano Contaldi](http://twitter.com/)
 * [Laurent Archimede](http://twitter.com/@laarchy)
-
+* [Benoît Maurice](http://twitter.com/@Benoit_Maurice)
 
 Add your name here, your twitter and introduce yourself :)
