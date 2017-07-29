@@ -1,3 +1,5 @@
+* Our facilitator : [Adrian Bolboaca](http://twitter.com/adibolb)
+
 Add your name here, your twitter and introduce yourself :)
 
 * [Arnaud Lemaire](http://twitter.com/lilobase)
