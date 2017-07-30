@@ -4,7 +4,7 @@
 ## People
 
 * [[Contacts]]: for any problems during your stay or if you need help
-* [[Who am I?]]: introduce yourself
+* [[Participants]]: introduce yourself
 
 ## Travel
 * [[Schedule: Times & Dates]]
