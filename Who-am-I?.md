@@ -54,5 +54,6 @@
 * [Gaetano Contaldi](http://twitter.com/)
 * [Laurent Archimede](http://twitter.com/@laarchy)
 * [Benoît Maurice](http://twitter.com/@Benoit_Maurice)
+* [Thibaut Mottet](http://twitter.com/@moifort_)
 
 Add your name here, your twitter and introduce yourself :)
