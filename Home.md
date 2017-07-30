@@ -23,7 +23,7 @@
 
 
 ## Others
-* [The Agenda on Lanyrd (Who? What? When? Where?)](http://lanyrd.com/2016/socratesfr/)
+* [The Agenda on Lanyrd (Who? What? When? Where?)](http://lanyrd.com/2017/socratesfr/)
 
 
 ## The past
