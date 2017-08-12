@@ -55,5 +55,6 @@
 * [Laurent Archimede](http://twitter.com/@laarchy)
 * [Benoît Maurice](http://twitter.com/@Benoit_Maurice)
 * [Thibaut Mottet](http://twitter.com/@moifort_)
+* [Yannick Grenzinger](http://twitter.com/@ygrenzinger)
 
 Add your name here, your twitter and introduce yourself :)
