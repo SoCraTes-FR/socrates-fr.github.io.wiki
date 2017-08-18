@@ -17,7 +17,6 @@
 * [Benoit Chiquet](http://twitter.com/benoitchiquet)
 * [Julien Jakubowski](http://twitter.com/jak78)
 * [Jérôme Avoustin](http://twitter.com/JeromeAvoustin)
-* [Yannick Grenzinger](http://twitter.com/Ygrenzinger)
 * [Mikael Letang](http://twitter.com/@mikael_letang)
 * [Thierry De Pauw](http://twitter.com/@tdpauw)
 * [Cédric RUP](http://twitter.com/@CedricRup)
