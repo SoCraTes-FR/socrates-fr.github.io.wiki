@@ -57,10 +57,10 @@
 * [Yannick Grenzinger](http://twitter.com/@ygrenzinger)
 * [Kutay Kocayurt](http://twitter.com/)
 * [Stefanie Hasler](http://twitter.com/@availle)
-* [Jana Rekittke](http://twitter.com/@)
-* [Rudy Hoppe](http://twitter.com/@)
+* [Jana Rekittke](http://twitter.com/)
+* [Rudy Hoppe](http://twitter.com/)
 * [Michelle Avomo](http://twitter.com/@michelle_avomo)
 * [Thomas Benard](http://twitter.com/@thomasbenarddev)
-* [Alexis Manganiello](http://twitter.com/@)
+* [Alexis Manganiello](http://twitter.com/)
 
 Add your name here, your twitter and introduce yourself :)
