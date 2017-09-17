@@ -55,5 +55,12 @@
 * [Benoît Maurice](http://twitter.com/@Benoit_Maurice)
 * [Thibaut Mottet](http://twitter.com/@moifort_)
 * [Yannick Grenzinger](http://twitter.com/@ygrenzinger)
+* [Kutay Kocayurt](http://twitter.com/)
+* [Stefanie Hasler](http://twitter.com/@availle)
+* [Jana Rekittke](http://twitter.com/@)
+* [Rudy Hoppe](http://twitter.com/@)
+* [Michelle Avomo](http://twitter.com/@michelle_avomo)
+* [Thomas Benard](http://twitter.com/@thomasbenarddev)
+* [Alexis Manganiello](http://twitter.com/@)
 
 Add your name here, your twitter and introduce yourself :)
