@@ -62,5 +62,6 @@
 * [Michelle Avomo](http://twitter.com/@michelle_avomo)
 * [Thomas Benard](http://twitter.com/@thomasbenarddev)
 * [Alexis Manganiello](http://twitter.com/)
+* [Pascal Le Merrer](https://twitter.com/@pascallemerrer)
 
 Add your name here, your twitter and introduce yourself :)
