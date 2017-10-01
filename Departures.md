@@ -6,4 +6,6 @@
 | [Thierry de Pauw](https://twitter.com/tdpauw) | TGV/taxi | 13:00 Sunday from Orange |              
 | [Stéphane Bagnier](https://twitter.com/bagnier) | AvignonTGV/taxi | 17:01 Sunday from AvignonTGV |              
 | [J. B. Rainsberger](https://twitter.com/jbrains) +1 | Taxi to Orange | 14:39 Sunday from Orange | Planning a wine tasting in Ch&acirc;teauneuf-du-Pape before arriving at Orange |
+| [Jean Bisutti](https://twitter.com/jean_bisutti)  | TGV/taxi     | 17:58 Sunday from Orange             |              |
+| [Xavier Bloumine](https://twitter.com/bloumix)  | TGV/taxi     | 17:58 Sunday from Orange             |              |
 | ...                                               |              |                                      |              |
