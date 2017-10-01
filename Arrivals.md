@@ -35,6 +35,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | [J. B. Rainsberger](https://twitter.com/jbrains) +1 | TGV Paris-Orange/taxi | 17h22 Thursday | Arrival Time at Orange, then taxi |
 | [Jean Bisutti](https://twitter.com/jean_bisutti) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
 | [Xavier Bloumine](https://twitter.com/bloumix) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
-| [Christophe GODARD](https://twitter.com/cgodard) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at
-Orange, then taxi |
+| [Christophe GODARD](https://twitter.com/cgodard) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
 | ...                                               |                       |                 |                                  |
