@@ -17,6 +17,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_11h | 11:00                      | Houssam |    Adi         |             |             |
 | Taxi_13h | 13:00                      | |             |             |             |
 | Taxi_15h | 15:00                      | Thierry de Pauw |  Benjamin           |             |             |
+| Taxi_21h | 21:00                      | Jean Bisutti|  Xavier Bloumine|             |             |
 | ...    |                            |             |             |             |             |
 
 
