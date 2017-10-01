@@ -8,6 +8,5 @@
 | [J. B. Rainsberger](https://twitter.com/jbrains) +1 | Taxi to Orange | 14:39 Sunday from Orange | Planning a wine tasting in Ch&acirc;teauneuf-du-Pape before arriving at Orange |
 | [Jean Bisutti](https://twitter.com/jean_bisutti)  | TGV/taxi     | 17:58 Sunday from Orange             |              |
 | [Xavier Bloumine](https://twitter.com/bloumix)  | TGV/taxi     | 17:58 Sunday from Orange             |              |
-| [Christophe Godard](https://twitter.com/cgodard) | TGV/taxi | 17:58 Sunday from Orange |
-|
+| [Christophe Godard](https://twitter.com/cgodard) | TGV/taxi | 17:58 Sunday from Orange |                          |
 | ...                                               |              |                                      |              |
