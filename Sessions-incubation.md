@@ -2,7 +2,8 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 NB : there will be a marketplace on friday and saturday, but you can share in advance here :)
 
-```md
+---
+
 ### EXAMPLE
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
@@ -10,6 +11,14 @@ NB : there will be a marketplace on friday and saturday, but you can share in ad
 In this session we will be working on some amazing things. And talking a lot. You should be there.
 
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
-```
+
 
 ---
+
+### Performance Test-Driven Development
+
+*Hosted by [Jean Bisutti](https://twitter.com/jean_bisutti?)*
+
+Apply a Test-Driven Development approach to solve some performance issues.
+
+**Interested:**
