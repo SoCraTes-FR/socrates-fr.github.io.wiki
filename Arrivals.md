@@ -36,4 +36,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Jean Bisutti](https://twitter.com/jean_bisutti) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
 | [Xavier Bloumine](https://twitter.com/bloumix) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
 | [Christophe GODARD](https://twitter.com/cgodard) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
-| [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane to Lyon, rental car from the airport | Thursday afternoon | Ping me on Twitter if you want to share the ride |                                               |                       |                 |                                  |
+| [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane to Lyon, rental car from the airport | Thursday afternoon | I'll be at LYS around 11 am. Ping me on Twitter if you want to share the ride |                                               |                       |                 |                                  |
