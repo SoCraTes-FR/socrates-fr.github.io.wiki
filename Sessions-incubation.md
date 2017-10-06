@@ -21,4 +21,20 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 Apply a Test-Driven Development approach to solve some performance issues.
 
+**Interested:** [Thierry de Pauw](https://twitter.com/tdpauw)
+
+### Your journey to achieve Continuous Delivery
+
+*Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)*
+
+There is no set path in adopting continuous delivery. This session is about how you can measure your journey towards achieving a state of continuous delivery.
+
+**Interested:**
+
+### Develop a workshop for Continuous Integration/Trunk Based Development
+
+*Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)*
+
+I would like to develop a workshop around the adoption of Continuous Integration. The purpose of the workshop would be to give attendees a feeling on how they can achieve a state where everybody in a team is continuously integrating on mainline multiple times a day without this becoming a mess for everybody.
+
 **Interested:**
