@@ -11,4 +11,5 @@
 | [Xavier Bloumine](https://twitter.com/bloumix)  | TGV/taxi     | 17:58 Sunday from Orange             |              |
 | [Christophe Godard](https://twitter.com/cgodard) | TGV/taxi | 17:58 Sunday from Orange |                          |
 | [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Rental car to Lyon airport | Sunday afternoon | I have to be at LYS around 6:30 pm. Ping me on Twitter, if you want to share the ride |
+| [Geoffrey Dudragne](https://twitter.com/gdudragne) | TGV/taxi | 17:58 Sunday from Orange |              |
 | ...                                               |              |                                      |              |
