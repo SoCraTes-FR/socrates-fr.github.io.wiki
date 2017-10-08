@@ -38,3 +38,11 @@ There is no set path in adopting continuous delivery. This session is about how 
 I would like to develop a workshop around the adoption of Continuous Integration. The purpose of the workshop would be to give attendees a feeling on how they can achieve a state where everybody in a team is continuously integrating on mainline multiple times a day without this becoming a mess for everybody.
 
 **Interested:**
+
+### What is complexity and how to handle it in software
+
+*Hosted by [Yannick Grenzinger](https://github.com/ygrenzinger/)*
+
+I would like to talk about complexity (and its opposite simplicity). My main intuition is, because we don't accept complexity, we don't choose the right tools to handle it. I would love to present some concept from design, psychology or complexity thinking which can help us either in the context of software management or development.
+
+**Interested:**
