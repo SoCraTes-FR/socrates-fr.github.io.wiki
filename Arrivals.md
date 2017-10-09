@@ -31,7 +31,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Stéphane Bagnier](https://twitter.com/bagnier) | TGV Paris-AvignonTGV + taxi | 15:17 Thursday | Arrival Time at AvignonTGV then Taxi |
 | [Yannick Grenzinger](https://twitter.com/ygrenzinger) | TGV Paris-AvignonTGV + taxi | 15:17 Thursday | Arrival Time at AvignonTGV then Taxi |
 | [Maxime Gelle](https://twitter.com/maxime_gelle) | TGV Paris-AvignonTGV + taxi | 15:17 Thursday | Arrival Time at AvignonTGV then Taxi |
-| [Benjamin Hugot](https://twitter.com/BenjaminHugot) | TGV Paris-AvignonTGV/taxi | 14h19 Thursday | Arrival Time at Orange then Taxi |
+| [Benjamin Hugot](https://twitter.com/BenjaminHugot) | TGV Bruxelles-Orange/taxi | 15:00 Thursday | Arrival Time at Orange then Taxi |
 | [Fabien Giannesini](https://twitter.com/FabienGiannesini) | TGV Paris-Orange/taxi | 16h35 Thursday | Arrival Time at Orange then Taxi |
 | [J. B. Rainsberger](https://twitter.com/jbrains) +1 | TGV Paris-Orange/taxi | 17h22 Thursday | Arrival Time at Orange, then taxi |
 | [Jean Bisutti](https://twitter.com/jean_bisutti) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
