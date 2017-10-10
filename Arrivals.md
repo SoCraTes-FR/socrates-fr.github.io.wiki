@@ -15,7 +15,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |----------|----------------------------|:---------------:|:---------------:|:-----------------:|:-----------:|
 | Taxi_11h | 11:00                      |     Houssam     |       Adi       |                   |             |
 | Taxi_13h | 13:00                      |                 |                 |                   |             |
-| Taxi_15h | 15:00                      | Thierry de Pauw |     Benjamin    |                   |             |
+| Taxi_15h | 15:00                      | Thierry de Pauw |     Benjamin    | Mickael Metesreau |             |
 | Taxi_21h | 21:00                      |   Jean Bisutti  | Xavier Bloumine | Christophe Godard |             |
 | ...      |                            |                 |                 |                   |             |
 
@@ -28,6 +28,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Fabrice Nourisson](https://twitter.com/duckmole) | car from Aix-en-Procence | 17:00 Thursday  | Available for car sharing |
 | [Gaetano Contaldi](https://twitter.com/gcontaldi000) | TGV Lyon-Orange/taxi | 13:00 Thursday  | Arrival Time at Orange then Taxi |
 | [Thierry de Pauw](https://twitter.com/tdpauw) | TGV Bruxelles-Orange/taxi | 15:00 Thursday | Arrival Time at Orange then Taxi |
+| [Mickael Metesreau](https://twitter.com/MiKaDo_O) | TGV Paris-Orange/taxi | 15:00 Thursday | Arrival Time at Orange then Taxi |
 | [Stéphane Bagnier](https://twitter.com/bagnier) | TGV Paris-AvignonTGV + taxi | 15:17 Thursday | Arrival Time at AvignonTGV then Taxi |
 | [Yannick Grenzinger](https://twitter.com/ygrenzinger) | TGV Paris-AvignonTGV + taxi | 15:17 Thursday | Arrival Time at AvignonTGV then Taxi |
 | [Maxime Gelle](https://twitter.com/maxime_gelle) | TGV Paris-AvignonTGV + taxi | 15:17 Thursday | Arrival Time at AvignonTGV then Taxi |
