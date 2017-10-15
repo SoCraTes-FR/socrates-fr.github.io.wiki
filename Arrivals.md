@@ -16,6 +16,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_11h | 11:00                      |     Houssam     |       Adi       |                   |               |
 | Taxi_13h | 13:00                      |                 |                 |                   |               |
 | Taxi_15h | 15:00                      | Thierry de Pauw |     Benjamin    | Mickael Metesreau | Mikaël Létang |
+| Taxi_15h | 15:00                      | Thomas Ployon   |                 |                   |               |
 | Taxi_21h | 21:00                      |   Jean Bisutti  | Xavier Bloumine | Christophe Godard |               |
 | ...      |                            |                 |                 |                   |               |
 
@@ -39,4 +40,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Jean Bisutti](https://twitter.com/jean_bisutti) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
 | [Xavier Bloumine](https://twitter.com/bloumix) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
 | [Christophe GODARD](https://twitter.com/cgodard) | TGV Paris-Orange/taxi | 21h00 Thursday | Arrival Time at Orange, then taxi |
-| [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane to Lyon, rental car from the airport | Thursday afternoon | I'll be at LYS around 10 am. Ping me on Twitter if you want to share the ride |                                               |                       |                 |                                  |
+| [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane to Lyon, rental car from the airport | Thursday afternoon | I'll be at LYS around 10 am. Ping me on Twitter if you want to share the ride |      
+| [Thomas Ployon](https://twitter.com/dynotipi) | TGV Paris-Orange/taxi | 15:00 Thursday | Arrival Time at Orange then Taxi |                                         |                       |                 |                                  |
