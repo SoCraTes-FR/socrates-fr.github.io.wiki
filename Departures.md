@@ -18,4 +18,7 @@
 | [Thomas Ployon](https://twitter.com/dynotipi) | TGV/taxi     | 13:00 Sunday from Orange             |                            |
 | [Mikaël Létang](https://twitter.com/mikaelletang) | TGV/taxi     | 15:02 Sunday from Orange             |                            |
 | [Guillaume Téchené](https://twitter.com/GTechene) | TGV/taxi     | 13:00 Sunday from Orange             |                            |
-| ...                                               |              |                                      |              |
+| [Benoît Maurice](https://twitter.com/Benoit_Maurice) | TGV/taxi     | 08:58 Sunday from Orange             |                            |
+| [Laurent Archimède](https://twitter.com/laarchy) | TGV/taxi     | 08:58 Sunday from Orange             |                            |
+| ...                                               |              |                                      |              
+|
