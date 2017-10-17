@@ -7,7 +7,7 @@
 * [[Participants]]: introduce yourself
 
 ## Travel
-* [[Schedule: Times & Dates]]
+* [Schedule: Times & Dates](https://github.com/SoCraTes-FR/socrates-fr.github.io/wiki/Schedule:-Times-&-Dates)
 * [[Arrivals]]: share a taxi or car on your way to the venue
 * [[Departures]]: share a taxi or car on your way back from the conference.
 * [[CarSharing]]: if you're going by car and have some seats available.
