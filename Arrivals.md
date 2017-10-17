@@ -17,7 +17,8 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_13h | 13:00                      |                   |                 |                   |                |
 | Taxi_15h | 15:00                      | Thierry de Pauw   |     Benjamin    | Mickael Metesreau | Mikaël Létang  |
 | Taxi_15h | 15:00                      | Thomas Ployon     | Gaëtan Lalanne  | C.M. Ambrosetti   |Anthyme Caillard|
-| Taxi_15h | 15:00                      | Laurent Archimède | Benoît Maurice  | G. Téchené        |                |
+| Taxi_15h | 15:00                      | Laurent Archimède | Benoît Maurice  | G. Téchené        |  |
+| Taxi_15h | 15:00                      | Nelson da Costa   | Cédric Rup | Julien Jakubowski |  |
 | Taxi_21h | 21:00                      |   Jean Bisutti    | Xavier Bloumine | Christophe Godard |                |
 | ...      |                            |                   |                 |                   |                |
 
@@ -48,3 +49,6 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Guillaume Téchené](https://twitter.com/GTechene) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange, then taxi |
 | [Benoît Maurice](https://twitter.com/Benoit_Maurice) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange, then taxi |
 | [Laurent Archimède](https://twitter.com/laarchy) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange, then taxi |
+| [Nelson da Costa](https://twitter.com/baruica) | TGV Paris-Orange/taxi | 11:41 Thursday  | Arrival Time at Orange then Taxi |
+| [Cédric Rup](https://twitter.com/CedricRup) | TGV Paris-Orange/taxi | 11:41 Thursday  | Arrival Time at Orange then Taxi |
+| [Julien Jakubowski](https://twitter.com/jak78) | TGV Paris-Orange/taxi | 11:41 Thursday  | Arrival Time at Orange then Taxi |
