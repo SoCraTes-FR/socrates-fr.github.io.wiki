@@ -6,4 +6,4 @@ Room Member 1             | Room Member 2
 
 Room Member 1             | Room Member 2.           | Room Member 3
 --------------------------|--------------------------|--------------------------
-                 
+Jérôme Avoustin           |
