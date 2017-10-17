@@ -11,14 +11,15 @@ If you want to book your taxi, please add your name in the form below.
 By adding your name you are engaged to wait the taxi drivers showing "SoCraTes" poster and waiting you at "Orange" station.
 The journey costs around 35€ per taxi to share between passengers.
 
-| Taxi     | Departure Time from Orange |   Passenger 1   |   Passenger 2   |    Passenger 3    |  Passenger 4  |
-|----------|----------------------------|:---------------:|:---------------:|:-----------------:|:-------------:|
-| Taxi_11h | 11:00                      |     Houssam     |       Adi       |                   |               |
-| Taxi_13h | 13:00                      |                 |                 |                   |               |
-| Taxi_15h | 15:00                      | Thierry de Pauw |     Benjamin    | Mickael Metesreau | Mikaël Létang |
-| Taxi_15h | 15:00                      | Thomas Ployon   | Gaëtan Lalanne  | C.M. Ambrosetti   |Anthyme Caillard|
-| Taxi_21h | 21:00                      |   Jean Bisutti  | Xavier Bloumine | Christophe Godard |               |
-| ...      |                            |                 |                 |                   |               |
+| Taxi     | Departure Time from Orange |   Passenger 1     |   Passenger 2   |    Passenger 3    |  Passenger 4   |
+|----------|----------------------------|:-----------------:|:---------------:|:-----------------:|:--------------:|
+| Taxi_11h | 11:00                      |     Houssam       |       Adi       |                   |                |
+| Taxi_13h | 13:00                      |                   |                 |                   |                |
+| Taxi_15h | 15:00                      | Thierry de Pauw   |     Benjamin    | Mickael Metesreau | Mikaël Létang  |
+| Taxi_15h | 15:00                      | Thomas Ployon     | Gaëtan Lalanne  | C.M. Ambrosetti   |Anthyme Caillard|
+| Taxi_15h | 15:00                      | Laurent Archimède | Benoît Maurice  |                   |                |
+| Taxi_21h | 21:00                      |   Jean Bisutti    | Xavier Bloumine | Christophe Godard |                |
+| ...      |                            |                   |                 |                   |                |
 
 
 ## Arrival Time
@@ -44,4 +45,8 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Tobias Goeschel](https://twitter.com/w3ltraumpirat) | Plane to Lyon, rental car from the airport | Thursday afternoon | I'll be at LYS around 10 am. Ping me on Twitter if you want to share the ride |      
 | [Thomas Ployon](https://twitter.com/dynotipi) | TGV Paris-Orange/taxi | 15:00 Thursday | Arrival Time at Orange then Taxi |
 | [Charles-Marie Ambrosetti](https://twitter.com/deathkatana) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange, then taxi |   
-| [Guillaume Téchené](https://twitter.com/GTechene) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange, then taxi |   
+| [Guillaume Téchené](https://twitter.com/GTechene) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange, 
+then taxi |   
+| [Benoît Maurice](https://twitter.com/Benoit_Maurice) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at 
+Orange, then taxi |   
+| [Laurent Archimède](https://twitter.com/laarchy) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange, then taxi |   
