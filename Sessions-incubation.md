@@ -29,7 +29,7 @@ Apply a Test-Driven Development approach to solve some performance issues.
 
 There is no set path in adopting continuous delivery. This session is about how you can measure your journey towards achieving a state of continuous delivery.
 
-**Interested:**
+**Interested:** [Guillaume Téchené](https://twitter.com/GTechene)
 
 ### Develop a workshop for Continuous Integration/Trunk Based Development
 
