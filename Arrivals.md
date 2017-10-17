@@ -19,6 +19,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_15h | 15:00                      | Thomas Ployon     | Gaëtan Lalanne  | C.M. Ambrosetti   |Anthyme Caillard|
 | Taxi_15h | 15:00                      | Laurent Archimède | Benoît Maurice  | G. Téchené        |  |
 | Taxi_15h | 15:00                      | Nelson da Costa   | Cédric Rup | Julien Jakubowski |  |
+| Taxi_17h | 17:00                      | Fabien Giannesini   |  |  |  |
 | Taxi_21h | 21:00                      |   Jean Bisutti    | Xavier Bloumine | Christophe Godard |                |
 | ...      |                            |                   |                 |                   |                |
 
