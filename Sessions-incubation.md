@@ -45,4 +45,4 @@ I would like to develop a workshop around the adoption of Continuous Integration
 
 I would like to talk about complexity (and its opposite simplicity). My main intuition is, because we don't accept complexity, we don't choose the right tools to handle it. I would love to present some concept from design, psychology or complexity thinking which can help us either in the context of software management or development.
 
-**Interested:**
+**Interested:**[Rui](https://twitter.com/rhwy)
