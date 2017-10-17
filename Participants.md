@@ -63,5 +63,6 @@
 * [Thomas Benard](http://twitter.com/@thomasbenarddev)
 * [Alexis Manganiello](http://twitter.com/)
 * [Pascal Le Merrer](https://twitter.com/@pascallemerrer)
+* [Florian Jauffret](http://twitter.com/)
 
 Add your name here, your twitter and introduce yourself :)
