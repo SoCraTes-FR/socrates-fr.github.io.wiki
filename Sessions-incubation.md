@@ -23,11 +23,11 @@ Apply a Test-Driven Development approach to solve some performance issues.
 
 **Interested:** [Thierry de Pauw](https://twitter.com/tdpauw), [Benoît Maurice](https://twitter.com/Benoit_Maurice)
 
-### Your journey to achieve Continuous Delivery
+### Your journey to Continuous Delivery
 
 *Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)*
 
-There is no set path in adopting continuous delivery. This session is about how you can measure your journey towards achieving a state of continuous delivery.
+There is no set path in adopting continuous delivery. During this session I would like to share how you can measure your journey towards achieving a state of continuous delivery where you are able to satisfy business demand by releasing sufficiently reliable product increments quickly.
 
 **Interested:** [Guillaume Téchené](https://twitter.com/GTechene)
 
