@@ -31,13 +31,15 @@ There is no set path in adopting continuous delivery. This session is about how 
 
 **Interested:** [Guillaume Téchené](https://twitter.com/GTechene)
 
-### Develop a workshop for Continuous Integration/Trunk Based Development
+### Develop a workshop for Continuous Integration
 
 *Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)*
 
-I would like to develop a workshop around the adoption of Continuous Integration. The purpose of the workshop would be to give attendees a feeling on how they can achieve a state where everybody in a team is continuously integrating on mainline multiple times a day without this becoming a mess for everybody.
+There are already several workshops that exist to experience Test Driven Development and Pair Programming (like the famous code retreats and kata's). However, it seems, no workshop exists about Continuous Integration (well not to my knowledge). Therefore I would like to develop a workshop around the adoption of Continuous Integration.
 
-**Interested:**[Benoît Maurice](https://twitter.com/Benoit_Maurice)
+The purpose of the workshop would be to give attendees a feeling on how they can achieve a state where everybody in a team is continuously integrating on mainline multiple times a day without this becoming a mess for everybody.
+
+**Interested:** [Benoît Maurice](https://twitter.com/Benoit_Maurice)
 
 ### What is complexity and how to handle it in software
 
@@ -45,4 +47,4 @@ I would like to develop a workshop around the adoption of Continuous Integration
 
 I would like to talk about complexity (and its opposite simplicity). My main intuition is, because we don't accept complexity, we don't choose the right tools to handle it. I would love to present some concept from design, psychology or complexity thinking which can help us either in the context of software management or development.
 
-**Interested:**[Rui](https://twitter.com/rhwy)
+**Interested:** [Rui](https://twitter.com/rhwy)
