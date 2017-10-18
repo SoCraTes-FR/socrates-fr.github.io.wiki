@@ -14,6 +14,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi     | Departure Time from Orange |   Passenger 1     |   Passenger 2   |    Passenger 3    |  Passenger 4   |
 |----------|----------------------------|:-----------------:|:---------------:|:-----------------:|:--------------:|
 | Taxi_11h | 11:00                      |     Houssam       |       Adi       |                   |                |
+| Taxi_12h | 12:30                      |     Xavier D.     |       Romain V. |                   |                |
 | Taxi_13h | 13:00                      |                   |                 |                   |                |
 | Taxi_15h | 15:00                      | Thierry de Pauw   |     Benjamin    | Mickael Metesreau | Mikaël Létang  |
 | Taxi_15h | 15:00                      | Thomas Ployon     | Gaëtan Lalanne  | C.M. Ambrosetti   |Anthyme Caillard|
@@ -54,3 +55,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Cédric Rup](https://twitter.com/CedricRup) | TGV Paris-Orange/taxi | 15h00 Thursday  | Arrival Time at Orange then Taxi |
 | [Julien Jakubowski](https://twitter.com/jak78) | TGV Paris-Orange/taxi | 15h00 Thursday  | Arrival Time at Orange then Taxi |
 | [Christophe Thibaut](https://twitter.com/tof_) | Genève | 19h23 Thursday | Arrival Time at Orange then Taxi |
+| [Xavier Detant](https://twitter.com/xdetant) | TGV Paris-Orange/taxi | 12h15 Thursday | Arrival Time at Orange then Taxi |
