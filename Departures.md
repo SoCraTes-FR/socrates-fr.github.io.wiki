@@ -20,5 +20,5 @@
 | [Guillaume Téchené](https://twitter.com/GTechene) | TGV/taxi     | 13:00 Sunday from Orange             |                            |
 | [Benoît Maurice](https://twitter.com/Benoit_Maurice) | TGV/taxi     | 08:58 Sunday from Orange             |                            |
 | [Laurent Archimède](https://twitter.com/laarchy) | TGV/taxi     | 08:58 Sunday from Orange             |                            |
-| ...                                               |              |                                      |              
-|
+| [Michelle Avomo](https://twitter.com/michelle_avomo)  | TGV/taxi     | 17:58 Sunday from Orange          |                            |
+| [Florian Jauffret](https://twitter.com/)  | TGV/taxi     | 17:58 Sunday from Orange          |                            |
