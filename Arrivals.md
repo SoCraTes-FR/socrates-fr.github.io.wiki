@@ -20,7 +20,8 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_15h | 15:00                      | Thomas Ployon     | Gaëtan Lalanne  | C.M. Ambrosetti   |Anthyme Caillard|
 | Taxi_15h | 15:00                      | Laurent Archimède | Benoît Maurice  | G. Téchené        | Laurent B |
 | Taxi_15h | 15:00                      | Nelson da Costa   | Cédric Rup | Julien Jakubowski |  |
-| Taxi_17h | 17:00                      | Fabien Giannesini   |  |  |  |
+| Taxi_17h | 17:00                      | Fabien Giannesini |  |  |  |
+| Taxi_17h | 17:30                      | Michelle Avomo    | Florian Jauffret |  |  |
 | Taxi_21h | 21:00                      |   Jean Bisutti    | Xavier Bloumine | Christophe Godard |                |
 | ...      |                            |                   |                 |                   |                |
 
@@ -56,3 +57,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Julien Jakubowski](https://twitter.com/jak78) | TGV Paris-Orange/taxi | 15h00 Thursday  | Arrival Time at Orange then Taxi |
 | [Christophe Thibaut](https://twitter.com/tof_) | Genève | 19h23 Thursday | Arrival Time at Orange then Taxi |
 | [Xavier Detant](https://twitter.com/xdetant) | TGV Paris-Orange/taxi | 12h15 Thursday | Arrival Time at Orange then Taxi |
+| [Michelle Avomo](https://twitter.com/michelle_avomo) | TER Lyon-Orange/taxi | 17h22 Thursday  | Arrival Time at Orange then Taxi |
+| [Florian Jauffret](https://twitter.com/) | TER Lyon-Orange/taxi | 17h22 Thursday  | Arrival Time at Orange then Taxi |
