@@ -9,3 +9,7 @@ Room Member 1             | Room Member 2.           | Room Member 3
 --------------------------|--------------------------|--------------------------
 Jérôme Avoustin           | Florian Jauffret         |
 Maxime Gelle              | Thibault Mottet          | Yannick Grenzinger
+
+Room Member 1              | Room Member 2
+---------------------------|--------------------------
+Cédric Rup  (Go to bed not so late, wake up early. Don't smoke, Plays ukulele ;o)| ?  
