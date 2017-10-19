@@ -56,4 +56,3 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Julien Jakubowski](https://twitter.com/jak78) | TGV Paris-Orange/taxi | 15h00 Thursday  | Arrival Time at Orange then Taxi |
 | [Christophe Thibaut](https://twitter.com/tof_) | Genève | 19h23 Thursday | Arrival Time at Orange then Taxi |
 | [Xavier Detant](https://twitter.com/xdetant) | TGV Paris-Orange/taxi | 12h15 Thursday | Arrival Time at Orange then Taxi |
-| [Steffi Hasler](https://twitter.com/availle) | Flight to LYS, then rental car | Thursday afternoon | Will be at LYS airport until around 1 PM. Ping me if you need a ride. |
