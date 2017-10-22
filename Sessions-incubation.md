@@ -33,14 +33,14 @@ There is no set path in adopting continuous delivery. During this session I woul
 
 ### Develop a workshop for Continuous Integration
 
-*Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)* [Yannick Grenzinger](https://github.com/ygrenzinger/)*
+*Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)*
 
 There are already several workshops that exist to experience Test Driven Development and Pair Programming (like the famous code retreats and kata's). However, it seems, no workshop exists about Continuous Integration (well not to my knowledge). Therefore I would like to develop a workshop around the adoption of Continuous Integration.
 
 The purpose of the workshop would be to give attendees a feeling on how they can achieve a state where everybody in a team is continuously integrating on mainline multiple times a day without this becoming a mess for everybody. 
 During the workshop attendees would learn about techniques that allow them to get to this state.
 
-**Interested:** [Benoît Maurice](https://twitter.com/Benoit_Maurice)
+**Interested:** [Benoît Maurice](https://twitter.com/Benoit_Maurice),  [Yannick Grenzinger](https://github.com/ygrenzinger/)
 
 ### What is complexity and how to handle it in software
 
