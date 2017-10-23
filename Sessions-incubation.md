@@ -40,7 +40,7 @@ There are already several workshops that exist to experience Test Driven Develop
 The purpose of the workshop would be to give attendees a feeling on how they can achieve a state where everybody in a team is continuously integrating on mainline multiple times a day without this becoming a mess for everybody. 
 During the workshop attendees would learn about techniques that allow them to get to this state.
 
-**Interested:** [Benoît Maurice](https://twitter.com/Benoit_Maurice),  [Yannick Grenzinger](https://github.com/ygrenzinger/)
+**Interested:** [Benoît Maurice](https://twitter.com/Benoit_Maurice),  [Yannick Grenzinger](https://github.com/ygrenzinger/), [Florian Jauffret](https://twitter.com)
 
 ### What is complexity and how to handle it in software
 
