@@ -3,7 +3,6 @@
 | [Houssam Fakih](https://twitter.com/houssamfakih) | TGV/taxi     | 17:58 Sunday from Orange             |              |
 | [Adrian Bolboaca](https://twitter.com/adibolb) | TGV/taxi     | 17:58 Sunday from Orange             |              |
 | [Fabrice Nourisson](https://twitter.com/duckmole) | car          | XX:XX Sunday                         |              |
-| [Gaetano Contaldi](https://twitter.com/gcontaldi000) | TGV/taxi     | XX:XX Sunday from Orange             |              |
 | [Thierry de Pauw](https://twitter.com/tdpauw) | TGV/taxi | 13:00 Sunday from Orange |              
 | [Stéphane Bagnier](https://twitter.com/bagnier) | AvignonTGV/taxi | 17:01 Sunday from AvignonTGV |              
 | [J. B. Rainsberger](https://twitter.com/jbrains) +1 | Taxi to Orange | 14:39 Sunday from Orange | Planning a wine tasting in Ch&acirc;teauneuf-du-Pape before arriving at Orange |
