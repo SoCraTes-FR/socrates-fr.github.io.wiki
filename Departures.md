@@ -23,3 +23,4 @@
 | [Michelle Avomo](https://twitter.com/michelle_avomo)  | TGV/taxi     | 17:58 Sunday from Orange          |                            |
 | [Florian Jauffret](https://twitter.com/)  | TGV/taxi     | 17:58 Sunday from Orange          |
 | [Fabien Giannesini](https://twitter.com/)  | TGV/taxi     | 17:58 Sunday from Orange          |                                  |
+| [Florence Chabanois](https://twitter.com/)  | TGV/taxi     | 17:58 Sunday from Orange          |                                  |
