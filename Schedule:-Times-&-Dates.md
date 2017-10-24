@@ -19,9 +19,9 @@
 
 ## Sunday October 29th
 
-| Time  | Activity              |
-|-------|-----------------------|
-| 07:00 | Breakfast             |
-| 09:00 | Workshops             |
-| 16:00 | End of the conference |
+| Time  | Activity                |
+|-------|-------------------------|
+| 07:00 | Breakfast               |
+| 10:00 | Workshops               |
+| 16:00 | End of the unconference |
 
