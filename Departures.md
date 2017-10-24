@@ -16,6 +16,7 @@
 | [Maxime Gelle](https://twitter.com/Maxime_gelle) | TGV/taxi | 15:43 Sunday from Avignon TGV |              |
 | [Benjamin Hugot](https://twitter.com/benjaminhugot) | TGV/taxi     | 17:58 Sunday from Orange             |
 | [Thomas Ployon](https://twitter.com/dynotipi) | TGV/taxi     | 13:00 Sunday from Orange             |                            |
+| [Gaetan Lalanne](https://twitter.com/Gaetan_lalanne) | TGV/taxi     | 13:00 Sunday from Orange             |                            |
 | [Mikaël Létang](https://twitter.com/mikaelletang) | TGV/taxi     | 15:02 Sunday from Orange             |                            |
 | [Guillaume Téchené](https://twitter.com/GTechene) | TGV/taxi     | 13:00 Sunday from Orange             |                            |
 | [Benoît Maurice](https://twitter.com/Benoit_Maurice) | TGV/taxi     | 08:58 Sunday from Orange             |                            |
