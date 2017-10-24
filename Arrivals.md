@@ -67,3 +67,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | [Cédric CREVIER](https://twitter.com/CedricCrevier) | Car | 19h~ Thursday  |  Same car as Thomas Benard |
 | [Thomas BENARD](https://twitter.com/thomasbenarddev) | Car | 19h~ Thursday  | Same car as Cédric Crevier |
 | [Jean-François Saguin ](https://twitter.com/jfsaguin) | TGV Paris-Orange/taxi | 15h00 Thursday | Arrival Time at Orange then Taxi |
+| [Pascal Le Merrer](https://twitter.com/pascallemerrer) | Car | 16h~ Thursday  | Coming from Marseille |
