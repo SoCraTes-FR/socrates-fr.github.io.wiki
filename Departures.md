@@ -25,4 +25,5 @@
 | [Fabien Giannesini](https://twitter.com/)  | TGV/taxi     | 17:58 Sunday from Orange          |                                  |
 | [Florence Chabanois](https://twitter.com/fchabanois)  | TGV/taxi     | 17:58 Sunday from Orange          |                                  |
 | [Pascal Le Merrer](https://twitter.com/pascallemerrer)  | Rental car     | ~20:00 Sunday from Marignane Airport         |                                  |
-| Nicolas MOREAU  | TGV     | 14:39 Sunday from Orange         |                                  |
+| Nicolas MOREAU  | TGV/Taxi     | 14:39 Sunday from Orange         |                                  |
+| [Xavier Detant](https://twitter.com/xdetant)  | TGV/Taxi     | 08:59 Sunday from Orange         |                                  |
