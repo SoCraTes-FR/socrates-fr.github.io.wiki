@@ -23,7 +23,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_15h | 15:00                      | Arnaud LEMAIRE   | Raphaël Wach | Stefan Lau | Jean-François Saguin |
 | Taxi_15h | 15:00                      | Nicolas MOREAU   |   |   |   |
 | Taxi_17h | 17:00                      | Fabien Giannesini |  |  |  |
-| Taxi_17h | 17:30                      | Michelle Avomo    | Florian Jauffret | Florent Pellet |  |
+| Taxi_17h | 17:30                      | Michelle Avomo    | Florian Jauffret | Florent Pellet | Sylvain Gournay |
 | Taxi_21h | 21:00                      |   Jean Bisutti    | Xavier Bloumine | Christophe Godard |                |
 | ...      |                            |                   |                 |                   |                |
 
@@ -72,3 +72,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | [C. Rudy Hoppe](https://github.com/c-rudy) | Car | Thursday afternoon | Car from Lyon (with Jana Rekittke, Gaetano Contaldi & Kutay Kocayurt) |
 | [Florent Pellet](https://twitter.com/florentpellet) | TER Lyon-Orange/taxi | 17h22 Thursday  | Arrival Time at Orange then Taxi |
 | Nicolas Moreau | TGV Paris-Orange/taxi | 15h00 Thursday  | Arrival Time at Orange then Taxi |
+| [Sylvain Gournay](https://twitter.com/sygour) | TER Lyon-Orange/taxi | 17h22 Thursday  | Arrival Time at Orange then Taxi |
