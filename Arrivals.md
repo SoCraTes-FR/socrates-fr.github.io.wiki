@@ -20,7 +20,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_15h | 15:00                      | Laurent Archimède | Benoît Maurice  | G. Téchené        | Laurent B |
 | Taxi_15h | 15:00                      | Nelson da Costa   | Cédric Rup | Julien Jakubowski | Patrick GIRY  |
 | Taxi_15h | 15:00                      | Arnaud LEMAIRE   | Raphaël Wach | Stefan Lau | Jean-François Saguin |
-| Taxi_15h | 15:00                      | Nicolas MOREAU   |     Xavier D.     |       Romain V. | |
+| Taxi_15h | 15:00                      | Nicolas MOREAU   |     Xavier D.     |       Romain V. | Ludovic F. |
 | Taxi_17h | 17:00                      | Fabien Giannesini |  |  |  |
 | Taxi_17h | 17:30                      | Michelle Avomo    | Florian Jauffret | Florent Pellet | Sylvain Gournay |
 | Taxi_21h | 21:00                      |   Jean Bisutti    | Xavier Bloumine | Christophe Godard |                |
