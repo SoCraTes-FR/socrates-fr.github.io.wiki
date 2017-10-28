@@ -28,3 +28,4 @@
 | Nicolas MOREAU  | TGV/Taxi     | 14:39 Sunday from Orange         |                                  |
 | [Xavier Detant](https://twitter.com/xdetant)  | TGV/Taxi     | 08:59 Sunday from Orange         |                                  |
 | [Alexis Manganielllo](https://twitter.com/)  | TGV/Taxi     | 16:37 Sunday from Orange         |                                  |
+| [Stefan Lau](https://twitter.com/selaux)  | TER/Taxi     | 11:24 Sunday from Orange         |                                  |
