@@ -1,10 +1,9 @@
-> Château de Rochegude
-
-> Place du Colombier
-
-> 26790 Rochegude
-
-> Tel : +33 (0)4 75 97 21 10
+```
+Château de Rochegude
+Place du Colombier
+26790 Rochegude
+Tel : +33 (0)4 75 97 21 10
+```
 
 ## Taxi Booking Departure from Orange
 
@@ -13,7 +12,7 @@ By adding your name you are engaged to wait the taxi drivers showing "SoCraTes" 
 The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
-|-------:|----------------------------|-------------|-------------|-------------|-------------|
+|--------|----------------------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |                            |             |             |             |             |
 | ...    |                            |             |             |             |             |
 
