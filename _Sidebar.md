@@ -10,7 +10,7 @@
 **Peoples**
 
 * [[Contacts]]
-* [[Who am I ?]]
+* [[Participants]]
 
 **Travel**
 
