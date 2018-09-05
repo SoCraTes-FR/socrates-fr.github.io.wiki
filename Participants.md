@@ -9,7 +9,7 @@
 * [Jean Bisutti](http://twitter.com/@jean_bisutti)
 * [Xavier Detant](http://twitter.com/@xdetant)
 * [Houssam Fakih](http://twitter.com/houssamfakih)
-* [wouter De Rijck](http://twitter.com/ridingwolf)
+* [Wouter De Rijck](http://twitter.com/ridingwolf)
 *  ...
 
 Add your name here, your twitter and introduce yourself :)
