@@ -10,6 +10,7 @@
 * [Xavier Detant](http://twitter.com/@xdetant)
 * [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Wouter De Rijck](http://twitter.com/ridingwolf)
+* [Thierry de Pauw](https://twitter.com/tdpauw)
 *  ...
 
 Add your name here, your twitter and introduce yourself :)
