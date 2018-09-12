@@ -1,7 +1,7 @@
-# Facilitator
-
-* [Tobias Goeschel](https://twitter.com/w3ltraumpirat)
 * [SoCraTes FR](https://twitter.com/SoCraTes_FR)
+
+# Facilitator
+* [Tobias Goeschel](https://twitter.com/w3ltraumpirat)
 
 # Attendees
 * [Arnaud Lemaire](http://twitter.com/lilobase)
