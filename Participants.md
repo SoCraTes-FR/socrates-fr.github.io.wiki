@@ -12,6 +12,6 @@
 * [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Wouter De Rijck](http://twitter.com/ridingwolf)
 * [Thierry de Pauw](https://twitter.com/tdpauw)
-*  ...
+* [Cédric Rup](https://twitter.com/CedricRup)
 
 Add your name here, your twitter and introduce yourself :)
