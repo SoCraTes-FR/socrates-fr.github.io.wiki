@@ -13,5 +13,6 @@
 * [Wouter De Rijck](http://twitter.com/ridingwolf)
 * [Thierry de Pauw](https://twitter.com/tdpauw)
 * [Cédric Rup](https://twitter.com/CedricRup)
+* [Benjamin Hugot](https://twitter.com/BenjaminHugot)
 
 Add your name here, your twitter and introduce yourself :)
