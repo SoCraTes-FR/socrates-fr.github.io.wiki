@@ -23,7 +23,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |-----------------------------------------------------------------|-----------------------|-----------------|----------------------------------|
 | Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
 | Tobias Goeschel [@w3ltraumpirat](https://twitter.com/w3ltraumpirat) | Plane to Lyon/rental | ~13:00 Thursday | Leaving Lyon around 10:30, space for 2 |
-| Wouter De Rijck [@RidinWolf](https://twitter.com/ridingwolf) | TGV to Avignon/rental | ~18:30 Thursday | Picking up a car at Avignon train station leaving around 17:15, slight detour before arriving at the venue as I will check in to my hotel first, room for 2 ppl extra |
+| Wouter De Rijck [@RidinWolf](https://twitter.com/ridingwolf) | TGV to Avignon/rental | ~18:30 Thursday | Leaving Avignon train station around 17:15, space for 2 |
 | Mickael Metesreau [@MiKaDo_O](https://twitter.com/MiKaDo_O) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
 | Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | Thalys/TGV Brussels-Orange/taxi| 15:00 Thursday | Arrival Time at Orange then Taxi | 
 | Benjamin Hugot [@BenjaminHugot](https://twitter.com/BenjaminHugot) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
