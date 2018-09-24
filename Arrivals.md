@@ -13,7 +13,7 @@ The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 | 15:00                      | [Thierry de Pauw](https://twitter.com/tdpauw)            |             |             |             |
+| Taxi_1 | 15:00                      | [Thierry de Pauw](https://twitter.com/tdpauw)            | [Cédric Rup](https://twitter.com/CedricRup)            |             |             |
 | ...    |                            |             |             |             |             |
 
 
@@ -27,4 +27,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | Mickael Metesreau [@MiKaDo_O](https://twitter.com/MiKaDo_O) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
 | Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | Thalys/TGV Brussels-Orange/taxi| 15:00 Thursday | Arrival Time at Orange then Taxi | 
 | Benjamin Hugot [@BenjaminHugot](https://twitter.com/BenjaminHugot) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
+| Cédric Rup [@CedricRup](https://twitter.com/CedricRup) | TGV Paris-Orange/taxi| 15:00 Thursday | Arrival Time at Orange then Taxi | 
 | ... | |  |  | |
