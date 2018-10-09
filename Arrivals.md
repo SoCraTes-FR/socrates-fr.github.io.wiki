@@ -14,7 +14,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|
 | Taxi_11H | 11:00                    | Houssam | Benjamin | Michaël            |             |
-| Taxi_1 | 15:00                      | [Thierry de Pauw](https://twitter.com/tdpauw)            | [Cédric Rup](https://twitter.com/CedricRup)            |             |             |
+| Taxi_15H | 15:00                      | [Thierry de Pauw](https://twitter.com/tdpauw)            | [Cédric Rup](https://twitter.com/CedricRup)            |             |             |
 | ...    |                            |             |             |             |             |
 
 
