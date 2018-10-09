@@ -2,7 +2,7 @@
 
 | Room Member 1                                | Room Member 2             |
 |----------------------------------------------|---------------------------|
-| [Thierry de Pauw](https://twitter.com/tdpauw)| ...                       |
+| ... | ...                       |
 | [Christophe Thibaut](https://twitter.com/Tof_)| [Cédric Rup](https://twitter.com/CedricRup)|
 
 
