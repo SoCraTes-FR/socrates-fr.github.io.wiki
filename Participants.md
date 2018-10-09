@@ -4,7 +4,6 @@
 * [Tobias Goeschel](https://twitter.com/w3ltraumpirat)
 
 # Attendees
-* [Arnaud Lemaire](http://twitter.com/lilobase)
 * [Patrick Giry](http://twitter.com/@PatrickGIRY)
 * [Ludovic Fernandez](http://twitter.com/@ludnadez)
 * [Jean Bisutti](http://twitter.com/@jean_bisutti)
