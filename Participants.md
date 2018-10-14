@@ -13,5 +13,6 @@
 * [Thierry de Pauw](https://twitter.com/tdpauw)
 * [Cédric Rup](https://twitter.com/CedricRup)
 * [Benjamin Hugot](https://twitter.com/BenjaminHugot)
+* [Geoffrey Dudragne](https://twitter.com/gdudragne)
 
 Add your name here, your twitter and introduce yourself :)
