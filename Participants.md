@@ -14,5 +14,5 @@
 * [Cédric Rup](https://twitter.com/CedricRup)
 * [Benjamin Hugot](https://twitter.com/BenjaminHugot)
 * [Geoffrey Dudragne](https://twitter.com/gdudragne)
-* [Mikaël Létang](https://twitter.com/mikael_letang)
+* [Mikaël Létang](https://twitter.com/mikael_letang)  
 Add your name here, your twitter and introduce yourself :)
