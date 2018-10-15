@@ -19,7 +19,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_15H              | 15:00                      | [Thierry de Pauw](https://twitter.com/tdpauw)             | [Cédric Rup](https://twitter.com/CedricRup)       | [Patrick GIRY](https://twitter.com/PatrickGIRY)         | [Jean Bisutti](https://twitter.com/jean_bisutti) |
 | Taxi_15H              | 15:00                      | [Xavier Detant](https://twitter.com/xdetant)              | [Thomas WICKHAM](https://twitter.com/mackwic)     | [Christophe Thibaut](https://twitter.com/ToF_)          |                                                  
 | Taxi_17H30              | 17:30                      | [Maxime Gellé](https://twitter.com/Maxime_gelle) | Teddy Reino (teddy.reino@novencia.com)  |           | 
-| Taxi_21H              | 21:00                      | [Olfa Mabrouki](https://twitter.com/somabrouki)              |  [Khaled Souf] (https://twitter.com/khaledsouf)|           |                                                 
+| Taxi_21H              | 21:00                      | [Olfa Mabrouki](https://twitter.com/somabrouki)              |  [Khaled Souf](https://twitter.com/khaledsouf)|           |                                                 
 |
 | ...                   |                            |                                                           |                                                   |                                                         |                                                  |
 
@@ -50,4 +50,6 @@ The journey costs around 35€ per taxi to share between passengers.
 | Olfa Mabrouki [@somabrouki](https://twitter.com/somabrouki)       | TGV Paris-Orange/taxi           | 21:00 Thursday   | Arrival Time at Orange then Taxi                        |
 | Maxime Gellé [@Maxime_gelle](https://twitter.com/Maxime_gelle)       | TGV Paris-Orange/taxi           | 17:20 Thursday   | Arrival Time at Orange then Taxi                        |
 | Teddy Reino (teddy.reino@novencia.com)       | TGV Paris-Orange/taxi           | 17:20 Thursday   | Arrival Time at Orange then Taxi                        |
+Thursday   | Arrival Time at Orange then Taxi                        |
+| Khaled Souf (khaled.souf@gmail.com)       | TGV Paris-Orange/taxi           | 21:00 Thursday   | Arrival Time at Orange then Taxi                        |
 | ...                                                                  |                                 |                  |                                                         |
