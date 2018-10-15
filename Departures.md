@@ -7,4 +7,5 @@
 | [Cédric Rup](https://twitter.com/CedricRup) | TGV/Thalys/taxi     | 12:47 Sunday             | Departure time TGV from Orange              |
 | [kévin LETTIER](https://twitter.com/klettier) | TGV/taxi     | 15:02 Sunday        | Departure time TGV from Orange |
 | [Mikaël LETANG](https://twitter.com/mikael_letang) | TGV/taxi     | 16:38 Sunday        | Departure time TGV from Orange |
+| [Khaled SOUF](https://twitter.com/khaledsouf) | TGV/taxi     | 16:38 saturday        | Departure time TGV from Orange |
 | ...                                               |              |                                      |              |
