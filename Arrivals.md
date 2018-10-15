@@ -15,6 +15,8 @@ The journey costs around 35€ per taxi to share between passengers.
 |--------|----------------------------|-------------|-------------|-------------|-------------|
 | Taxi_11H | 11:00                    | Houssam | Benjamin | Michaël | [Kévin](https://twitter.com/klettier) |
 | Taxi_15H | 15:00                      | [Thierry de Pauw](https://twitter.com/tdpauw)            | [Cédric Rup](https://twitter.com/CedricRup)            | [Patrick GIRY](https://twitter.com/PatrickGIRY)            |[Jean Bisutti](https://twitter.com/jean_bisutti)           |
+| Taxi_15H | 15:00                      | [Xavier Detant](https://twitter.com/xdetant)            ||||
+
 | ...    |                            |             |             |             |             |
 
 
@@ -32,5 +34,6 @@ The journey costs around 35€ per taxi to share between passengers.
 | Kévin LETTIER [@klettier](https://twitter.com/klettier) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
 | Patrick GIRY [@PatrickGIRY](https://twitter.com/PatrickGIRY) | TGV Paris-Orange/taxi | 15:00 Thursday  | Arrival Time at Orange then Taxi |
 | Jean Bisutti [@jean_bisutti](https://twitter.com/jean_bisutti) | TGV Paris-Orange/taxi | 15:00 Thursday  | Arrival Time at Orange then Taxi |
+| Xavier Detant [@XDetant](https://twitter.com/xdetant) | TGV Paris-Orange/taxi | 15:00 Thursday  | Arrival Time at Orange then Taxi |
 | Mikaël LETANG [@mikael_letang](https://twitter.com/mikael_letang) | Driving from Bordeaux | 17:00 Thursday  |  |
 | ... | |  |  | |
