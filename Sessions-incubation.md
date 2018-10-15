@@ -14,3 +14,6 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 
 ---
+### Performance Test-Driven Development
+*Hosted by [Jean Bisutti](https://twitter.com/jean_bisutti)*
+---
