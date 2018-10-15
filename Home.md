@@ -22,10 +22,6 @@
 * [[Lightning talks]]: if you have a subject to present in 5 minutes
 * [[Side activities]]: propose anything for evening, morning... like sport, games...
 
-## Others
-
-* [The Agenda on Lanyrd (Who? What? When? Where?)](http://lanyrd.com/2018/socratesfr/)
-
 ## The past
 
 * [[2017|2017 Home]]
