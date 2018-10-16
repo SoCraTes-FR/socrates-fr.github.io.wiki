@@ -15,4 +15,5 @@
 * [Benjamin Hugot](https://twitter.com/BenjaminHugot)
 * [Geoffrey Dudragne](https://twitter.com/gdudragne)
 * [Mikaël Létang](https://twitter.com/mikael_letang)  
+* [Khaled Souf](https://twitter.com/khaledsouf)  
 Add your name here, your twitter and introduce yourself :)
