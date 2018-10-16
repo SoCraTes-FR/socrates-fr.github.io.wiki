@@ -16,4 +16,5 @@
 * [Geoffrey Dudragne](https://twitter.com/gdudragne)
 * [Mikaël Létang](https://twitter.com/mikael_letang)  
 * [Khaled Souf](https://twitter.com/khaledsouf)  
+* [Rémy Sanlaville](https://twitter.com/sanlaville)  
 Add your name here, your twitter and introduce yourself :)
