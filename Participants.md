@@ -8,7 +8,7 @@
 * [Cédric Rup](https://twitter.com/CedricRup)
 * [Geoffrey Dudragne](https://twitter.com/gdudragne)
 * [Houssam Fakih](http://twitter.com/houssamfakih)
-* [Jalil Arfatoui](http://twitter.com/@jalilarfaoui)
+* [Jalil Arfaoui](http://twitter.com/@jalilarfaoui)
 * [Jean Bisutti](http://twitter.com/@jean_bisutti)
 * [Khaled Souf](https://twitter.com/khaledsouf)  
 * [Ludovic Fernandez](http://twitter.com/@ludnadez)
