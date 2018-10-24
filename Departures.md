@@ -9,4 +9,5 @@
 | [Mikaël LETANG](https://twitter.com/mikael_letang) | TGV/taxi     | 16:38 Sunday        | Departure time TGV from Orange |
 | [Khaled SOUF](https://twitter.com/khaledsouf) | TGV/taxi     | 16:38 saturday        | Departure time TGV from Orange |
 | Nicolas Moreau | TGV/taxi     | 17:57 Sunday | Departure time TGV from Orange |
+| [Laurent Gautho-lapeyre](https://twitter.com/Delphes99) | TGV/taxi     | 12:47 Sunday             | Departure time TGV from Orange              |
 | ...                                               |              |                                      |              |
