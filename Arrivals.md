@@ -43,6 +43,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Mikaël LETANG [@mikael_letang](https://twitter.com/mikael_letang)    | Driving from Bordeaux           | 17:00 Thursday   |                                                         |
 | Thomas WICKHAM [@mackwic](https://twitter.com/mackwic)               | TGV Paris-Orange/taxi           | 15:00 Thursday   | Arrival Time at Orange then Taxi                        |
 | Christophe Thibaut [@ToF\_](https://twitter.com/ToF_)                | TGV Paris-Orange/taxi           | 15:00 Thursday   | Arrival Time at Orange then Taxi                        |
+| Nicolas Savois [@NicoSavois](https://twitter.com/NicoSavois)                | TGV Paris-Orange/taxi           | 15:00 Thursday   | Arrival Time at Orange then Taxi                        |
 | Vincent MILANO                                                       | TGV Paris-Orange/taxi           | 11:00 Thursday   | Arrival Time at Orange then Taxi                        |
 | Dorian BUSSI [@bussidn](https://twitter.com/bussidn)                 | TGV Paris-Orange/taxi           | 11:00 Thursday   | Arrival Time at Orange then Taxi                        |
 | Jonathan ABRAHAM [@Jobam7](https://twitter.com/Jobam7)               | TGV Paris-Orange/taxi           | 11:00 Thursday   | Arrival Time at Orange then Taxi                        |
