@@ -20,7 +20,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_15H              | 15:00                      | [Thierry de Pauw](https://twitter.com/tdpauw)             | [Cédric Rup](https://twitter.com/CedricRup)       | [Patrick GIRY](https://twitter.com/PatrickGIRY)         | [Jean Bisutti](https://twitter.com/jean_bisutti) |
 | Taxi_15H              | 15:00                      | [Xavier Detant](https://twitter.com/xdetant)              | [Thomas WICKHAM](https://twitter.com/mackwic)     | [Christophe Thibaut](https://twitter.com/ToF_)          | Nicolas Moreau                                                 
 | Taxi_15H              | 15:00                      | [Guillaume Téchené](https://twitter.com/GTechene)              | [Benoît Maurice](https://twitter.com/Benoit_Maurice)     | [Mael Besson](mailto:mael.besson@zenika.com)|   [Adrien Saunier](https://twitter.com/adriensaunier)    |   
-| Taxi_17H30              | 17:30                      | [Maxime Gellé](https://twitter.com/Maxime_gelle) | Teddy Reino (teddy.reino@novencia.com)  |           | 
+| Taxi_17H30              | 17:30                      | [Maxime Gellé](https://twitter.com/Maxime_gelle) | Teddy Reino (teddy.reino@novencia.com)  |  [Fernandez Ludovic](https://twitter.com/ludnadez)         | 
 | Taxi_21H              | 21:00                      | [Olfa Mabrouki](https://twitter.com/somabrouki)              |  [Khaled Souf](https://twitter.com/khaledsouf)| [Fabien Labrousse](https://twitter.com/thefabioulous)          |  [Loïc Noel](https://twitter.com/LoicNOEL12 )|                                               
 
 
