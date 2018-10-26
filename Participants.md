@@ -19,5 +19,6 @@
 * [Wouter De Rijck](http://twitter.com/ridingwolf)
 * [Xavier Detant](http://twitter.com/@xdetant)
 * [Laurent Gautho-lapeyre](https://twitter.com/Delphes99)
+* [Pascal Le Merrer](https://twitter.com/pascallemerrer)
 
 Add your name here, your twitter and introduce yourself :)
