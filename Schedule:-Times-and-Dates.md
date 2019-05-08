@@ -1,4 +1,4 @@
-## Thursday October 25h
+## Thursday October xxth
 
 | Time  | Activity                      |
 |-------|-------------------------------|
@@ -6,7 +6,7 @@
 | 18:00 | Opening Circle                |
 | 19:30 | Dinner                        |
 
-## Friday October 26th & Saturday October 27th
+## Friday October xxth & Saturday October xxth
 
 | Time  | Activity    |
 |-------|-------------|
@@ -17,7 +17,7 @@
 | 16:00 | Sessions    |
 | 19:00 | Dinner      |
 
-## Sunday October 28th
+## Sunday October xxth
 
 | Time  | Activity              |
 |-------|-----------------------|

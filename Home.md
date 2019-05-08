@@ -1,5 +1,5 @@
 * [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
-* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hastag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
+* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hashtag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
 
 ## People
 
@@ -24,6 +24,7 @@
 
 ## The past
 
+* [[2018|2018 Home]]
 * [[2017|2017 Home]]
 * [[2016|2016 Home]]
 * [[2015|2015 Home]]
