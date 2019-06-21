@@ -1,15 +1,44 @@
 # Facilitator
 
-* [SoCraTes FR](https://twitter.com/SoCraTes_FR)
+* Romeu Moura
 
 # Attendees
-* [Arnaud Lemaire](http://twitter.com/lilobase)
-* [Patrick Giry](http://twitter.com/@PatrickGIRY)
-* [Ludovic Fernandez](http://twitter.com/@ludnadez)
-* [Jean Bisutti](http://twitter.com/@jean_bisutti)
-* [Xavier Detant](http://twitter.com/@xdetant)
-* [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Graded Jest Risk](http://twitter.com/@JestRisk) - From Lille / France
-*  ...
+*	Clément Poissonnier
+*	Nelis Boucké
+*	Thierry de Pauw
+*	Stephan Gernand
+*	Pascal Le Merrer
+*	Michelle Avomo
+*	Hiba Haoues
+*	Nathalie Mathieu
+*	Blandine Bourgois
+*	SARA Qasmi
+*	Samir Talwar
+*	Vasilica Zmeu
+*	Emmanuel Courmont
+*	Vincent Rossignol
+*	Mickael Metesreau
+*	Andrei Bechet
+*	John Fletcher
+*	Christoph Neuroth
+*	Laurent Dutrillaux
+*	Nicolas Moreau
+*	Xavier Nopre
+*	Geoffrey Dudragne
+*	Daniel Bolívar
+*	Nicolas Savois
+*	Tobias Mende
+*	Thomas Ployon
+*	Christian Ceelen
+*	Arthur Lambert-Bourjac
+*	Guillaume Jambet
+*	Jérôme Avoustin
+*	Pierre Top
+*	Rémy Sanlaville
+* [Houssam Fakih](http://twitter.com/houssamfakih)
+* [Patrick Giry](http://twitter.com/@PatrickGIRY)
+* [Jean Bisutti](http://twitter.com/@jean_bisutti)
+
 
 Add your name here, your twitter and introduce yourself :)
