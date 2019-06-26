@@ -3,7 +3,6 @@
 * Romeu Moura
 
 # Attendees
-* [Graded Jest Risk](http://twitter.com/@JestRisk) - From Lille / France
 *	Clément Poissonnier
 *	Nelis Boucké
 *	Thierry de Pauw
@@ -34,7 +33,7 @@
 *	Arthur Lambert-Bourjac
 *	Guillaume Jambet
 *	Jérôme Avoustin
-*	Pierre Top
+*	[Pierre Top](http://twitter.com/@JestRisk) - From Lille / France
 *	Rémy Sanlaville
 * [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Patrick Giry](http://twitter.com/@PatrickGIRY)
