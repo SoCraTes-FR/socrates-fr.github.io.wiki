@@ -38,6 +38,9 @@
 * [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Patrick Giry](http://twitter.com/@PatrickGIRY)
 * [Jean Bisutti](http://twitter.com/@jean_bisutti)
+* Johan Martinsson 
+* Przemyslaw Koziel 
+* Adrien Saunier
 
 
-Add your name here, your twitter and introduce yourself :)
+Add your twitter and introduce yourself :)
