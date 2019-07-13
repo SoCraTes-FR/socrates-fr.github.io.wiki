@@ -7,7 +7,7 @@
 *	Nelis Boucké
 *	Thierry de Pauw
 *	Stephan Gernand
-*	Pascal Le Merrer
+*	[Pascal Le Merrer](https://twitter.com/pascallemerrer)
 *	Michelle Avomo
 *	Hiba Haoues
 *	Nathalie Mathieu
