@@ -1,5 +1,5 @@
 # Lottery Winners
-
+The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vba_MckEl5wpWSJMGVnw9
 
 # Facilitator
 
