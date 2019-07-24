@@ -6,8 +6,8 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 * Romeu Moura
 
 # Attendees
-*	Clément Poissonnier
-*	Nelis Boucké
+*	[Clément Poissonnier](https://twitter.com/cpoissonnier) - From Lille / France
+* 	Nelis Boucké
 *	Thierry de Pauw
 *	Stephan Gernand
 *	[Pascal Le Merrer](https://twitter.com/pascallemerrer)
