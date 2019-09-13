@@ -15,6 +15,10 @@ The journey costs around 35€ per taxi to share between passengers.
 |--------|----------------------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |     11h00                  |    Houssam  | Mickael M   |   Laurent D.|   Pierre T. |
 | Taxi_2 |     15h15                  | Nicolas M.  | Jose P      |   Patrick G |  Jean B     |
+| Taxi_3 |     15h15                  | Thierry     | Nelis       |             |             |
+| Taxi_4 |                            |             |             |             |             |
+| Taxi_5 |                            |             |             |             |             |
+| Taxi_6 |                            |             |             |             |             |
 | ...    |                            |             |             |             |             |
 
 
