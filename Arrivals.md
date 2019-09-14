@@ -15,7 +15,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |--------|----------------------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |     11h00                  |    Houssam  | Mickael M   |   Laurent D.|   Pierre T. |
 | Taxi_2 |     15h15                  | Nicolas M.  | Jose P      |   Patrick G |  Jean B     |
-| Taxi_3 |     15h15                  | Thierry     | Nelis       |             |             |
+| Taxi_3 |     15h15                  | Thierry     | Nelis       |    Adrien J |             |
 | Taxi_4 |                            |             |             |             |             |
 | Taxi_5 |                            |             |             |             |             |
 | Taxi_6 |                            |             |             |             |             |
@@ -36,4 +36,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | José Paumard [@JosePaumard](https://twitter.com/JosePaumard) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Patrick GIRY [@PatrickGIRY](https://twitter.com/PatrickGIRY) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Jean Bisutti [@jean_bisutti](https://twitter.com/jean_bisutti) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
+| Adrien Joly [@adrienjoly](https://twitter.com/adrienjoly) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | ... |  |  |  |
