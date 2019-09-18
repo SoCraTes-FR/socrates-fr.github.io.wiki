@@ -2,11 +2,12 @@
 |---------------------------------------------------|--------------|--------------------------------------|--------------|
 | [Mickael Metesreau](https://twitter.com/mmetesreau) | TGV/taxi     | 12:47 Sunday from Orange             |   
 | [Nelis Boucké](https://twitter.com/nelisboucke)     | TGV/taxi     | 12:47 Sunday from Orange             |     
-| [Thierry de Pauw](https://twitter.com/tdpauw)       | TGV/taxi     | 12:47 Sunday from Orange             |  
+| [Thierry de Pauw](https://twitter.com/tdpauw)       | TGV/taxi     | 12:47 Sunday from Orange             |   
+| Yann D'Isanto                                       | TGV/taxi     | 13:25 Sunday from Orange             |  
 | [Jean Bisutti](https://twitter.com/jean_bisutti)    | TGV/taxi     | 15:03 Sunday from Orange             |              
 | [Houssam Fakih](https://twitter.com/houssamfakih)   | TGV/taxi     | 17:58 Sunday from Orange             |     
 | [Pierre Top](https://twitter.com/JestRisk)          | TGV/taxi     | 17:58 Sunday from Orange             |     
 | Nicolas Moreau                                      | TGV/taxi     | 17:58 Sunday from Orange             |   
 | [José Paumard](https://twitter.com/JosePaumard)     | TGV/taxi     | 17:58 Sunday from Orange             |     
-| [Adrien Joly](https://twitter.com/adrienjoly)       | TGV/taxi     | 17:58 Sunday from Orange             |
+| [Adrien Joly](https://twitter.com/adrienjoly)       | TGV/taxi     | 17:58 Sunday from Orange             | 
 | ...                                                 |              |                                      |              
