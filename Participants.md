@@ -45,6 +45,7 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 * Przemyslaw Koziel 
 * Adrien Saunier
 * [Adrien Joly](https://twitter.com/adrienjoly)
+* Lilia Ziane Khodja
 
 
 Add your twitter and introduce yourself :)
