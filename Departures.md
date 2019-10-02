@@ -17,3 +17,4 @@
 | Christophe Thibaut                                  | TGV/taxi     | 12:47 Sunday from Orange             |
 | Adrien Saunier                                      | TGV/taxi     | 12:47 Sunday from Orange             |
 | Arthur Lambert-Bourjac                              | TGV/taxi     | 12:47 Sunday from Orange             |
+| [Clément Poissonnier](https://twitter.com/cpoissonnier) | TGV/taxi     | 12:47 Sunday from Orange             |
