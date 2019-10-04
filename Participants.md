@@ -35,7 +35,7 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 *	Christian Ceelen
 *	Arthur Lambert-Bourjac
 *	Guillaume Jambet
-*	Jérôme Avoustin
+*	[Jérôme Avoustin](https://twitter.com/JeromeAvoustin) - From Montpellier / South
 *	[Pierre Top](http://twitter.com/@JestRisk) - From Lille / France
 *	Rémy Sanlaville
 * [Houssam Fakih](http://twitter.com/houssamfakih)
