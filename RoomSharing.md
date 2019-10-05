@@ -2,6 +2,7 @@
 
 | Room Member 1             | Room Member 2             |
 |---------------------------|---------------------------|
+| Nicolas MOREAU | Tanguy HERRMANN |
 | ...                       | ...                       |
 
 
