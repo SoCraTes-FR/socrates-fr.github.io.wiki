@@ -47,6 +47,7 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 * [Adrien Joly](https://twitter.com/adrienjoly)
 * Lilia Ziane Khodja
 * Xavier Balloy
+* Rob Gardner - York, UK
 
 
 Add your twitter and introduce yourself :)
