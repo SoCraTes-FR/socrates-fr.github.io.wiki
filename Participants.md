@@ -46,7 +46,7 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 * Adrien Saunier
 * [Adrien Joly](https://twitter.com/adrienjoly)
 * Lilia Ziane Khodja
-* Xavier Balloy
+* Xavier Balloy - Lille, France
 * Rob Gardner - York, UK
 
 
