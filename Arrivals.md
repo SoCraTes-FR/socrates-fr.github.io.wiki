@@ -57,6 +57,6 @@ The journey costs around 35€ per taxi to share between passengers.
 | Vivien MILLE | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Emmanuel COURMONT [️✉️️️️](mailto:emmanuel.courmont@soat.fr)           | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
 | Nathalie MATHIEU  [️️️✉️️](mailto:nathalie.mathieu@soat.fr)            | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
-| Romain DENEAU     [️️️✉️️](mailto:romain.deneau@soat.fr) @DeneauRomain | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
+| Romain DENEAU     [️️️✉️️](mailto:romain.deneau@soat.fr) [@DeneauRomain](https://twitter.com/DeneauRomain) | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
 | Vincent ROSSIGNOL [️️️✉️️](mailto:vincent.rossignol@soat.fr)           | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
 | ... |  |  |  |
