@@ -21,6 +21,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_6 |     15h15                  | Arnaud C    | Thomas P.   | Xavier Arques |  Youssef NAIT BELKACEM           |
 | Taxi_6 |     15h30                  | Andrei B    |             |             |             |
 | Taxi_7 |     16h50                  | Xavier B.   |             |             |             |
+| Taxi_7 |     18h40                  | Xavier D.   |             |             |             |
 | ...    |                            |             |             |             |             |
 
 
