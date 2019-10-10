@@ -55,4 +55,8 @@ The journey costs around 35€ per taxi to share between passengers.
 | Xavier Arques 0619344369| TER 17716 Arles-Orange/taxi  | 14:35 Thursday | Arrival time at Orange then taxi |
 | N.BELKACEM Youssef [@Youssef](https://twitter.com/naitbelkyoussef) | TGV Paris-Orange/taxi | 15h01 Thursday | Arrival Time at Orange then Taxi |
 | Vivien MILLE | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
+| Emmanuel COURMONT [️✉️️️️](mailto:emmanuel.courmont@soat.fr)           | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
+| Nathalie MATHIEU  [️️️✉️️](mailto:nathalie.mathieu@soat.fr)            | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
+| Romain DENEAU     [️️️✉️️](mailto:romain.deneau@soat.fr) @DeneauRomain | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
+| Vincent ROSSIGNOL [️️️✉️️](mailto:vincent.rossignol@soat.fr)           | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
 | ... |  |  |  |
