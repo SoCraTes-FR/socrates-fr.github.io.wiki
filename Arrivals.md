@@ -18,7 +18,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_3 |     15h15                  | Thierry     | Nelis       |    Adrien J |  Nicolas S  |
 | Taxi_4 |     15h15                  | Lilia ZK    | Yann D.     | Christophe T. | Adrien S. |
 | Taxi_5 |     15h15                  | Nelson DC   | Marta LV    | Arthur LB   | Clément P   |
-| Taxi_6 |     15h15                  | Arnaud C    | Thomas P.   | Xavier Arques |             |
+| Taxi_6 |     15h15                  | Arnaud C    | Thomas P.   | Xavier Arques |  Youssef NAIT BELKACEM           |
 | Taxi_6 |     15h30                  | Andrei B    |             |             |             |
 | Taxi_7 |     16h50                  | Xavier B.   |             |             |             |
 | ...    |                            |             |             |             |             |
