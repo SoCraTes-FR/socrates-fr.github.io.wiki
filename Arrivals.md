@@ -19,7 +19,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_4 |     15h15                  | Lilia ZK    | Yann D.     | Christophe T. | Adrien S. |
 | Taxi_5 |     15h15                  | Nelson DC   | Marta LV    | Arthur LB   | Clément P   |
 | Taxi_6 |     15h15                  | Arnaud C    | Thomas P.   | Xavier Arques |  Youssef NAIT BELKACEM           |
-| Taxi_6 |     15h30                  | Andrei B    |             |             |             |
+| Taxi_6 |     15h30                  | Andrei B    | Vivien M    |             |             |
 | Taxi_7 |     16h50                  | Xavier B.   |             |             |             |
 | Taxi_7 |     18h40                  | Xavier D.   |             |             |             |
 | ...    |                            |             |             |             |             |
@@ -54,4 +54,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | Xavier Balloy | TGV Lille-Orange/taxi  | 16:35 Thursday | Arrival time at Orange then taxi |
 | Xavier Arques 0619344369| TER 17716 Arles-Orange/taxi  | 14:35 Thursday | Arrival time at Orange then taxi |
 | N.BELKACEM Youssef [@Youssef](https://twitter.com/naitbelkyoussef) | TGV Paris-Orange/taxi | 15h01 Thursday | Arrival Time at Orange then Taxi |
+| Vivien MILLE | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | ... |  |  |  |
