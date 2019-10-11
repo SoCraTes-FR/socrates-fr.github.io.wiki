@@ -19,9 +19,10 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_4 |     15h15                  | Lilia ZK    | Yann D.     | Christophe T. | Adrien S. |
 | Taxi_5 |     15h15                  | Nelson DC   | Marta LV    | Arthur LB   | Clément P   |
 | Taxi_6 |     15h15                  | Arnaud C    | Thomas P.   | Xavier Arques |  Youssef NAIT BELKACEM           |
-| Taxi_6 |     15h30                  | Andrei B    | Vivien M    |             |             |
-| Taxi_7 |     16h50                  | Xavier B.   |             |             |             |
-| Taxi_7 |     18h40                  | Xavier D.   |             |             |             |
+| Taxi_7 |     15h15                  | Tanguy H ⧓  |    |  |     |
+| Taxi_8 |     15h30                  | Andrei B    | Vivien M    |             |             |
+| Taxi_9 |     16h50                  | Xavier B.   |             |             |             |
+| Taxi_10 |     18h40                  | Xavier D.   |             |             |             |
 | ...    |                            |             |             |             |             |
 
 
@@ -34,6 +35,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Laurent Dutrillaux | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
 | Pierre Top [@JestRisk](https://twitter.com/JestRisk) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
 | Nicolas Moreau | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
+| Tanguy ⧓ Herrmann [@hashtang__](https://twitter.com/hashtang__) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Nelis Boucké [@nelisboucke](https://twitter.com/nelisboucke) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Thierry de Pauw [@tdpauw](https://twitter.com/tdpauw) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | José Paumard [@JosePaumard](https://twitter.com/JosePaumard) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
