@@ -19,7 +19,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_4 |     15h15                  | Lilia ZK    | Yann D.     | Christophe T. | Adrien S. |
 | Taxi_5 |     15h15                  | Nelson DC   | Marta LV    | Arthur LB   | Clément P   |
 | Taxi_6 |     15h15                  | Arnaud C    | Thomas P.   | Xavier Arques |  Youssef NAIT BELKACEM           |
-| Taxi_7 |     15h15                  | Tanguy H ⧓  |    |  |     |
+| Taxi_7 |     15h15                  | Tanguy H ⧓  | Benoît C   |  |     |
 | Taxi_8 |     15h30                  | Andrei B    | Vivien M    |             |             |
 | Taxi_9 |     16h50                  | Xavier B.   | Samir T.    | Vasilica Z. |             |
 | Taxi_10 |     18h40                  | Xavier D.   |             |             |             |
@@ -45,6 +45,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Nicolas SAVOIS [@nicosavois](https://twitter.com/nicosavois) | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Yann D'Isanto | TGV Aix en Provence-Orange/taxi | 14:35 Thursday  | Arrival Time at Orange then Taxi |
 | Lilia ZIANE KHODJA | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
+| Benoit Chiquet | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Marta Larranaga Valsero | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Nelson Da Costa | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
 | Christophe Thibaut | TGV Paris-Orange/taxi | 15:01 Thursday  | Arrival Time at Orange then Taxi |
