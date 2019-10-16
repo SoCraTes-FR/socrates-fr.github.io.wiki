@@ -22,7 +22,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_7 |     15h15                  | Tanguy H ⧓  | Benoît C   | Sébastien R. |     |
 | Taxi_8 |     15h30                  | Andrei B    | Vivien M    |             |             |
 | Taxi_9 |     16h50                  | Xavier B.   | Samir T.    | Vasilica Z. | Stephan G   |
-| Taxi_10 |     18h40                  | Xavier D.   |             |             |             |
+| Taxi_10 |     18h40                  | Xavier D.   | Chris N. |             |             |
 | ...    |                            |             |             |             |             |
 
 
@@ -64,4 +64,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | Vincent ROSSIGNOL [️️️✉️️](mailto:vincent.rossignol@soat.fr)           | TGV Paris-Avignon & Taxi | 16:30 Thursday  | Arrival time at the chateau      |
 | Samir Talwar | Eurostar, Paris-Avignon-Orange & Taxi | 16:35 Thursday | Arrival Time at Orange then Taxi |
 | Vasilica Zmeu | Eurostar, Paris-Avignon-Orange & Taxi | 16:35 Thursday | Arrival Time at Orange then Taxi |
+| Chris Neuroth | TER 86191 Lyon-Orange & Taxi | 18:34 Thursday | Arrival Time at Orange then Taxi |
 | ... |  |  |  |
