@@ -1,7 +1,9 @@
 {|
 ! Timeslot !! Bastide 1 !! Bastide 2 !! Bastide Mob !! Library (across yard left) !! Cheminée (across yard right)  !! Marquis (right of yard) !! Somewhere else !! Somewhere else 
 |-
-| 10h30     || How to convince team in pair programming || Thierry -  Workshop on continuous delivery pipeline || TOF  - Meeting driven development || Bastien- Speedrun kata || Xavier - How to learn and deploy TDD || Benoit - Install Haskell on your computer || Tanguy - Introduction to Go || Romeu - Can open spaces be co-creation ?
+| 10h30    || Arnaud - How to convince team in pair programming || Thierry -  Workshop on continuous delivery pipeline || TOF  - Meeting driven development || Bastien- Speedrun kata || Xavier - How to learn and deploy TDD || Benoit - Install Haskell on your computer || Tanguy - Introduction to Go || Romeu - Can open spaces be co-creation ?
+|-
+| 11h30    || Yann - How to organize a code review || Romeu - Mob facilitation of the open space || TOF - Smalltalk kata || Arthur - Show me some production Haskell || Johann - Split my monolith || Nicolas S - Discover and install Elixir and prepare for kata
 |-
 | row 2, column 2 || row 2, column 2
 |}
