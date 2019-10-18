@@ -1,3 +1,4 @@
+= Room booking =
 {|
 ! Timeslot !! Bastide 1 !! Bastide 2 !! Bastide Mob !! Library (across yard left) !! Cheminée (across yard right)  !! Marquis (right of yard) !! Somewhere else !! Somewhere else 
 |-
@@ -10,4 +11,22 @@
 | #3 - 14h30 - 15h30 || Jerome Avoustin - Test Driven Development vs Type Driven Development || Nelis - Design a team ||  Nicolas M - Tests that exercise code by running .. the compiler ! || Geoffrey - Aggregate refactoring || Rob - KOBOLO enoeavour / One page RPG ! || Alex V. - Software skills timeline || Rémy - Independant release - Decoupled architecture 
 |-
 | #4 - 15h30 - 16h30 || Xavier A. - Digital sobriety || Romeu - Evolvin open space || Benoit - Declarative programing with Prolog in one kata || Andrei - Error handling in Kotlin || Thierry - Introduction to Theory of Constraints || Pascal - How ELM made my developer experience delightly fun || Pierre - Books I liked: Georges Orwell & Structure of scientific revolutions (Garden if not raining - Near fountain if raining) || Tanguy - How to deal with estimates, how to split tasks into subtasks ? 
+|-
+| #5 - 16h30 - 17h30 || Christian + Clément + Benoit - HELP ! / How to teach/coach testing, TDD, slicing, pair prog,  crafmanship, pair programming / WE HAVE COOKIES ! || Bastien - Automatic refactoring kata || Nelis - Kata on transformation priority premise || Andrei - Error handling in Kotlin || Thierry - Introduction to Theory of Constraints || Pascal - How ELM made my developer experience delightly fun || Pierre - Books I liked: Georges Orwell & Structure of scientific revolutions (Garden if not raining - Near fountain if raining) || Tanguy - How to deal with estimates, how to split tasks into subtasks ? 
+|-
+| 17h30 - 18h30 - Retro  || x || || x || x || x || x || x || x || x 
+|-
+| 18h30 - 20h - Slack time  || x || Arnaud - Quantic computers || x || Andrei - Kotlin tapas || Arthur - "Le banquet" / Board game (10 people MAX)  || Juke - Let's play overcooked || x || Jerome Avoustin / Guillaume G. -  Wine tasting - 19h15 Bar
+|-
+| 20h - 22h - Diner || x || ? - Running a meetup and building community  || x || x || x || x || x   
+|-
+| 22h onwards - Night session || x || x  || Romeu - K*T*S ! || ? - Board Games || ? - Team game (4 people MAX - french speaking) + Rémy - How to create and keep great team  || Bastien - Mob gaming || Christian - Whisky leaks  
+|-
 |}
+
+= Anytime talks =
+
+Let's lak about:
+* Everything is legacy, so what ? starting with TOF
+* CI/CD & trunk-based development coaching starting Thierry
+* The words we use when we talk, especially craftmanship starting Nicolas M.
