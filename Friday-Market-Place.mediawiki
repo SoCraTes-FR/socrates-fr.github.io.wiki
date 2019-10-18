@@ -1,13 +1,13 @@
 {|
 ! Timeslot !! Bastide 1 !! Bastide 2 !! Bastide Mob !! Library (across yard left) !! Cheminée (across yard right)  !! Marquis (right of yard) !! Somewhere else !! Somewhere else 
 |-
-| 10h30    || Arnaud - How to convince team in pair programming || Thierry -  Workshop on continuous delivery pipeline || TOF  - Meeting driven development || Bastien- Speedrun kata || Xavier - How to learn and deploy TDD || Benoit - Install Haskell on your computer || Tanguy - Introduction to Go || Romeu - Can open spaces be co-creation ?
+| #1 -10h30    || Arnaud - How to convince team in pair programming || Thierry -  Workshop on continuous delivery pipeline || TOF  - Meeting driven development || Bastien- Speedrun kata || Xavier - How to learn and deploy TDD || Benoit - Install Haskell on your computer || Tanguy - Introduction to Go || Romeu - Can open spaces be co-creation ?
 |-
-| 11h30    || Yann - How to organize a code review || Romeu - Mob facilitation of the open space || TOF - Smalltalk kata || Arthur - Show me some production Haskell || Johann - Split my monolith || Nicolas S - Discover and install Elixir and prepare for kata
+| #2 - 11h30    || Yann - How to organize a code review || Romeu - Mob facilitation of the open space || TOF - Smalltalk kata || Arthur - Show me some production Haskell || Johann - Split my monolith || Nicolas S - Discover and install Elixir and prepare for kata
 |-
 | 12h30 - 14h30 (lunch) || Nico S - Nix OS sharing || x ||  x || x || Nelson - Domain Driven Design || Benoit - Teaching programming languages || Jerome Avoustin - Power naps (Where ?) || Romeu - Katas ! (Restaurant)
 |-
-| 14h30 - 15h30 || Jerome Avoustin - Test Driven Development vs Type Driven Development || Nelis - Design a team ||  Nicolas M - Tests that exercise code by running .. the compiler ! || Geoffrey - Aggregate refactoring || Rob - KOBOLO enoeavour / One page RPG ! || Alex V. - Software skills timeline || Rémy - Independant release - Decoupled architecture 
+| #3 - 14h30 - 15h30 || Jerome Avoustin - Test Driven Development vs Type Driven Development || Nelis - Design a team ||  Nicolas M - Tests that exercise code by running .. the compiler ! || Geoffrey - Aggregate refactoring || Rob - KOBOLO enoeavour / One page RPG ! || Alex V. - Software skills timeline || Rémy - Independant release - Decoupled architecture 
 |-
-| 15h30 - 16h30 || 
+| #4 - 15h30 - 16h30 || Xavier A. - Digital sobriety || Romeu - Evolvin open space || Benoit - Declarative programing with Prolog in one kata || Andrei - Error handling in Kotlin || Thierry - Introduction to Theory of Constraints || Pascal - How ELM made my developer experience delightly fun || Pierre - Books I liked: Georges Orwell & Structure of scientific revolutions (Garden if not raining - Near fountain if raining) || Tanguy - How to deal with estimates, how to split tasks into subtasks ? 
 |}
