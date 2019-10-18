@@ -1,0 +1,7 @@
+= Great things =
+Add some stuff here:
+* 
+
+= Not so great things =
+Add some stuff here:
+* wifi coverage is low, making session plan sharing difficult to access, consider another way ?
