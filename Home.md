@@ -5,6 +5,7 @@
 
 * [[Contacts]]: for any problems during your stay or if you need help
 * [[Participants]]: introduce yourself
+* [[Feedback]]: Give feedback for running edition (continuous improvement)
 
 ## Travel
 * [[Schedule: Times and Dates]]
