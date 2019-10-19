@@ -12,3 +12,14 @@ Session 5      | 16h - 17h   | RPG web game (MtG) - Tanguy            | (no sess
 Session 6      | 17h - 18h   |                                        | Learning's pedagogy - Rémy & Houssam                        | Unmaintainable code that passes Sonar checks - Nicolas M. | Meta open-space ideas / Blog post co-creation - Romeu        | Contribute to an open-source app / Code - Adrien          | Practicing elm - Pascal                             | (no session planned)             | (no session planned)
 Retro          | 18h - 18h30 | Retro                
 Slack time     | 18h30 - 20h | (no session planned)                   | Lightning talks - Niklaas                                   | Mob gaming - Arthur                                       | Factorio / TOC / Video gaming - Chris                        | OCaml discovery - NSA                                     | Take decisions as a group - Jhalil & Vincent        | Wine tasting (19h15) - Jerome    | Error-driven development brainstorm - ToF 
+Dinner         | 20h - 22h   | (no session planned)                   | Let's define lazy developer - Nicolas                       | (no session planned)                                      | (no session planned)                                         | (no session planned)                                      | (no session planned)                                | (no session planned)             | Teach TDD to people - Romeu - Lunch
+Night sessions | 22h - ?     | (no session planned)                   | (no session planned)                                        | (no session planned)                                      | Overcooked 2 - Juke                                          | (no session planned)                                      | (no session planned)                                | Whiskey strikes back - Christian | Board games & RPG - Arthuer - Lobby
+
+# Anytime/Anywhere talks #
+
+Let's lak about:
+* Everything is legacy, so what ? starting with TOF
+* CI/CD & trunk-based development coaching starting Thierry
+* The words we use when we talk, especially craftmanship starting Nicolas M.
+* Share governance with Rémy
+* Open-source maintenance with Adrien J
