@@ -7,7 +7,7 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 
 # Attendees
 *	[Clément Poissonnier](https://twitter.com/cpoissonnier) - From Lille / France
-* 	Nelis Boucké
+* 	[Nelis Boucké](https://twitter.com/nelisboucke) - From Mechelen, Belgium
 *	[Thierry de Pauw](https://twitter.com/tdpauw) - From Ghent, Belgium
 *	Stephan Gernand
 *	[Pascal Le Merrer](https://twitter.com/pascallemerrer)
