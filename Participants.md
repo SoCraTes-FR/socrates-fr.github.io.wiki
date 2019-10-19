@@ -27,7 +27,7 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 *	Laurent Dutrillaux
 *	Nicolas Moreau
 *	Xavier Nopre
-*	Geoffrey Dudragne
+*	[Geoffrey Dudragne](https://twitter.com/gdudragne)
 *	Daniel Bolívar
 *	Nicolas Savois
 *	Tobias Mende
