@@ -25,7 +25,7 @@ The list is available here https://drive.google.com/drive/folders/1Rt_dpnhtYu2Vb
 *	John Fletcher
 *	Christoph Neuroth
 *	Laurent Dutrillaux
-*	Nicolas Moreau
+*	[Nicolas Moreau](https://twitter.com/BalfolkCoder) - From Paris, France
 *	Xavier Nopre
 *	[Geoffrey Dudragne](https://twitter.com/gdudragne)
 *	Daniel Bolívar
