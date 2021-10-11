@@ -1,4 +1,4 @@
-## Thursday October 17th
+## Thursday
 
 | Time  | Activity                      |
 |-------|-------------------------------|
@@ -6,7 +6,7 @@
 | 18:00 | Opening Circle                |
 | 19:30 | Dinner                        |
 
-## Friday October 18th & Saturday October 19th
+## Friday & Saturday 
 
 | Time  | Activity    |
 |-------|-------------|
@@ -17,7 +17,7 @@
 | 16:00 | Sessions    |
 | 19:00 | Dinner      |
 
-## Sunday October 20th
+## Sunday
 
 | Time  | Activity              |
 |-------|-----------------------|
