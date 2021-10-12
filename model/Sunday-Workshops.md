@@ -1,11 +1,2 @@
-Copy this template to add your own workshop proposal:
-
-```md
-## Title
-
-Short intro text: what is this about
-
-Host: [Your Name](https://twitter.com/yourname)
-Min. participants:
-Max. participants:
-```
+What ? | Timeslot | Bastide 1 | Bastide 2 | Bastide Mob | Bibliothèque (across yard left) | Cheminée (across yard right) | Marquis (right of yard)| Somewhere else | Somewhere else | Train
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
