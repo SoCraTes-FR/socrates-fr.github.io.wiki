@@ -1,8 +1,8 @@
 ```
-Château de Rochegude
-Place du Colombier
-26790 Rochegude
-Tel : +33 (0)4 75 97 21 10
+Château de Massillan
+730 Chemin de Massillan
+84100 Uchaux
+Tel : +33 (0)4 90 40 64 51
 ```
 
 ## Taxi Booking Departure from Orange
@@ -21,5 +21,4 @@ The journey costs around 35€ per taxi to share between passengers.
 
 | Name                                                            | Traveling by          | Time of arrival | Comments                         |
 |-----------------------------------------------------------------|-----------------------|-----------------|----------------------------------|
-| Houssam Fakih [@houssamfakih](https://twitter.com/houssamfakih) | TGV Paris-Orange/taxi | 11:00 Thursday  | Arrival Time at Orange then Taxi |
-| ...                                                             |                       |                 |                                  |
+|                                                              |                       |                 |                                  |
