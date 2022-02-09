@@ -1,6 +1,8 @@
 # Facilitator
 
-* to be announced
+* [Rachel Davies](https://twitter.com/rachelcdavies)
 
 # Attendees
-* to be announced 
+* [Houssam Fakih](http://twitter.com/houssamfakih)
+
+Add your twitter and introduce yourself :)
