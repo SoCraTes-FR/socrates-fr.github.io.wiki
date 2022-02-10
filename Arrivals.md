@@ -13,7 +13,7 @@ The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 |         11h00              | Houssam Fakih       |             |             |             |
+| Taxi_1 |         11h00              | Houssam Fakih       | Mickael Metesreau             |             |             |
 | ??? |         Flexible - arrival 10:30, 12:26, 13:30,14:25 or  15:30           | Juke (@singsalad)   |             |             |             |
 | ...    |                            |             |             |             |             |
 
