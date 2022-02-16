@@ -9,5 +9,5 @@
 * [Rémy Sanlaville](https://twitter.com/sanlaville)
 * [Laurent Archimède](https://twitter.com/laarchy)
 * [Florent Pellet](https://twitter.com/florentpellet)
-* [Mikaël Létang](https://twitter.com/mikael_letang)
+* [Mikaël Létang](https://twitter.com/mikael_letang)  
 Add your twitter and introduce yourself :)
