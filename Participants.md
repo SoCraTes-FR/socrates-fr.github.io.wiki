@@ -3,11 +3,12 @@
 * [Rachel Davies](https://twitter.com/rachelcdavies)
 
 # Attendees
-* [Houssam Fakih](http://twitter.com/houssamfakih)
-* [Rainer Standke](https://twitter.com/matschmann)
-* [Jonathan Laurent](https://twitter.com/Johjo07)
-* [Rémy Sanlaville](https://twitter.com/sanlaville)
-* [Laurent Archimède](https://twitter.com/laarchy)
+* [Alexandre Cuva](http://twitter.com/cuvaalex)
 * [Florent Pellet](https://twitter.com/florentpellet)
+* [Houssam Fakih](http://twitter.com/houssamfakih)
+* [Jonathan Laurent](https://twitter.com/Johjo07)
+* [Laurent Archimède](https://twitter.com/laarchy)
 * [Mikaël Létang](https://twitter.com/mikael_letang)  
+* [Rainer Standke](https://twitter.com/matschmann)
+* [Rémy Sanlaville](https://twitter.com/sanlaville)
 Add your twitter and introduce yourself :)
