@@ -24,3 +24,4 @@ The journey costs around 35€ per taxi to share between passengers.
 |       Houssam Fakih         |         Train              |       10h58          |                                  |
 |       Rainer Standke         |         Train              |       15:30          |                                  |
 |Juke (@singsalad) | Train |  15:30  |                                  |
+| Mathilde Salthun-Lassalle | Train | 15h30 | |
