@@ -14,7 +14,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |         11h00              | Houssam Fakih   | Mickael Metesreau |             |             |
-| Taxi_2 |     15h30                  | Rainer Standke  | Juke                  |             |             |
+| Taxi_2 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |             |
 
 
 ## Arrival Time
@@ -24,4 +24,4 @@ The journey costs around 35€ per taxi to share between passengers.
 |       Houssam Fakih         |         Train              |       10h58          |                                  |
 |       Rainer Standke         |         Train              |       15:30          |                                  |
 |Juke (@singsalad) | Train |  15:30  |                                  |
-| Mathilde Salthun-Lassalle | Train | 15h30 | |
+| Mathilde Salthun-Lassalle | Train | 15:30 | |
