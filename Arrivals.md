@@ -15,6 +15,8 @@ The journey costs around 35€ per taxi to share between passengers.
 |--------|----------------------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |         11h00              | Houssam Fakih   | Mickael Metesreau |             |             |
 | Taxi_2 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |             |
+| Taxi_3 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |              |
+| Taxi_4 |     16h30                  | Alexandre Jeambrun   |   Gautier Vanneste   |          |          |
 
 
 ## Arrival Time
@@ -25,3 +27,8 @@ The journey costs around 35€ per taxi to share between passengers.
 |       Rainer Standke         |         Train              |       15:30          |                                  |
 |Juke (@singsalad) | Train |  15:30  |                                  |
 | Mathilde Salthun-Lassalle | Train | 15:30 | |
+|  Arthur Lambert-Bourjac | Train | 14:30 |        |
+|  Simon Renoult | Train | 14:30 |        |
+|  Victor Enaud | Train | 14:30 |        |
+|  Alexandre Jeambrun | Train | 14:30 |        |
+|  Gautier Vanneste | Train | 14:30 |        |
