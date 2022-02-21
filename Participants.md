@@ -12,5 +12,6 @@
 * [Mikaël Létang](https://twitter.com/mikael_letang)  
 * [Rainer Standke](https://twitter.com/matschmann)
 * [Rémy Sanlaville](https://twitter.com/sanlaville)
+* [Cédric Rup](https://twitter.com/CedricRup)
 
 Add your twitter and introduce yourself :)
