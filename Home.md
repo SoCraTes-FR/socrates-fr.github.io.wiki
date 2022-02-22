@@ -12,7 +12,7 @@
 * [[Arrivals]]: share a taxi or car on your way to the venue
 * [[Departures]]: share a taxi or car on your way back from the conference.
 * [[CarSharing]]: if you're going by car and have some seats available.
-* [[RoomSharing]]: make sure you have a roommate if you're in a twin room
+* [[RoomSharing]]: make sure you have a roommate if you're in a twin or triple room
 
 ## Activities
 
