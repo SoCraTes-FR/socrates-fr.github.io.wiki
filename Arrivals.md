@@ -33,3 +33,4 @@ The journey costs around 35€ per taxi to share between passengers.
 |  Alexandre Jeambrun | Train | 14:30 |        |
 |  Gautier Vanneste | Train | 14:30 |        |
 | Cédric Rup | Train | 15:30||
+| Patrick GIRY | Train | 15:30||
