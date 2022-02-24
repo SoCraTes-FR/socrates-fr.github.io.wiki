@@ -11,12 +11,12 @@ If you want to book your taxi, please add your name in the form below.
 By adding your name you are engaged to wait the taxi drivers showing "SoCraTes" poster and waiting you at "Orange" station.
 The journey costs around 35€ per taxi to share between passengers.
 
-|   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
-|--------|----------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 |         11h00              | Houssam Fakih   | Mickael Metesreau |             |             |
-| Taxi_2 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |   Cédric Rup          |
-| Taxi_3 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |              |
-| Taxi_4 |     16h30                  | Alexandre Jeambrun   |   Gautier Vanneste   |          |          |
+|   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 | Passenger 5 |
+|--------|----------------------------|-------------|-------------|-------------|-------------|-------------|
+| Taxi_1 |         11h00              | Houssam Fakih   | Mickael Metesreau |             |             | |
+| Taxi_2 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |   Cédric Rup          | Patrick GIRY |
+| Taxi_3 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |              | |
+| Taxi_4 |     16h30                  | Alexandre Jeambrun   |   Gautier Vanneste   |          |          ||
 
 
 ## Arrival Time
