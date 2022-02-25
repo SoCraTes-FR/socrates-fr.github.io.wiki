@@ -3,7 +3,7 @@
 * [Rachel Davies](https://twitter.com/rachelcdavies)
 
 # Attendees
-* [Alexandre Cuva](http://twitter.com/cuvaalex)
+* [Alexandre Cuva](http://twitter.com/cuvaalex): Agile Technical Coach, Software Craft, co-founder of Software Craft Romandie (Switzerland), I help organizations adopt modern software practices in their teams. Member of the technical trainers at Alcor.Academy 
 * [Florent Pellet](https://twitter.com/florentpellet)
 * [Houssam Fakih](http://twitter.com/houssamfakih)
 * [Jonathan Laurent](https://twitter.com/Johjo07)
