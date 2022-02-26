@@ -13,5 +13,6 @@
 * [Rainer Standke](https://twitter.com/matschmann)
 * [Rémy Sanlaville](https://twitter.com/sanlaville)
 * [Cédric Rup](https://twitter.com/CedricRup)
+* [Emmanuel Conrardy](https://twitter.com/manu_the_chene): Developer & Podcaster : ) 
 
 Add your twitter and introduce yourself :)
