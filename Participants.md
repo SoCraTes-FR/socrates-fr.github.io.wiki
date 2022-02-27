@@ -14,6 +14,6 @@
 * [Rémy Sanlaville](https://twitter.com/sanlaville)
 * [Cédric Rup](https://twitter.com/CedricRup)
 * [Emmanuel Conrardy](https://twitter.com/manu_the_chene): Developer & Podcaster : ) 
-* [Marco Emrich] https://twitter.com/marcoemrich
+* [Marco Emrich](https://twitter.com/marcoemrich)
 
 Add your twitter and introduce yourself :)
