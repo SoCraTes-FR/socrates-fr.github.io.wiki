@@ -27,6 +27,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |       Rainer Standke         |         Train              |       15:30          |                                  |
 |Juke (@singsalad) | Train |  15:30  |                                  |
 | Mathilde Salthun-Lassalle | Train | 15:30 | |
+| Maxime GELLE | Train | 15:30 | |
 |  Arthur Lambert-Bourjac | Train | 14:30 |        |
 |  Simon Renoult | Train | 14:30 |        |
 |  Victor Enaud | Train | 14:30 |        |
