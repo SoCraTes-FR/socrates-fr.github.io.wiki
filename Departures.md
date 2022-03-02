@@ -5,3 +5,18 @@
 | Maxime GELLE | Train | 14:36 from Orange | would love to share a taxi |
 | Mathilde Salthun-Lassalle| train|  (of my train) 17:57 Orange | ok for sharing a taxi  |
 | Patrick GIRY| train|  (of my train) 17:57 Orange | ok for sharing a taxi  |
+| Arthur Lambert-Bourjac | Train | 14:30   | there's room in the taxi |
+| Simon Renoult | Train | 14:30   |  |
+| Victor Enaud | Train | 14:30   |  |
+| Alexandre Jeambrun | Train | 14:30   |  |
+| Gautier Vanneste | Train | 14:30   |  |
+
+## Taxi Booking Departure from the Château
+
+If you want to book your taxi, please add your name in the form below.
+The journey costs around 35€ per taxi to share between passengers.
+
+|   Taxi | Departure Time from the Château | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
+|--------|----------------------------|-------------|-------------|-------------|-------------|
+| Taxi_1 |     13h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |
+| Taxi_2 |     13h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |
