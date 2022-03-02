@@ -5,11 +5,11 @@
 | Maxime GELLE | Train | 14:36 from Orange | would love to share a taxi |
 | Mathilde Salthun-Lassalle| train|  (of my train) 17:57 Orange | ok for sharing a taxi  |
 | Patrick GIRY| train|  (of my train) 17:57 Orange | ok for sharing a taxi  |
-| Arthur Lambert-Bourjac | Train | 14:30   | there's room in the taxi |
-| Simon Renoult | Train | 14:30   |  |
-| Victor Enaud | Train | 14:30   |  |
-| Alexandre Jeambrun | Train | 14:30   |  |
-| Gautier Vanneste | Train | 14:30   |  |
+| Arthur Lambert-Bourjac | Train | 14:36 Orange   | there's room in the taxi |
+| Simon Renoult | Train | 14:36 Orange   |  |
+| Victor Enaud | Train | 14:36 Orange   |  |
+| Alexandre Jeambrun | Train | 14:36 Orange  |  |
+| Gautier Vanneste | Train | 14:36 Orange  |  |
 
 ## Taxi Booking Departure from the Château
 
