@@ -15,5 +15,6 @@
 * [Cédric Rup](https://twitter.com/CedricRup)
 * [Emmanuel Conrardy](https://twitter.com/manu_the_chene): Developer & Podcaster : ) 
 * [Marco Emrich](https://twitter.com/marcoemrich)
+* [Adrien Joly](https://twitter.com/adrienjoly): Software crafter, mostly using Node.js and TypeScript, consulting for startup companies. Also loves playing drums, VR and cats. 🐈
 
 Add your twitter and introduce yourself :)
