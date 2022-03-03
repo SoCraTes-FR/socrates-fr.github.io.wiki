@@ -16,5 +16,6 @@
 * [Emmanuel Conrardy](https://twitter.com/manu_the_chene): Developer & Podcaster : ) 
 * [Marco Emrich](https://twitter.com/marcoemrich)
 * [Adrien Joly](https://twitter.com/adrienjoly): Software crafter based in Paris, mostly using Node.js and TypeScript, consulting for startup companies. Also loves playing drums, VR and cats. 🐈
+* [Benoît Chiquet](https://twitter.com/BenoitChiquet)
 
 Add your twitter and introduce yourself :)
