@@ -14,6 +14,7 @@
 | Gautier Vanneste | Train | 14:36 Orange  |  |
 | Andrés Brand| Train | 14:36 Orange  |  |
 | Emmanuel Coquelin | Train | 14:36 Orange  |  |
+| Fabien Giannesini | Train | 15:34 Orange  | ok for sharing a taxi |
 
 ## Taxi Booking Departure from the Château
 
