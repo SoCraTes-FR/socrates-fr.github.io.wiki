@@ -16,8 +16,9 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_1 |         11h00              | Houssam Fakih   | Mickael Metesreau |  Benoit Chiquet |             | |
 | Taxi_2 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |   Cédric Rup          | Patrick GIRY |
 | Taxi_3 | 15h30 | Maxime GELLE | Adrien JOLY | | | |
-| Taxi_4 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |    |
-| Taxi_5 |     16h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |    |
+| Taxi_4 | 15h30 | Emmanuel Coquelin | Andrés Brand | | | |
+| Taxi_5 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |    |
+| Taxi_6 |     16h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |    |
 
 
 ## Arrival Time
@@ -39,3 +40,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | Patrick GIRY | Train | 15:30||
 |Marco Emrich (@marcoemrich) | Train |  15:30  |                                  |
 |Adrien Joly (@adrienjoly) | Train |  15:30  |                                  |
+|Andrés Brand | Train |  15:30  |                                  |
+|Emmanuel Coquelin | Train |  15:30  |                                  |
