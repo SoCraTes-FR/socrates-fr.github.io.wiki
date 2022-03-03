@@ -42,3 +42,4 @@ The journey costs around 35€ per taxi to share between passengers.
 |Adrien Joly (@adrienjoly) | Train |  15:30  |                                  |
 |Andrés Brand | Train |  15:30  |                                  |
 |Emmanuel Coquelin | Train |  15:30  |                                  |
+|Fabien Giannesini | Train |  15:30  |                                  |
