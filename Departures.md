@@ -28,3 +28,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_3 |     13h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |
 | Taxi_4 |     13h30                  | Emmanuel Coquelin  |   Andrés Brand |   |  |
 | Taxi_5 |     17h00                  | Adrien JOLY  |  | | |
+| Taxi_6 |     14h30                  | Fabien Giannesini |  | | |
