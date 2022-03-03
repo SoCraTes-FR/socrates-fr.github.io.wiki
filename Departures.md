@@ -19,6 +19,6 @@ The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from the Château | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 |     12h30                  | Benoit Chiquet |  |  |     |
+| Taxi_1 |     12h00                  | Benoit Chiquet |  |  |     |
 | Taxi_2 |     13h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |
 | Taxi_3 |     13h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |
