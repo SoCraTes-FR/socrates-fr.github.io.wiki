@@ -14,6 +14,7 @@
 | Gautier Vanneste | Train | 14:36 Orange  |  |
 | Andrés Brand| Train | 14:36 Orange  |  |
 | Emmanuel Coquelin | Train | 14:36 Orange  |  |
+| Florent Pellet | Train | 14:26 Orange  | ok for sharing a taxi |
 | Fabien Giannesini | Train | 15:34 Orange  | ok for sharing a taxi |
 
 ## Taxi Booking Departure from the Château
@@ -26,6 +27,6 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_1 |     12h00                  | Benoit Chiquet |  |  |     |
 | Taxi_2 |     13h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |
 | Taxi_3 |     13h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |
-| Taxi_4 |     13h30                  | Emmanuel Coquelin  |   Andrés Brand |   |  |
+| Taxi_4 |     13h30                  | Emmanuel Coquelin  |   Andrés Brand |  |  |
 | Taxi_5 |     17h00                  | Adrien JOLY  |  | | |
 | Taxi_6 |     14h30                  | Fabien Giannesini |  | | |
