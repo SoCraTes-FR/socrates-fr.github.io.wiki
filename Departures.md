@@ -3,6 +3,8 @@
 |    Juke                                           |     Train    |  16:31                               |   would love to share a taxi           
 | Cédric Rup                                        |     Train    |  12:51                               |   would love to share a taxi too ;o)
 | benoit Chiquet                                    |     Train    |  12:51                               |   would love to share a taxi
+| Michel Grootjans                                    |     Train    |  12:51                               |   would love to share a taxi
+| Thierry de Pauw                                    |     Train    |  12:51                               |   would love to share a taxi
 | Maxime GELLE | Train | 14:36 from Orange | would love to share a taxi |
 | Mathilde Salthun-Lassalle| train|  (of my train) 17:57 Orange | ok for sharing a taxi  |
 | Patrick GIRY| train|  (of my train) 17:57 Orange | ok for sharing a taxi  |
@@ -25,7 +27,7 @@ The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from the Château | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 |     12h00                  | Benoit Chiquet | Ubald de Bellabre |  |     |
+| Taxi_1 |     12h00                  | Benoit Chiquet | Ubald de Bellabre | Michel Grootjans  | Thierry de Pauw    |
 | Taxi_2 |     13h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |
 | Taxi_3 |     13h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |
 | Taxi_4 |     13h30                  | Emmanuel Coquelin  |   Andrés Brand |  |  |
