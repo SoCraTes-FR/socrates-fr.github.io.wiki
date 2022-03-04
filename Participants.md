@@ -17,5 +17,7 @@
 * [Marco Emrich](https://twitter.com/marcoemrich)
 * [Adrien Joly](https://twitter.com/adrienjoly): Software crafter based in Paris, mostly using Node.js and TypeScript, consulting for startup companies. Also loves playing drums, VR and cats. 🐈
 * [Benoît Chiquet](https://twitter.com/BenoitChiquet)
+* [Michel Grootjans](https://twitter.com/michelgrootjans)
+* [Thierry de Pauw](https://twitter.com/tdpauw): IT Engineer at [PaxFamilia](https://paxfamilia.com), founder of [ThinkingLabs](https://thinkinglabs.io), helping orgs adopting CI and CD, but mostly CI 🙄
 
 Add your twitter and introduce yourself :)
