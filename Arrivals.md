@@ -19,7 +19,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_4 | 15h30 | Emmanuel Coquelin | Andrés Brand | | | |
 | Taxi_5 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |    |
 | Taxi_6 |     16h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |    |
-
+| Taxi_7 |   18h30                    | Sofiane Ouarab  | Marvin Gilly
 
 ## Arrival Time
 
@@ -43,3 +43,5 @@ The journey costs around 35€ per taxi to share between passengers.
 |Andrés Brand | Train |  15:30  |                                  |
 |Emmanuel Coquelin | Train |  15:30  |                                  |
 |Fabien Giannesini | Train |  15:30  |                                  |
+|Sofiane Ouarab | Train | 18:30 |                 |
+|Marvin Gilly | Train | 18:30 |     |
