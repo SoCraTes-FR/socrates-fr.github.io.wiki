@@ -14,7 +14,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 | Passenger 5 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |         11h00              | Houssam Fakih   | Mickael Metesreau |  Benoit Chiquet |             | |
-| Taxi 2 | 14:34 | Michel Grootjans | Thierry de Pauw | | | |
+| Taxi 2 | 14:34 | Michel Grootjans | Thierry de Pauw | Vivien Mille | | |
 | Taxi_3 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |   Cédric Rup          | Patrick GIRY |
 | Taxi_4 | 15h30 | Maxime GELLE | Adrien JOLY | Fabien Giannesini | Ubald de Bellabre | |
 | Taxi_5 | 15h30 | Emmanuel Coquelin | Andrés Brand | Florent Pellet | Romain Berthon | |
@@ -39,6 +39,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |  Victor Enaud | Train | 14:30 |        |
 |  Alexandre Jeambrun | Train | 14:30 |        |
 |  Gautier Vanneste | Train | 14:30 |        |
+|  Vivien Mille | Train | 14:30 |        |
 | Cédric Rup | Train | 15:30||
 | Patrick GIRY | Train | 15:30||
 |Marco Emrich (@marcoemrich) | Train |  15:30  |                                  |
