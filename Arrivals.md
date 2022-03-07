@@ -16,7 +16,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_1 |         11h00              | Houssam Fakih   | Mickael Metesreau |  Benoit Chiquet |             | |
 | Taxi 2 | 14:34 | Michel Grootjans | Thierry de Pauw | Vivien Mille | | |
 | Taxi_3 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |   Cédric Rup          | Patrick GIRY |
-| Taxi_4 | 15h30 | Maxime GELLE | Adrien JOLY | Fabien Giannesini | Ubald de Bellabre | |
+| Taxi_4 | 15h30 | Maxime GELLE | Adrien JOLY | Fabien Giannesini | Ubald de Bellabre | [Tanguy ⧓ Herrmann](https://github.com/dolanor) |
 | Taxi_5 | 15h30 | Emmanuel Coquelin | Andrés Brand | Florent Pellet | Romain Berthon | |
 | Taxi_6 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud |     |    |
 | Taxi_7 |     16h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |    |
@@ -45,6 +45,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |Marco Emrich (@marcoemrich) | Train |  15:30  |                                  |
 |Adrien Joly (@adrienjoly) | Train |  15:30  |                                  |
 |Andrés Brand | Train |  15:30  |                                  |
+| [Tanguy ⧓ Herrmann](https://github.com) | Train |  15:30  |                                  |/dolanor) 
 |Emmanuel Coquelin | Train |  15:30  |                                  |
 |Fabien Giannesini | Train |  15:30  |                                  |
 |Florent Pellet | Train |  15:33  |                                  |
