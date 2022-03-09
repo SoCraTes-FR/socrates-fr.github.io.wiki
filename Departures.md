@@ -32,5 +32,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_2 |     13h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud | Vivien Mille    |
 | Taxi_3 |     13h30                  | Alexandre Jeambrun   |   Gautier Vanneste |   |  |
 | Taxi_4 |     13h30                  | Emmanuel Coquelin  |   Andrés Brand |  |  |
-| Taxi_5 |     17h00                  | Adrien JOLY  |  | | |
+| Taxi_5 |     17h00                  | Adrien JOLY  | Mathilde Salthun-Lassalle | | |
 | Taxi_6 |     14h30                  | Fabien Giannesini |  | | |
