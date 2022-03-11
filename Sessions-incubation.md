@@ -13,4 +13,13 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
 
 
+### The Myth of Commoditised Excellence
+
+*Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)*
+
+This session would be a discussion around the belief some organisations have you can buy excellence. What are your thoughts? Is this true or false?
+
+**Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
+
+
 ---
