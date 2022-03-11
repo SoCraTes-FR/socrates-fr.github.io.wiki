@@ -18,8 +18,9 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_3 |     15h30                  | Rainer Standke  | Juke                  |     Mathilde Salthun-Lassalle        |   Cédric Rup          | Patrick GIRY |
 | Taxi_4 | 15h30 | Maxime GELLE | Adrien JOLY | Fabien Giannesini | Ubald de Bellabre | [Tanguy ⧓ Herrmann](https://github.com/dolanor) |
 | Taxi_5 | 15h30 | Emmanuel Coquelin | Andrés Brand | Florent Pellet | Romain Berthon | |
-| Taxi_6 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud | Alexandre Jeambrun | Gautier Vanneste |
-| Taxi_7 |   18h30                    | Sofiane Ouarab  | Marvin Gilly
+| Taxi_6 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud | | |
+| Taxi_7 |     16h30                  | Adrien Saunier | Alexandre Jeambrun | Gautier Vanneste | | |
+| Taxi_8 |   18h30                    | Sofiane Ouarab  | Marvin Gilly
 
 ## Arrival Time
 
@@ -38,6 +39,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |  Victor Enaud | Train | 14:30 |        |
 |  Alexandre Jeambrun | Train | 14:30 |        |
 |  Gautier Vanneste | Train | 14:30 |        |
+|  Adrien Saunier | Train | 14:30 |        |
 |  Vivien Mille | Train | 14:34 |        |
 | Cédric Rup | Train | 15:30||
 | Patrick GIRY | Train | 15:30||
