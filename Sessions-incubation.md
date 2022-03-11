@@ -21,5 +21,14 @@ This session would be a discussion around the belief some organisations have you
 
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
 
+### Testing IT Infrastructure
+
+*Hosted by [Thierry de Pauw](https://twitter.com/tdpauw)*
+
+Should you include testing of IT Infrastructure in your testing scope? If yes, what techniques do you use?
+This can be cloud infrastructure or on-premise.
+I have some ideas for some parts of the infra, but have a hard time with other parts.
+
+**Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
 
 ---
