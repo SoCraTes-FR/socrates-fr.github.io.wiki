@@ -22,6 +22,6 @@
 | Time  | Activity              |
 |-------|-----------------------|
 | 07:00 | Breakfast             |
-| 09:00 | Workshops             |
+| 10:00 | Workshops             |
 | 16:00 | End of the conference |
 
