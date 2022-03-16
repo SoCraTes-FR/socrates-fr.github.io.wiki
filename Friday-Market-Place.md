@@ -6,4 +6,4 @@ What ?         | Timeslot    | Bastide 1                                        
 
 # Anytime/Anywhere talks #
 
-Let's lak about:
+Let's talk about:
