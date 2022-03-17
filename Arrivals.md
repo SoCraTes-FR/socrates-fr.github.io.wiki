@@ -21,7 +21,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_6 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud | | |
 | Taxi_7 |     16h30                  | Adrien Saunier | Alexandre Jeambrun | Gautier Vanneste | | |
 | Taxi_7 |     17h30                  | Rachel Davies | | | | |
-| Taxi_8 |   18h30                    | Sofiane Ouarab  | Marvin Gilly | Clément Bouillier
+| Taxi_8 |   18h30                    | Sofiane Ouarab  | Marvin Gilly | Clément Bouillier | Moustapha Kaber
 | ?      |  19h33                     | [Tanguy ⧓ Herrmann](https://github.com/dolanor) |  |  |  |  |
 ## Arrival Time
 
