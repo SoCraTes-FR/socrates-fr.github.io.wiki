@@ -52,7 +52,8 @@ The journey costs around 35€ per taxi to share between passengers.
 |Florent Pellet | Train |  15:33  |                                  |
 |Sofiane Ouarab | Train | 18:30 |                 |
 |Marvin Gilly | Train | 18:30 |     |
-|Clément Bouillier | Train | 18:30 |     |
+|Clément Bouillier | Train | 18:30 |   
+|Moustapha Kaber | Train | 18:30 |  |
 |Ubald de Bellabre | Train | 15:30 |     |
 |Romain Berthon | Train |  15:33  |                                  |
 | [Tanguy ⧓ Herrmann](https://github.com/dolanor) | Train |  19:33  |                                  |
