@@ -21,7 +21,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_6 |     16h30                  | Arthur Lambert-Bourjac | Simon Renoult | Victor Enaud | | |
 | Taxi_7 |     16h30                  | Adrien Saunier | Alexandre Jeambrun | Gautier Vanneste | | |
 | Taxi_7 |     17h30                  | Rachel Davies | | | | |
-| Taxi_8 |   18h30                    | Sofiane Ouarab  | Marvin Gilly
+| Taxi_8 |   18h30                    | Sofiane Ouarab  | Marvin Gilly | Clément Bouillier
 
 ## Arrival Time
 
@@ -53,5 +53,6 @@ The journey costs around 35€ per taxi to share between passengers.
 |Florent Pellet | Train |  15:33  |                                  |
 |Sofiane Ouarab | Train | 18:30 |                 |
 |Marvin Gilly | Train | 18:30 |     |
+|Clément Bouillier | Train | 18:30 |     |
 |Ubald de Bellabre | Train | 15:30 |     |
 |Romain Berthon | Train |  15:33  |                                  |
