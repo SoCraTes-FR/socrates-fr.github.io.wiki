@@ -55,5 +55,4 @@ The journey costs around 35€ per taxi to share between passengers.
 |Clément Bouillier | Train | 18:30 |     |
 |Ubald de Bellabre | Train | 15:30 |     |
 |Romain Berthon | Train |  15:33  |                                  |
-
-| [Tanguy ⧓ Herrmann](https://github.com/dolanor) | Train |  19:33  |                                  | 
+| [Tanguy ⧓ Herrmann](https://github.com/dolanor) | Train |  19:33  |                                  |
