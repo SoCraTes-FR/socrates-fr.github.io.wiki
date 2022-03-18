@@ -1,4 +1,4 @@
-* [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
+* [Slack channel #socrates_FR](http://slack.softwarecrafters.org/)
 * Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hashtag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
 
 ## People
