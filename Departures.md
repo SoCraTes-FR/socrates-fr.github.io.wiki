@@ -21,6 +21,7 @@
 | Vivien Mille | Train | 14:26 Orange  | ok for sharing a taxi |
 | Fabien Giannesini | Train | 12:51 Orange  | ok for sharing a taxi |
 | Ubald de Bellabre | Train | 12:51 Orange  | ok for sharing a taxi |
+| Ghassen ASKRI | Train | 12:51 Orange  | ok for sharing a taxi |
 | Rainer Standke | Train | 12:51 Orange  | ok for sharing a taxi |
 | Clément Bouillier | Train | 12:28 Orange  | ok for sharing a taxi |
 
