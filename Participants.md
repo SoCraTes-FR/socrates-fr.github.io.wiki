@@ -19,5 +19,6 @@
 * [Benoît Chiquet](https://twitter.com/BenoitChiquet)
 * [Michel Grootjans](https://twitter.com/michelgrootjans)
 * [Thierry de Pauw](https://twitter.com/tdpauw): IT Engineer at [PaxFamilia](https://paxfamilia.com), founder of [ThinkingLabs](https://thinkinglabs.io), helping orgs adopting CI and CD, but mostly CI 🙄
+* [Camille Baronnet](https://twitter.com/camillebaronnet)
 
 Add your twitter and introduce yourself :)
