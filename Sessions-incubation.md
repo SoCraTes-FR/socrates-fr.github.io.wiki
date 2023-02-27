@@ -12,4 +12,5 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
 
+
 ---
