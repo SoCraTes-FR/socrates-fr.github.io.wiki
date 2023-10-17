@@ -12,10 +12,10 @@ By adding your name you are engaged to wait the taxi drivers showing "SoCraTes" 
 The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from Gare Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
-|--------|----------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 |    11h                     |       Houssam      |             |             |             |
-| Taxi_2 |    15h38                   | Patrick            |             |             |             |
-| ...    |                            |             |             |             |             |
+|--------|---------------------------------|-------------|-------------|-------------|-------------|
+| Taxi_1 |    11h                          | Houssam     |             |             |             |
+| Taxi_2 |    15h38                        | Patrick     | Elizabeth   |             |             |
+| ...    |                                 |             |             |             |             |
 
 
 ## Arrival Time
