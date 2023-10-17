@@ -12,6 +12,7 @@
 * [[Departures]]: share a taxi or car on your way back from the conference.
 * [[CarSharing]]: if you're going by car and have some seats available.
 * [[RoomSharing]]: make sure you have a roommate if you're in a twin room
+* [[Food Allergies]]
 
 ## Activities
 * [[Sessions incubation]]: come up with cool ideas for the conference
