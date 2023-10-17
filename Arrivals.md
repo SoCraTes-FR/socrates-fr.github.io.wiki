@@ -8,7 +8,7 @@ Tel : +33 (0)4 90 40 64 51
 ## Taxi Booking Departure from Orange
 
 If you want to book your taxi, please add your name in the form below.
-By adding your name you are engaged to wait the taxi drivers showing "SoCraTes" poster and waiting you at "Orange" station.
+By adding your name, you are committed to wait for the taxi drivers displaying a "SoCraTes" poster and waiting for you at "Orange" station.
 The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from Gare Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
