@@ -1,5 +1,5 @@
 * [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
-* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hashtag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
+* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hashtag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-insensitive
 
 ## People
 * [[Contacts]]: for any problems during your stay or if you need help
