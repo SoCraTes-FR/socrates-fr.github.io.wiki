@@ -4,6 +4,7 @@
 |---------------------------|---------------------------|
 | Silvio                    | Faical                    |
 | Vivien                    | Benjamin                  |
+| Arnaud                    |                           |
 
 
 | Room Member 1             | Room Member 2.           | Room Member 3            |
