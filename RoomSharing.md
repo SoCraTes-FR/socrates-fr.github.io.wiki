@@ -2,7 +2,8 @@
 
 | Room Member 1             | Room Member 2             |
 |---------------------------|---------------------------|
-| ...                       | ...                       |
+| Silvio                    | Faical                    |
+| Vivien                    | Benjamin                  |
 
 
 | Room Member 1             | Room Member 2.           | Room Member 3            |
