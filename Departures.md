@@ -1,5 +1,6 @@
 | Name       | Traveling by | Time of departure | Comments |
 |------------|--------------|-------------------|----------|
+| Michel     | Train        | 11h32             |          |
 | Nicolas    | Train        | 14h21             |          |
 | Tanguy     | Train        | 14h21             |          |
 | Arnaud     | Train        | 14h21             |          |
