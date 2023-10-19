@@ -15,7 +15,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |--------|---------------------------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |    11h                          | Houssam     |             |             |             |
 | Taxi_2 |    15h38                        | Patrick     | Elizabeth   |   Arnaud    |             |
-| Taxi_3 |    15h38                        | Nicolas     | Tanguy      |   Michel    |             |
+| Taxi_3 |    15h38                        | Nicolas     | Tanguy      |   Michel    | Nicolas Sav |
 | ...    |                                 |             |             |             |             |
 
 
@@ -28,4 +28,5 @@ The journey costs around 35€ per taxi to share between passengers.
 | Arnaud      | Train        | 15h38           |          |
 | Patrick     | Train        | 15h38           |          |
 | Elizabeth   | Train        | 15h38           |          |
+| Nicolas Sav | Train        | 15h38           |          |
 | Michel      | Train        | 15h30           |          |
