@@ -4,3 +4,4 @@
 | Nicolas    | Train        | 14h21             |          |
 | Tanguy     | Train        | 14h21             |          |
 | Arnaud     | Train        | 14h21             |          |
+| Nicolas Sav| Train        | 12h27             |          |
