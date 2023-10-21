@@ -31,3 +31,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | Nicolas Sav | Train        | 15h38           |          |
 | Michel      | Train        | 15h30           |          |
 | Faiçal Oud  | Train        | 15h34           |          |
+| Jalil       | Train        | 15h39           | TER n°886568 |
