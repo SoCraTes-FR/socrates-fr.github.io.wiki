@@ -14,7 +14,7 @@ The journey costs around 35€ per taxi to share between passengers.
 |   Taxi | Departure Time from Gare Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|---------------------------------|-------------|-------------|-------------|-------------|
 | Taxi_1 |    11h                          | Houssam     |             |             |             |
-| Taxi_2 |    15h38                        | Patrick     | Elizabeth   |   Arnaud    |             |
+| Taxi_2 |    15h38                        | Patrick     | Elizabeth   |   Arnaud    | Faiçal Oud  |
 | Taxi_3 |    15h38                        | Nicolas     | Tanguy      |   Michel    | Nicolas Sav |
 | ...    |                                 |             |             |             |             |
 
@@ -30,3 +30,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | Elizabeth   | Train        | 15h38           |          |
 | Nicolas Sav | Train        | 15h38           |          |
 | Michel      | Train        | 15h30           |          |
+| Faiçal Oud  | Train        | 15h34           |          |
