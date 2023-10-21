@@ -6,3 +6,4 @@
 | Arnaud     | Train        | 14h21             |                       |
 | Nicolas Sav| Train        | 12h27             | Orange > Lyon > Paris |
 | Faiçal Oud | Train        | 12h30             |                       |
+| Jalil      | Blablacar    | 13h00             | Piolenc (negociating Orange) > Toulouse    |
