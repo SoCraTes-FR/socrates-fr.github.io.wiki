@@ -17,6 +17,7 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_2 |    15h38                        | Patrick     | Elizabeth   |   Arnaud    | Faiçal Oud  |
 | Taxi_3 |    15h38                        | Nicolas     | Tanguy      |   Michel    | Nicolas Sav |
 | Taxi_4 |    15h45                        | Jalil       | Pierre      |             |             |
+| Taxi_5 |    14h21                        | Fabien      |             |             |             |
 | ...    |                                 |             |             |             |             |
 
 
@@ -34,3 +35,4 @@ The journey costs around 35€ per taxi to share between passengers.
 | Faiçal Oud  | Train        | 15h34           |          |
 | Pierre      | Train        | 15h34           |          |
 | Jalil       | Train        | 15h39           | TER n°886568 |
+| Fabien      | Train        | 15h38           |          |
