@@ -17,7 +17,6 @@ The journey costs around 35€ per taxi to share between passengers.
 | Taxi_2 |    15h38                        | Patrick     | Elizabeth   |   Arnaud    | Faiçal Oud  |
 | Taxi_3 |    15h38                        | Nicolas     | Tanguy      |   Michel    | Nicolas Sav |
 | Taxi_4 |    15h45                        | Jalil       | Pierre      |             |             |
-| Taxi_5 |    14h21                        | Fabien      |             |             |             |
 | ...    |                                 |             |             |             |             |
 
 
