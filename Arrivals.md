@@ -11,13 +11,44 @@ If you want to book your taxi, please add your name in the form below.
 By adding your name, you are committed to wait for the taxi drivers displaying a "SoCraTes" poster and waiting for you at "Orange" station.
 The journey costs around 35€ per taxi to share between passengers.
 
-|   Taxi | Departure Time from Gare Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
-|--------|---------------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 |    11h                          | Houssam     |             |             |             |
-| Taxi_2 |    15h38                        | Patrick     | Elizabeth   |   Arnaud    | Faiçal Oud  |
-| Taxi_3 |    15h38                        | Nicolas     | Tanguy      |   Michel    | Nicolas Sav |
-| Taxi_4 |    15h45                        | Jalil       | Pierre      |   Fabien    |             |
-| ...    |                                 |             |             |             |             |
+### Departure at 10h45 / one taxi / 5 participants
+1. Woody
+1. Kong
+1. Jimmy 
+1. Guillaume
+1. Houssam 
+
+### Departure around 15h30 / when everyone is here / 29 participants  
+
+1. Faiçal OUDBIB
+1. Rokiatou Diallo
+1. Amaury BEAUCHAMP
+1. Christophe Thibaut
+1. Jacques Raguin 
+1. Elizabeth Zagroba 
+1. Amirali Ghazi 
+1. Fabien Giannesini
+1. Maxime Reynier
+1. Hadrien MENS-PELLEN
+1. Michel Grootjans 
+1. Vivien Mille
+1. Piumi Vincent
+1. Patrick GIRY 
+1. Stéphane Petit 
+1. Nicolas Moreau
+1. Jean-François VO 
+1. Benjamin Hugot 
+1. Benjamin Garnier 
+1. Bruno Ebstein (pin)
+1. Jalil Arfaoui 
+1. Vianney Maynadier
+1. Ubaldi de Bellabre 
+1. Tanguy Herrmann
+1. Pierre Gillon 
+1. Vasconcelos Silvio 
+1. Abdessamed Mansouri 
+1. Arnaud Courtès
+1. Nicolas Savois
 
 
 ## Arrival Time
