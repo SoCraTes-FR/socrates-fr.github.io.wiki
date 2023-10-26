@@ -9,7 +9,7 @@ Tel : +33 (0)4 90 40 64 51
 
 If you want to book your taxi, please add your name in the form below.
 By adding your name, you are committed to wait for the taxi drivers displaying a "SoCraTes" poster and waiting for you at "Orange" station.
-The journey costs around 35€ per taxi to share between passengers.
+The journey costs around 35€ per taxi for small group to share between passengers. For big groups, the price will be different. 
 
 ### Departure at 10h45 / one taxi / 5 participants
 1. Woody
@@ -19,7 +19,7 @@ The journey costs around 35€ per taxi to share between passengers.
 1. Houssam 
 
 ### Departure around 15h30 / when everyone is here / 29 participants  
-For this group we will have two sprinters. The total cost is 600€ to be divided by all the participants and we will send you a link later to pay your part.
+For this group we will have two sprinters. The total cost is 600€ for all the participants and we will send you a link later to pay your part.
 
 1. Faiçal OUDBIB
 1. Rokiatou Diallo
