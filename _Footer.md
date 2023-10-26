@@ -1,1 +1,1 @@
-[socrates-fr.github.io](https://socrates-fr.github.io) | [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/) | [@socrates_fr](http://twitter.com/socrates_fr) - [#SoCraTesFR](http://twitter.com/hashtag/socratesFR)
+[socrates-fr.github.io](https://socrates-fr.github.io) | [Slack channel #socrates_FR](http://socratesfr.slack.com/) | [@socrates_fr](http://twitter.com/socrates_fr) - [#SoCraTesFR](http://twitter.com/hashtag/socratesFR)
