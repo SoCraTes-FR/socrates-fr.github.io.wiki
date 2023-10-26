@@ -19,7 +19,7 @@ The journey costs around 35€ per taxi to share between passengers.
 1. Houssam 
 
 ### Departure around 15h30 / when everyone is here / 29 participants  
-For this group we will have two sprinters. The total cost is 600€ to be divided by all the participants. We will send you the link to pay later  
+For this group we will have two sprinters. The total cost is 600€ to be divided by all the participants and we will send you a link later to pay your part.
 
 1. Faiçal OUDBIB
 1. Rokiatou Diallo
