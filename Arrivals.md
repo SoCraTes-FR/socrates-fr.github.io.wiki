@@ -50,6 +50,9 @@ The journey costs around 35€ per taxi to share between passengers.
 1. Arnaud Courtès
 1. Nicolas Savois
 
+### Departure Around 17h / TBD
+1. Alexander
+
 
 ## Arrival Time
 
