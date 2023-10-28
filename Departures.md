@@ -45,7 +45,7 @@ For this group we will have one sprinter. The total cost is 600€ for two sprin
 1. Benjamin Garnier   
 1. Christophe Thibaut 
 1. Rokiatou Diallo 
-1. Elizabeth Zagroba |  
+1. Elizabeth Zagroba
 1. Jacques Raguin 
 1. Vivien Mille 
 1. Vincent Piumi 
