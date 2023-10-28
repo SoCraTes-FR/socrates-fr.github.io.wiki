@@ -10,7 +10,7 @@ The journey costs around 35€ per taxi for small group to share between passeng
 
 ### Departure at 11h45 from the Castle to Orange Station then Piolence / 2 participants
 1. Jalil
-1. Nicolas
+1. Nicolas Savois
 
 ### Departure at 13h30 / for a train departure at 14h21
 For this group we will have one sprinter. The total cost is 600€ for two sprinters (this one and the last one at 17h30) to be shared among all participants (a link will be sent later to pay your part).
