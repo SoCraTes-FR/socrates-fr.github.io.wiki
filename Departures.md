@@ -4,7 +4,7 @@ If you want to book your taxi, please add your name in the form below.
 By adding your name, you are committed to wait for the taxi drivers displaying a "SoCraTes" poster and waiting for you at "Orange" station.
 The journey costs around 35€ per taxi for small group to share between passengers. For big groups, the price will be different. 
 
-### Departure at 9h50 - 10h45 from the Castle / one or two taxi / 2 participants
+### Departure at 9h50 or 10h45 from the Castle / one or two taxi / 2 participants
 1. Alexander
 1. Michel
 
@@ -49,8 +49,6 @@ For this group we will have one sprinter. The total cost is 600€ for two sprin
 1. Jacques Raguin 
 1. Vivien Mille 
 1. Vincent Piumi 
-
-
 
 
 | Name       | Traveling by | Time of departure | Comments              |
