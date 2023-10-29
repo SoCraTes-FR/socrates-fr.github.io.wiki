@@ -24,7 +24,6 @@ For this group we will have one sprinter. The total cost is 600€ for two sprin
 1. Tanguy Herrmann 
 1. Stéphane Petit 
 1. Jean-François VO 
-1. Ubald de Bellabre
 1. Vasconcelos Silvio
 1. Arnaud Courtès 
 1. Fabien Giannesini 
@@ -53,6 +52,7 @@ For this group we will have one sprinter. The total cost is 600€ for two sprin
 1. Vivien Mille 
 1. Vincent Piumi 
 1. Pierre 
+1. Ubald de Bellabre
 
 
 | Name       | Traveling by | Time of departure | Comments              |
