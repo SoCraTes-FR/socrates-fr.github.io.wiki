@@ -40,7 +40,7 @@ For this group we will have two sprinters. The total cost is 600€ for all the 
 1. Jean-François VO 
 1. Benjamin Hugot 
 1. Benjamin Garnier 
-1. Bruno Ebstein (pin)
+1. Bruno
 1. Jalil Arfaoui 
 1. Vianney Maynadier
 1. Ubaldi de Bellabre 
