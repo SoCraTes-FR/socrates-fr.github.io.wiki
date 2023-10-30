@@ -33,6 +33,9 @@ For this group we will have one sprinter. The total cost is 600€ for two sprin
 1. Kong To 
 1. Mathieu Cans
 1. Fayssal 
+1. Vincent Piumi 
+1. Ferdi
+1. Charlotte
 
 
 ### Departure at 17h30 / for a train departure at 18h21
@@ -50,9 +53,9 @@ For this group we will have one sprinter. The total cost is 600€ for two sprin
 1. Elizabeth Zagroba
 1. Jacques Raguin 
 1. Vivien Mille 
-1. Vincent Piumi 
 1. Pierre 
 1. Ubald de Bellabre
+1. Houssam
 
 
 | Name       | Traveling by | Time of departure | Comments              |
