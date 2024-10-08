@@ -3,4 +3,4 @@
 * to be announced
 
 # Attendees
-* Jalil Arfaoui
+* to be announced 

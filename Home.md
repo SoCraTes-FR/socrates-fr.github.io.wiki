@@ -1,5 +1,5 @@
 * [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
-* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hashtag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-insensitive
+* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hashtag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
 
 ## People
 * [[Contacts]]: for any problems during your stay or if you need help
@@ -12,7 +12,6 @@
 * [[Departures]]: share a taxi or car on your way back from the conference.
 * [[CarSharing]]: if you're going by car and have some seats available.
 * [[RoomSharing]]: make sure you have a roommate if you're in a twin room
-* [[Food Allergies]]
 
 ## Activities
 * [[Sessions incubation]]: come up with cool ideas for the conference
@@ -22,11 +21,7 @@
 * [[Lightning talks]]: if you have a subject to present in 5 minutes
 * [[Side activities]]: propose anything for evening, morning... like sport, games...)
 
-## Articles
-* [REX Novencia](https://www.novencia.com/blog/technology/rex-evenement-socrates/)
-
 ## The past
-* [[2022|2022 Home]]
 * [[2019|2019 Home]]
 * [[2018|2018 Home]]
 * [[2017|2017 Home]]

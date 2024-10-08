@@ -2,12 +2,9 @@
 
 | Room Member 1             | Room Member 2             |
 |---------------------------|---------------------------|
-| Silvio                    | Faical                    |
-| Vivien                    | Benjamin                  |
-| Arnaud                    |                           |
-| Nicolas                   | Tanguy                    |
+| ...                       | ...                       |
 
 
 | Room Member 1             | Room Member 2.           | Room Member 3            |
 |---------------------------|--------------------------|--------------------------|
-| Jalil                     | ...                      | ...                      |
+| ...                       | ...                      | ...                      |
