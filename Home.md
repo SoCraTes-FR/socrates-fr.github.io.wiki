@@ -22,6 +22,9 @@
 * [[Lightning talks]]: if you have a subject to present in 5 minutes
 * [[Side activities]]: propose anything for evening, morning... like sport, games...)
 
+## Articles
+* [REX Novencia](https://www.novencia.com/blog/technology/rex-evenement-socrates/)
+
 ## The past
 * [[2022|2022 Home]]
 * [[2019|2019 Home]]
