@@ -22,6 +22,7 @@
 * [[Side activities]]: propose anything for evening, morning... like sport, games...)
 
 ## The past
+* [[2022|2022 Home]]
 * [[2019|2019 Home]]
 * [[2018|2018 Home]]
 * [[2017|2017 Home]]
