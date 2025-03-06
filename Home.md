@@ -1,5 +1,6 @@
-* [Slack channel #socrates_FR](http://slack.softwarecraftsmanship.org/)
-* Twitter: [@socrates_fr](http://twitter.com/socrates_fr) - Hashtag [#SoCraTesFR](http://twitter.com/hashtag/socratesFR), case-incensitive
+* [An invitation to join our Slack](https://join.slack.com/t/socratesfr/shared_invite/zt-316gvx8z9-3vNa0ksf72Pdryy2eBaM~g)
+* [channel #socrates_FR on Software crafters Slack](http://slack.softwarecraftsmanship.org/)
+* LinkedIn Page: [@socrates_fr](https://www.linkedin.com/company/socratesfr/) - Hashtag [#SoCraTesFR]
 
 ## People
 * [[Contacts]]: for any problems during your stay or if you need help
