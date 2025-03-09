@@ -1,27 +1,40 @@
-## Thursday March xxth
+## Thursday March 20th
 
-| Time  | Activity                      |
-|-------|-------------------------------|
-| 16:00 | check-in                      |
-| 18:00 | Opening Circle                |
-| 19:30 | Dinner                        |
+| Time  | Activity       |
+|-------|----------------|
+| 10:00 | Arrivals       |
+| 16:00 | check-in       |
+| 18:00 | Opening Circle |
+| 20:00 | Dinner         |
 
-## Friday March xxth & Saturday March xxth
+## Friday March 21th 
 
 | Time  | Activity    |
 |-------|-------------|
 | 07:00 | Breakfast   |
 | 09:00 | Marketplace |
 | 10:00 | Sessions    |
-| 14:00 | Lunch       |
-| 16:00 | Sessions    |
-| 19:00 | Dinner      |
+| 12:15 | Lunch       |
+| 14:30 | Sessions    |
+| 20:00 | Dinner      |`
 
-## Sunday March xxth
+## Saturday March 22th
+
+| Time  | Activity    |
+|-------|-------------|
+| 07:00 | Breakfast   |
+| 09:00 | Marketplace |
+| 10:00 | Sessions    |
+| 12:15 | Lunch       |
+| 14:30 | Sessions    |
+| 20:00 | Dinner      |
+
+## Sunday March 23th
 
 | Time  | Activity              |
 |-------|-----------------------|
 | 07:00 | Breakfast             |
-| 09:00 | Workshops             |
+| 09:30 | Workshops             |
+| 11:45 | Lunch                 |
 | 16:00 | End of the conference |
 
