@@ -13,7 +13,7 @@ The journey costs around 35€ per taxi to share between passengers.
 
 |   Taxi | Departure Time from Orange | Passenger 1 | Passenger 2 | Passenger 3 | Passenger 4 |
 |--------|----------------------------|-------------|-------------|-------------|-------------|
-| Taxi_1 |                            |             |             |             |             |
+| Taxi_1 | 15h31                      | Patrick GIRY |             |             |             |
 | ...    |                            |             |             |             |             |
 
 
@@ -21,4 +21,4 @@ The journey costs around 35€ per taxi to share between passengers.
 
 | Name                                                            | Traveling by          | Time of arrival | Comments                         |
 |-----------------------------------------------------------------|-----------------------|-----------------|----------------------------------|
-|                                                              |                       |                 |                                  |
+| Patrick GIRY                                                    | Train (Orange train station) | 15h31                |                                  |
