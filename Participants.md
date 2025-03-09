@@ -3,4 +3,4 @@
 * to be announced
 
 # Attendees
-* to be announced 
+* Patrick GIRY [@patrickgiry.bsky.social](@patrickgiry.bsky.social) 
