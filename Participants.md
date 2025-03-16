@@ -4,4 +4,4 @@
 
 # Attendees
 * Patrick GIRY [@patrickgiry.bsky.social](@patrickgiry.bsky.social)
-* Cédric Rup [@CedricRup](twitter.com/CedricRup) 
+* [Cédric Rup](https://bsky.app/profile/cedricrup.bsky.social) 
