@@ -4,7 +4,7 @@
 |-------|----------------|
 | 10:00 | Arrivals       |
 | 16:00 | check-in       |
-| 18:00 | Opening Circle |
+| 18:30 | Opening Circle |
 | 20:00 | Dinner         |
 
 ## Friday March 21th 
