@@ -35,6 +35,6 @@
 |-------|-----------------------|
 | 07:00 | Breakfast             |
 | 09:30 | Workshops             |
-| 11:45 | Lunch                 |
-| 16:00 | End of the conference |
+| 11:45 | Checkout & Lunch      |
+| 16:00 | Last Departures       |
 
